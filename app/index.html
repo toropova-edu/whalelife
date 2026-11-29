@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Life of the Whale</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="app" data-screen="">
+    <!-- Слой фонового арта (слот под иллюстрацию сцены) -->
+    <div id="bg" aria-hidden="true"></div>
+    <!-- Слой интерфейса: сюда рендерятся экраны -->
+    <main id="stage"></main>
+    <!-- Верхняя панель: возраст, вид -->
+    <header id="hud" hidden></header>
+    <!-- Кнопка «Арт»: прячет интерфейс, чтобы посмотреть иллюстрацию (как на dragonkind.com) -->
+    <button id="art-toggle" type="button"></button>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

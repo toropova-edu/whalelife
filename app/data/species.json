@@ -1,0 +1,1220 @@
+[
+  {
+    "id": "humpback",
+    "name": "Горбатый кит",
+    "latin": "Megaptera novaeangliae",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        60,
+        90
+      ]
+    },
+    "maturity": {
+      "any": 8
+    },
+    "handbook": "species/01-усатые-киты.md",
+    "tags": [
+      "baleen",
+      "migratory",
+      "coastal",
+      "singer",
+      "social"
+    ],
+    "riskScale": 0.85,
+    "regions": [
+      {
+        "id": "n_pacific",
+        "name": "Северная часть Тихого океана",
+        "weight": 3,
+        "desc": "Летом холодные воды Аляски, зимой тёплые воды Гавайев.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "n_atlantic",
+        "name": "Северная Атлантика",
+        "weight": 2,
+        "desc": "Кормовые воды у Гренландии и Исландии, зимой Карибские острова.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "southern",
+        "name": "Южный океан и Австралия",
+        "weight": 5,
+        "desc": "Антарктический криль летом, зимой тёплые заливы Австралии и Африки.",
+        "tags": [
+          "antarctic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "orca",
+    "name": "Косатка",
+    "latin": "Orcinus orca",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "female": [
+        35,
+        80
+      ],
+      "male": [
+        25,
+        55
+      ]
+    },
+    "maturity": {
+      "female": 12,
+      "male": 15
+    },
+    "handbook": "species/03-дельфиновые.md",
+    "tags": [
+      "toothed",
+      "dolphin",
+      "matrilineal",
+      "apex",
+      "social",
+      "coastal"
+    ],
+    "regions": [
+      {
+        "id": "pnw",
+        "name": "Северо-запад Тихого океана",
+        "weight": 3,
+        "desc": "Проливы между островами Канады и США, куда лосось идёт вверх по рекам.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "norway",
+        "name": "Норвегия и Исландия",
+        "weight": 2,
+        "desc": "Фьорды, где зимой собирается сельдь, и тёмная полярная ночь.",
+        "tags": [
+          "arctic"
+        ]
+      },
+      {
+        "id": "antarctic",
+        "name": "Антарктика",
+        "weight": 3,
+        "desc": "Лёд, пингвины и тюлени, холод до самого дна.",
+        "tags": [
+          "antarctic"
+        ]
+      },
+      {
+        "id": "iberia",
+        "name": "Гибралтар и Иберия",
+        "weight": 1,
+        "desc": "Узкий пролив между Атлантикой и Средиземным морем, где идёт тунец.",
+        "tags": [
+          "mediterranean"
+        ]
+      },
+      {
+        "id": "patagonia",
+        "name": "Патагония",
+        "weight": 1,
+        "desc": "Берега Аргентины с лежбищами морских львов.",
+        "tags": [
+          "temperate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blue_whale",
+    "name": "Синий кит",
+    "latin": "Balaenoptera musculus",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        60,
+        90
+      ]
+    },
+    "maturity": {
+      "any": 10
+    },
+    "handbook": "species/01-усатые-киты.md",
+    "tags": [
+      "baleen",
+      "migratory",
+      "giant",
+      "solitary"
+    ],
+    "riskScale": 0.8,
+    "regions": [
+      {
+        "id": "california",
+        "name": "Калифорния",
+        "weight": 3,
+        "desc": "Течение приносит криль к побережью, но рядом самые оживлённые порты.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "antarctic",
+        "name": "Антарктика",
+        "weight": 3,
+        "desc": "Ледяные воды вокруг Антарктиды, где криль гуще всего.",
+        "tags": [
+          "antarctic"
+        ]
+      },
+      {
+        "id": "chile",
+        "name": "Чили",
+        "weight": 1,
+        "desc": "Заливы вокруг острова Чилоэ: тихие воды и густой криль.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "indian",
+        "name": "Индийский океан",
+        "weight": 2,
+        "desc": "Тёплые воды у Шри-Ланки и Мальдив, где киты не мигрируют.",
+        "tags": [
+          "tropical"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sperm_whale",
+    "name": "Кашалот",
+    "latin": "Physeter macrocephalus",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "female": [
+        50,
+        70
+      ],
+      "male": [
+        40,
+        70
+      ]
+    },
+    "maturity": {
+      "female": 9,
+      "male": 25
+    },
+    "handbook": "species/02-кашалоты-и-клюворылы.md",
+    "tags": [
+      "toothed",
+      "deep",
+      "matrilineal",
+      "social",
+      "squid"
+    ],
+    "regions": [
+      {
+        "id": "caribbean",
+        "name": "Карибское море",
+        "weight": 2,
+        "desc": "Тёплая вода, глубокие каньоны и семьи, у которых есть свои коды.",
+        "tags": [
+          "tropical"
+        ]
+      },
+      {
+        "id": "pacific",
+        "name": "Тихий океан",
+        "weight": 4,
+        "desc": "Бесконечная открытая вода и склоны подводных гор.",
+        "tags": []
+      },
+      {
+        "id": "atlantic",
+        "name": "Азоры и Северная Атлантика",
+        "weight": 2,
+        "desc": "Подводные горы вокруг вулканических островов.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "med",
+        "name": "Средиземное море",
+        "weight": 0.4,
+        "desc": "Небольшая изолированная популяция: оживлённые пути и мало места.",
+        "tags": [
+          "mediterranean"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bottlenose",
+    "name": "Афалина",
+    "latin": "Tursiops truncatus",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        30,
+        50
+      ]
+    },
+    "maturity": {
+      "female": 8,
+      "male": 12
+    },
+    "handbook": "species/03-дельфиновые.md",
+    "tags": [
+      "toothed",
+      "dolphin",
+      "coastal",
+      "social",
+      "clever"
+    ],
+    "regions": [
+      {
+        "id": "florida",
+        "name": "Флорида и Мексиканский залив",
+        "weight": 3,
+        "desc": "Тёплые бухты, мангры и рыбацкие лодки.",
+        "tags": [
+          "tropical"
+        ]
+      },
+      {
+        "id": "brazil",
+        "name": "Бразилия, залив Лагуна",
+        "weight": 1,
+        "desc": "Узкий канал, где дельфины и рыбаки ловят рыбу вместе.",
+        "tags": [
+          "tropical"
+        ]
+      },
+      {
+        "id": "scotland",
+        "name": "Шотландия",
+        "weight": 1,
+        "desc": "Холодное море и самые крупные в мире афалины.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "med",
+        "name": "Средиземное море",
+        "weight": 1,
+        "desc": "Тёплое тесное море с множеством кораблей.",
+        "tags": [
+          "mediterranean"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fin_whale",
+    "name": "Финвал",
+    "latin": "Balaenoptera physalus",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        70,
+        95
+      ]
+    },
+    "maturity": {
+      "any": 8
+    },
+    "handbook": "species/01-усатые-киты.md",
+    "tags": [
+      "baleen",
+      "migratory",
+      "giant",
+      "fast"
+    ],
+    "riskScale": 0.7,
+    "regions": [
+      {
+        "id": "n_atlantic",
+        "name": "Исландия и Гренландия",
+        "weight": 3,
+        "desc": "Холодные кормовые воды у ледяных берегов.",
+        "tags": [
+          "arctic"
+        ]
+      },
+      {
+        "id": "antarctic",
+        "name": "Антарктика",
+        "weight": 4,
+        "desc": "Ледяные воды, густые от криля.",
+        "tags": [
+          "antarctic"
+        ]
+      },
+      {
+        "id": "california",
+        "name": "Калифорния",
+        "weight": 2,
+        "desc": "Течение с кормом и оживлённые судоходные пути.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "med",
+        "name": "Средиземное море",
+        "weight": 1,
+        "desc": "Тёплое море, где живёт отдельная небольшая популяция.",
+        "tags": [
+          "mediterranean"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gray_whale",
+    "name": "Серый кит",
+    "latin": "Eschrichtius robustus",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        50,
+        75
+      ]
+    },
+    "maturity": {
+      "any": 8
+    },
+    "handbook": "species/01-усатые-киты.md",
+    "tags": [
+      "baleen",
+      "migratory",
+      "coastal",
+      "benthic"
+    ],
+    "riskScale": 0.8,
+    "regions": [
+      {
+        "id": "eastern",
+        "name": "Восточная часть Тихого океана",
+        "weight": 7,
+        "desc": "Лагуны Нижней Калифорнии зимой и Чукотское море летом.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "western",
+        "name": "Охотское море и Сахалин",
+        "weight": 0.4,
+        "desc": "Крошечная западная популяция у берегов Сахалина.",
+        "tags": [
+          "arctic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bowhead",
+    "name": "Гренландский кит",
+    "latin": "Balaena mysticetus",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        100,
+        180
+      ]
+    },
+    "maturity": {
+      "any": 22
+    },
+    "handbook": "species/01-усатые-киты.md",
+    "tags": [
+      "baleen",
+      "arctic",
+      "ice",
+      "longlived"
+    ],
+    "riskScale": 0.25,
+    "timeScale": 2,
+    "regions": [
+      {
+        "id": "bering",
+        "name": "Берингово и Чукотское моря",
+        "weight": 6,
+        "desc": "Холодное море с плавучим льдом и густыми копеподами.",
+        "tags": [
+          "arctic"
+        ]
+      },
+      {
+        "id": "baffin",
+        "name": "Баффинов залив и Гренландия",
+        "weight": 1,
+        "desc": "Скалистые фьорды и айсберги.",
+        "tags": [
+          "arctic"
+        ]
+      },
+      {
+        "id": "okhotsk",
+        "name": "Охотское море",
+        "weight": 0.6,
+        "desc": "Небольшая популяция среди льдов у берегов Сибири.",
+        "tags": [
+          "arctic"
+        ]
+      },
+      {
+        "id": "svalbard",
+        "name": "Шпицберген",
+        "weight": 0.2,
+        "desc": "Почти пустые воды: когда-то здесь были тысячи китов.",
+        "tags": [
+          "arctic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "right_whale",
+    "name": "Северо-Атлантический гладкий кит",
+    "latin": "Eubalaena glacialis",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        35,
+        65
+      ]
+    },
+    "maturity": {
+      "any": 10
+    },
+    "handbook": "species/01-усатые-киты.md",
+    "tags": [
+      "baleen",
+      "coastal",
+      "slow",
+      "rare"
+    ],
+    "regions": [
+      {
+        "id": "nw_atlantic",
+        "name": "Западная Атлантика",
+        "weight": 1,
+        "desc": "Залив Мэн летом и берега Джорджии зимой.",
+        "tags": [
+          "temperate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rices_whale",
+    "name": "Кит Райса",
+    "latin": "Balaenoptera ricei",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        40,
+        60
+      ]
+    },
+    "maturity": {
+      "any": 10
+    },
+    "handbook": "species/01-усатые-киты.md",
+    "tags": [
+      "baleen",
+      "rare",
+      "gulf"
+    ],
+    "riskScale": 0.8,
+    "regions": [
+      {
+        "id": "gulf",
+        "name": "Мексиканский залив",
+        "weight": 1,
+        "desc": "Тёплая вода над краем глубокого каньона, где осталось менее ста китов.",
+        "tags": [
+          "tropical"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pygmy_sperm",
+    "name": "Малый кашалот",
+    "latin": "Kogia breviceps",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        15,
+        25
+      ]
+    },
+    "maturity": {
+      "any": 5
+    },
+    "handbook": "species/02-кашалоты-и-клюворылы.md",
+    "tags": [
+      "toothed",
+      "deep",
+      "shy",
+      "small",
+      "squid"
+    ],
+    "regions": [
+      {
+        "id": "atlantic",
+        "name": "Атлантика",
+        "weight": 2,
+        "desc": "Тёплые воды вдали от берега.",
+        "tags": [
+          "tropical"
+        ]
+      },
+      {
+        "id": "pacific",
+        "name": "Тихий океан",
+        "weight": 2,
+        "desc": "Склоны вулканических островов.",
+        "tags": [
+          "tropical"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cuviers_beaked",
+    "name": "Клюворыл Кювье",
+    "latin": "Ziphius cavirostris",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        40,
+        60
+      ]
+    },
+    "maturity": {
+      "any": 9
+    },
+    "handbook": "species/02-кашалоты-и-клюворылы.md",
+    "tags": [
+      "toothed",
+      "deep",
+      "shy",
+      "squid"
+    ],
+    "riskScale": 0.5,
+    "regions": [
+      {
+        "id": "med",
+        "name": "Средиземное море",
+        "weight": 1,
+        "desc": "Глубокие впадины у Греции, где проходят военные учения.",
+        "tags": [
+          "mediterranean"
+        ]
+      },
+      {
+        "id": "canary",
+        "name": "Канарские острова и Багамы",
+        "weight": 1,
+        "desc": "Подводные каньоны у вулканических островов.",
+        "tags": [
+          "tropical"
+        ]
+      },
+      {
+        "id": "pacific",
+        "name": "Тихий океан",
+        "weight": 2,
+        "desc": "Бескрайняя глубина у Гавайев и Калифорнии.",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": "pilot_whale",
+    "name": "Гринда длинноплавниковая",
+    "latin": "Globicephala melas",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "female": [
+        45,
+        60
+      ],
+      "male": [
+        30,
+        45
+      ]
+    },
+    "maturity": {
+      "female": 9,
+      "male": 15
+    },
+    "handbook": "species/03-дельфиновые.md",
+    "tags": [
+      "toothed",
+      "dolphin",
+      "matrilineal",
+      "social",
+      "squid"
+    ],
+    "riskScale": 0.4,
+    "regions": [
+      {
+        "id": "faroe",
+        "name": "Северная Атлантика и Фарерские острова",
+        "weight": 2,
+        "desc": "Холодные заливы между островами.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "southern",
+        "name": "Новая Зеландия и Австралия",
+        "weight": 2,
+        "desc": "Длинные мелководные пляжи Южного полушария.",
+        "tags": [
+          "temperate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rissos",
+    "name": "Серый дельфин (Риссо)",
+    "latin": "Grampus griseus",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        25,
+        40
+      ]
+    },
+    "maturity": {
+      "any": 9
+    },
+    "handbook": "species/03-дельфиновые.md",
+    "tags": [
+      "toothed",
+      "dolphin",
+      "social",
+      "squid"
+    ],
+    "regions": [
+      {
+        "id": "california",
+        "name": "Калифорния",
+        "weight": 2,
+        "desc": "Тёплое течение и склон шельфа.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "med",
+        "name": "Средиземное море",
+        "weight": 1,
+        "desc": "Глубокие впадины и много судов.",
+        "tags": [
+          "mediterranean"
+        ]
+      },
+      {
+        "id": "atlantic",
+        "name": "Азоры и Бискайский залив",
+        "weight": 1,
+        "desc": "Открытая Атлантика у подводных гор.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "japan",
+        "name": "Япония",
+        "weight": 2,
+        "desc": "Тёплое течение Куросио вдоль островов.",
+        "tags": [
+          "temperate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "common_dolphin",
+    "name": "Белобочка",
+    "latin": "Delphinus delphis",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        20,
+        35
+      ]
+    },
+    "maturity": {
+      "any": 7
+    },
+    "handbook": "species/03-дельфиновые.md",
+    "tags": [
+      "toothed",
+      "dolphin",
+      "social",
+      "fast",
+      "small"
+    ],
+    "regions": [
+      {
+        "id": "med",
+        "name": "Средиземное море",
+        "weight": 1,
+        "desc": "Когда-то здесь были огромные стаи, теперь их всё меньше.",
+        "tags": [
+          "mediterranean"
+        ]
+      },
+      {
+        "id": "california",
+        "name": "Калифорния",
+        "weight": 3,
+        "desc": "Огромные стаи на богатом течении.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "ireland",
+        "name": "Ирландия и Бискайский залив",
+        "weight": 2,
+        "desc": "Атлантика, полная сельди и олуш.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "nz",
+        "name": "Новая Зеландия",
+        "weight": 2,
+        "desc": "Холодные течения и острова.",
+        "tags": [
+          "temperate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "commersons",
+    "name": "Дельфин Коммерсона",
+    "latin": "Cephalorhynchus commersonii",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        15,
+        25
+      ]
+    },
+    "maturity": {
+      "any": 5
+    },
+    "handbook": "species/03-дельфиновые.md",
+    "tags": [
+      "toothed",
+      "dolphin",
+      "coastal",
+      "small",
+      "social"
+    ],
+    "regions": [
+      {
+        "id": "patagonia",
+        "name": "Патагония",
+        "weight": 5,
+        "desc": "Прибой и ветер Южной Америки.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "kerguelen",
+        "name": "Острова Кергелен",
+        "weight": 1,
+        "desc": "Далёкий холодный архипелаг почти без людей.",
+        "tags": [
+          "antarctic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beluga",
+    "name": "Белуха",
+    "latin": "Delphinapterus leucas",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        30,
+        50
+      ]
+    },
+    "maturity": {
+      "female": 8,
+      "male": 11
+    },
+    "handbook": "species/04-свиньи-речные-арктические.md",
+    "tags": [
+      "toothed",
+      "arctic",
+      "ice",
+      "social",
+      "coastal"
+    ],
+    "regions": [
+      {
+        "id": "arctic",
+        "name": "Канадская Арктика",
+        "weight": 4,
+        "desc": "Устья арктических рек и плавучий лёд.",
+        "tags": [
+          "arctic"
+        ]
+      },
+      {
+        "id": "white_sea",
+        "name": "Белое море",
+        "weight": 2,
+        "desc": "Тихие заливы у Соловецких островов.",
+        "tags": [
+          "arctic"
+        ]
+      },
+      {
+        "id": "bristol",
+        "name": "Бристольский залив, Аляска",
+        "weight": 2,
+        "desc": "Мелкие заливы, куда идёт лосось.",
+        "tags": [
+          "arctic"
+        ]
+      },
+      {
+        "id": "st_lawrence",
+        "name": "Река Святого Лаврентия",
+        "weight": 0.3,
+        "desc": "Загрязнённое устье: белух осталось около девятисот.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "cook",
+        "name": "Залив Кука, Аляска",
+        "weight": 0.2,
+        "desc": "Маленькая изолированная популяция рядом с городом.",
+        "tags": [
+          "arctic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "narwhal",
+    "name": "Нарвал",
+    "latin": "Monodon monoceros",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        40,
+        90
+      ]
+    },
+    "maturity": {
+      "female": 9,
+      "male": 13
+    },
+    "handbook": "species/04-свиньи-речные-арктические.md",
+    "tags": [
+      "toothed",
+      "arctic",
+      "ice",
+      "social"
+    ],
+    "riskScale": 0.45,
+    "regions": [
+      {
+        "id": "baffin",
+        "name": "Баффинов залив",
+        "weight": 5,
+        "desc": "Фьорды, ледяные поля и многие километры тёмной воды.",
+        "tags": [
+          "arctic"
+        ]
+      },
+      {
+        "id": "w_greenland",
+        "name": "Западная Гренландия",
+        "weight": 2,
+        "desc": "Узкие фьорды, где живут рыбаки на каяках.",
+        "tags": [
+          "arctic"
+        ]
+      },
+      {
+        "id": "e_greenland",
+        "name": "Восточная Гренландия",
+        "weight": 1,
+        "desc": "Суровый берег, куда почти никто не доходит.",
+        "tags": [
+          "arctic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harbour_porpoise",
+    "name": "Обыкновенная морская свинья",
+    "latin": "Phocoena phocoena",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        8,
+        20
+      ]
+    },
+    "maturity": {
+      "any": 4
+    },
+    "handbook": "species/04-свиньи-речные-арктические.md",
+    "tags": [
+      "toothed",
+      "porpoise",
+      "coastal",
+      "small",
+      "shortlived"
+    ],
+    "regions": [
+      {
+        "id": "north_sea",
+        "name": "Северное море",
+        "weight": 5,
+        "desc": "Холодное мелкое море с рыболовными сетями.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "baltic",
+        "name": "Балтика",
+        "weight": 0.4,
+        "desc": "Странное почти пресное море, где свиней осталось несколько сотен.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "california",
+        "name": "Калифорния",
+        "weight": 1,
+        "desc": "Береговые воды у больших городов.",
+        "tags": [
+          "temperate"
+        ]
+      },
+      {
+        "id": "maine",
+        "name": "Залив Мэн",
+        "weight": 1,
+        "desc": "Холодный залив с густой сельдью.",
+        "tags": [
+          "temperate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vaquita",
+    "name": "Вакита",
+    "latin": "Phocoena sinus",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        15,
+        22
+      ]
+    },
+    "maturity": {
+      "any": 5
+    },
+    "handbook": "species/04-свиньи-речные-арктические.md",
+    "tags": [
+      "toothed",
+      "porpoise",
+      "coastal",
+      "small",
+      "shortlived",
+      "rare"
+    ],
+    "regions": [
+      {
+        "id": "gulf_ca",
+        "name": "Калифорнийский залив",
+        "weight": 1,
+        "desc": "Мелкая тёплая мутная вода в самой верхней части залива.",
+        "tags": [
+          "tropical"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boto",
+    "name": "Боуто",
+    "latin": "Inia geoffrensis",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        25,
+        35
+      ]
+    },
+    "maturity": {
+      "any": 7
+    },
+    "handbook": "species/04-свиньи-речные-арктические.md",
+    "tags": [
+      "toothed",
+      "river",
+      "small",
+      "clever"
+    ],
+    "regions": [
+      {
+        "id": "amazon",
+        "name": "Амазонка",
+        "weight": 5,
+        "desc": "Широкая коричневая река и затопленные леса.",
+        "tags": [
+          "freshwater",
+          "tropical"
+        ]
+      },
+      {
+        "id": "orinoco",
+        "name": "Ориноко",
+        "weight": 1,
+        "desc": "Равнинная река с быстрым течением.",
+        "tags": [
+          "freshwater",
+          "tropical"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "baiji",
+    "name": "Байджи",
+    "latin": "Lipotes vexillifer",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        20,
+        30
+      ]
+    },
+    "maturity": {
+      "any": 5
+    },
+    "handbook": "species/04-свиньи-речные-арктические.md",
+    "tags": [
+      "toothed",
+      "river",
+      "small",
+      "rare"
+    ],
+    "regions": [
+      {
+        "id": "yangtze",
+        "name": "Янцзы",
+        "weight": 1,
+        "desc": "Мутная жёлтая река, по которой шли джонки и баржи.",
+        "tags": [
+          "freshwater",
+          "temperate"
+        ]
+      }
+    ]
+  }
+]

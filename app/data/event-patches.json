@@ -1,0 +1,96 @@
+{
+  "_note": "Правки к уже написанным событиям без переписывания их файлов: годы (чтобы не было анахронизмов), регионы и веса. when объединяется с when события, остальные поля заменяют. Новые события пишите сразу с when.years и when.regions.",
+
+  "sh_noise": { "when": { "years": { "min": 1955 } } },
+  "sh_plastic": { "when": { "years": { "min": 1965 } } },
+  "sh_sonar": { "when": { "years": { "min": 1960 } } },
+  "sh_oil": { "when": { "years": { "min": 1945 } } },
+  "sh_watchers": { "when": { "years": { "min": 1960 } } },
+  "sh_ship_strike": { "yearWeights": [{ "max": 1879, "mult": 0.15 }, { "min": 1880, "max": 1939, "mult": 0.6 }] },
+  "sh_net": { "yearWeights": [{ "max": 1959, "mult": 0.6 }] },
+
+  "humpback_boat_curious": { "when": { "years": { "min": 2012 } } },
+  "hb_crab_pot": { "when": { "years": { "min": 1970 } } },
+  "hb_orca_seal": { "when": { "years": { "min": 1900 } } },
+
+  "or_ecotype": { "when": { "regions": ["pnw"] } },
+  "or_gibraltar": { "when": { "years": { "min": 2020 }, "regions": ["iberia"] }, "weight": 3 },
+  "or_chinook_missing": { "when": { "years": { "min": 1990 }, "regions": ["pnw"] } },
+  "or_salmon_run": { "when": { "regions": ["pnw"] } },
+  "or_wave_wash": { "when": { "regions": ["antarctic"] } },
+  "or_hunt_calf": { "when": { "regions": ["pnw", "antarctic"] } },
+  "or_hunt_seal": { "when": { "regions": ["pnw", "norway", "patagonia"] } },
+
+  "bn_captors": { "when": { "years": { "min": 1955, "max": 2005 } } },
+  "bn_morbillivirus": { "when": { "years": { "min": 1987 } } },
+  "bn_bow_wave": { "when": { "years": { "min": 1895 } } },
+  "bn_fishermen": { "when": { "regions": ["brazil", "florida"] }, "weight": 2 },
+  "bn_mud_ring": { "when": { "regions": ["florida"] }, "weight": 2 },
+
+  "bw_ship_noise": { "when": { "years": { "min": 1945 } } },
+  "bw_chiloe": { "when": { "regions": ["chile"] }, "weight": 4 },
+
+  "fw_whaler": { "when": { "years": { "min": 1870 } }, "yearWeights": [{ "max": 1985, "mult": 0.35 }, { "min": 1986, "max": 2023, "mult": 0.12 }] },
+  "fw_med_ferries": { "when": { "years": { "min": 1990 }, "regions": ["med"] } },
+
+  "gw_lagoon_birth": { "when": { "regions": ["eastern"] } },
+  "gw_first_migration": { "when": { "regions": ["eastern"] } },
+  "gw_orca_gauntlet": { "when": { "regions": ["eastern"] } },
+  "gw_friendly_lagoon": { "when": { "years": { "min": 1975 }, "regions": ["eastern"] } },
+  "gw_thin_year": { "when": { "years": { "min": 2000 } } },
+  "gw_rig": { "when": { "years": { "min": 1995 }, "regions": ["western"] }, "weight": 3 },
+  "gw_varvara": { "when": { "regions": ["western"] }, "weight": 3 },
+
+  "bh_ship_route": { "when": { "years": { "min": 2000 } } },
+  "bh_orca_arrival": { "when": { "years": { "min": 1990 } } },
+
+  "rw_ropes": { "when": { "years": { "min": 1960 } } },
+  "rw_ship_lane": { "when": { "years": { "min": 1895 } } },
+  "rw_speed_limit": { "when": { "years": { "min": 2008 } } },
+  "rw_aerial": { "when": { "years": { "min": 1980 } } },
+
+  "rc_oil_slick": { "when": { "years": { "min": 1950 } } },
+  "rc_tanker": { "when": { "years": { "min": 1950 } } },
+  "rc_airguns": { "when": { "years": { "min": 1960 } } },
+  "rc_survey": { "when": { "years": { "min": 2000 } } },
+
+  "vq_totoaba_net": { "when": { "years": { "min": 1935 } } },
+  "vq_navy_patrol": { "when": { "years": { "min": 2015 } } },
+  "vq_ban": { "when": { "years": { "min": 2015 } } },
+  "vq_survey": { "when": { "years": { "min": 1985 } } },
+  "vq_hope": { "when": { "years": { "min": 2018 } } },
+
+  "bj_ships": { "when": { "years": { "min": 1950 } } },
+  "bj_hooks": { "when": { "years": { "min": 1960 } } },
+  "bj_electric": { "when": { "years": { "min": 1980 } } },
+  "bj_dam": { "when": { "years": { "min": 1970 } } },
+  "bj_survey": { "when": { "years": { "min": 1997 } } },
+
+  "bo_piracatinga": { "when": { "years": { "min": 2000 } } },
+  "bo_mercury": { "when": { "years": { "min": 1980 } } },
+  "bo_dam": { "when": { "years": { "min": 1990 } } },
+  "bo_tourists": { "when": { "years": { "min": 1990 } } },
+
+  "nw_icebreaker": { "when": { "years": { "min": 1980 } } },
+
+  "cb_sonar_canary": { "when": { "years": { "min": 1965 } } },
+  "cb_satellite_tag": { "when": { "years": { "min": 2000 } } },
+
+  "bg_harness": { "when": { "years": { "min": 2019 } } },
+  "bg_captors": { "when": { "years": { "min": 1960, "max": 2005 } } },
+  "bg_cook_inlet": { "when": { "years": { "min": 1990 }, "regions": ["cook"] }, "weight": 4 },
+  "bg_polluted_estuary": { "when": { "years": { "min": 1960 }, "regions": ["st_lawrence", "white_sea", "bristol"] } },
+
+  "cd_tuna_net": { "when": { "years": { "min": 1959 } } },
+  "cd_med_empty": { "when": { "years": { "min": 1990 }, "regions": ["med"] }, "weight": 3 },
+
+  "cm_trawl": { "when": { "years": { "min": 1950 } } },
+
+  "hp_pingers": { "when": { "years": { "min": 1995 } } },
+  "hp_wind_farm": { "when": { "years": { "min": 2005 }, "regions": ["north_sea", "baltic"] } },
+  "hp_gillnet": { "when": { "years": { "min": 1955 } } },
+  "hp_baltic": { "when": { "regions": ["north_sea"] } },
+
+  "rd_trawl": { "when": { "years": { "min": 1950 } } },
+  "rd_bow_ride": { "when": { "years": { "min": 1895 } } }
+}
