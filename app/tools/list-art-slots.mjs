@@ -12,7 +12,7 @@ const eras = read(manifest.eras);
 const achievements = read(manifest.achievements);
 
 const wanted = {
-  'Фоны регионов (bg/region/<id>)': [...new Set(species.flatMap((s) => s.regions.map((r) => r.id)))].map((id) => `bg/region/${id}`),
+  'Общие фоны местности (bg/biome/<id>)': [...new Set(species.flatMap((s) => s.regions.map((r) => r.biome)))].map((id) => `bg/biome/${id}`),
   'Фоны эпох (bg/era/<id>)': eras.map((e) => `bg/era/${e.id}`),
   'Значки достижений (achievement/<id>)': achievements.map((a) => `achievement/${a.id}`),
 };

@@ -33,7 +33,8 @@
         "desc": "Летом холодные воды Аляски, зимой тёплые воды Гавайев.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "salmon_coast"
       },
       {
         "id": "n_atlantic",
@@ -42,7 +43,8 @@
         "desc": "Кормовые воды у Гренландии и Исландии, зимой Карибские острова.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "cold_atlantic"
       },
       {
         "id": "southern",
@@ -51,7 +53,8 @@
         "desc": "Антарктический криль летом, зимой тёплые заливы Австралии и Африки.",
         "tags": [
           "antarctic"
-        ]
+        ],
+        "biome": "antarctic"
       }
     ]
   },
@@ -94,7 +97,8 @@
         "desc": "Проливы между островами Канады и США, куда лосось идёт вверх по рекам.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "salmon_coast"
       },
       {
         "id": "norway",
@@ -103,7 +107,8 @@
         "desc": "Фьорды, где зимой собирается сельдь, и тёмная полярная ночь.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "fjord"
       },
       {
         "id": "antarctic",
@@ -112,7 +117,8 @@
         "desc": "Лёд, пингвины и тюлени, холод до самого дна.",
         "tags": [
           "antarctic"
-        ]
+        ],
+        "biome": "antarctic"
       },
       {
         "id": "iberia",
@@ -121,7 +127,8 @@
         "desc": "Узкий пролив между Атлантикой и Средиземным морем, где идёт тунец.",
         "tags": [
           "mediterranean"
-        ]
+        ],
+        "biome": "mediterranean"
       },
       {
         "id": "patagonia",
@@ -130,7 +137,8 @@
         "desc": "Берега Аргентины с лежбищами морских львов.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "kelp_coast"
       }
     ]
   },
@@ -167,7 +175,8 @@
         "desc": "Течение приносит криль к побережью, но рядом самые оживлённые порты.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "kelp_coast"
       },
       {
         "id": "antarctic",
@@ -176,7 +185,8 @@
         "desc": "Ледяные воды вокруг Антарктиды, где криль гуще всего.",
         "tags": [
           "antarctic"
-        ]
+        ],
+        "biome": "antarctic"
       },
       {
         "id": "chile",
@@ -185,7 +195,8 @@
         "desc": "Заливы вокруг острова Чилоэ: тихие воды и густой криль.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "fjord"
       },
       {
         "id": "indian",
@@ -194,7 +205,8 @@
         "desc": "Тёплые воды у Шри-Ланки и Мальдив, где киты не мигрируют.",
         "tags": [
           "tropical"
-        ]
+        ],
+        "biome": "tropical_deep"
       }
     ]
   },
@@ -236,14 +248,16 @@
         "desc": "Тёплая вода, глубокие каньоны и семьи, у которых есть свои коды.",
         "tags": [
           "tropical"
-        ]
+        ],
+        "biome": "tropical_deep"
       },
       {
         "id": "pacific",
         "name": "Тихий океан",
         "weight": 4,
         "desc": "Бесконечная открытая вода и склоны подводных гор.",
-        "tags": []
+        "tags": [],
+        "biome": "tropical_deep"
       },
       {
         "id": "atlantic",
@@ -252,7 +266,8 @@
         "desc": "Подводные горы вокруг вулканических островов.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "tropical_deep"
       },
       {
         "id": "med",
@@ -261,7 +276,8 @@
         "desc": "Небольшая изолированная популяция: оживлённые пути и мало места.",
         "tags": [
           "mediterranean"
-        ]
+        ],
+        "biome": "mediterranean"
       }
     ]
   },
@@ -299,7 +315,8 @@
         "desc": "Тёплые бухты, мангры и рыбацкие лодки.",
         "tags": [
           "tropical"
-        ]
+        ],
+        "biome": "warm_bay"
       },
       {
         "id": "brazil",
@@ -308,7 +325,8 @@
         "desc": "Узкий канал, где дельфины и рыбаки ловят рыбу вместе.",
         "tags": [
           "tropical"
-        ]
+        ],
+        "biome": "warm_bay"
       },
       {
         "id": "scotland",
@@ -317,7 +335,8 @@
         "desc": "Холодное море и самые крупные в мире афалины.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "cold_atlantic"
       },
       {
         "id": "med",
@@ -326,7 +345,8 @@
         "desc": "Тёплое тесное море с множеством кораблей.",
         "tags": [
           "mediterranean"
-        ]
+        ],
+        "biome": "mediterranean"
       }
     ]
   },
@@ -363,7 +383,8 @@
         "desc": "Холодные кормовые воды у ледяных берегов.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "cold_atlantic"
       },
       {
         "id": "antarctic",
@@ -372,7 +393,8 @@
         "desc": "Ледяные воды, густые от криля.",
         "tags": [
           "antarctic"
-        ]
+        ],
+        "biome": "antarctic"
       },
       {
         "id": "california",
@@ -381,7 +403,8 @@
         "desc": "Течение с кормом и оживлённые судоходные пути.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "kelp_coast"
       },
       {
         "id": "med",
@@ -390,7 +413,8 @@
         "desc": "Тёплое море, где живёт отдельная небольшая популяция.",
         "tags": [
           "mediterranean"
-        ]
+        ],
+        "biome": "mediterranean"
       }
     ]
   },
@@ -427,7 +451,8 @@
         "desc": "Лагуны Нижней Калифорнии зимой и Чукотское море летом.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "warm_bay"
       },
       {
         "id": "western",
@@ -436,7 +461,8 @@
         "desc": "Крошечная западная популяция у берегов Сахалина.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "salmon_coast"
       }
     ]
   },
@@ -474,7 +500,8 @@
         "desc": "Холодное море с плавучим льдом и густыми копеподами.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "polar_ice"
       },
       {
         "id": "baffin",
@@ -483,7 +510,8 @@
         "desc": "Скалистые фьорды и айсберги.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "polar_ice"
       },
       {
         "id": "okhotsk",
@@ -492,7 +520,8 @@
         "desc": "Небольшая популяция среди льдов у берегов Сибири.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "polar_ice"
       },
       {
         "id": "svalbard",
@@ -501,7 +530,8 @@
         "desc": "Почти пустые воды: когда-то здесь были тысячи китов.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "polar_ice"
       }
     ]
   },
@@ -537,7 +567,8 @@
         "desc": "Залив Мэн летом и берега Джорджии зимой.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "cold_atlantic"
       }
     ]
   },
@@ -573,7 +604,8 @@
         "desc": "Тёплая вода над краем глубокого каньона, где осталось менее ста китов.",
         "tags": [
           "tropical"
-        ]
+        ],
+        "biome": "warm_bay"
       }
     ]
   },
@@ -610,7 +642,8 @@
         "desc": "Тёплые воды вдали от берега.",
         "tags": [
           "tropical"
-        ]
+        ],
+        "biome": "tropical_deep"
       },
       {
         "id": "pacific",
@@ -619,7 +652,8 @@
         "desc": "Склоны вулканических островов.",
         "tags": [
           "tropical"
-        ]
+        ],
+        "biome": "tropical_deep"
       }
     ]
   },
@@ -656,7 +690,8 @@
         "desc": "Глубокие впадины у Греции, где проходят военные учения.",
         "tags": [
           "mediterranean"
-        ]
+        ],
+        "biome": "mediterranean"
       },
       {
         "id": "canary",
@@ -665,14 +700,16 @@
         "desc": "Подводные каньоны у вулканических островов.",
         "tags": [
           "tropical"
-        ]
+        ],
+        "biome": "tropical_deep"
       },
       {
         "id": "pacific",
         "name": "Тихий океан",
         "weight": 2,
         "desc": "Бескрайняя глубина у Гавайев и Калифорнии.",
-        "tags": []
+        "tags": [],
+        "biome": "tropical_deep"
       }
     ]
   },
@@ -715,7 +752,8 @@
         "desc": "Холодные заливы между островами.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "fjord"
       },
       {
         "id": "southern",
@@ -724,7 +762,8 @@
         "desc": "Длинные мелководные пляжи Южного полушария.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "antarctic"
       }
     ]
   },
@@ -760,7 +799,8 @@
         "desc": "Тёплое течение и склон шельфа.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "kelp_coast"
       },
       {
         "id": "med",
@@ -769,7 +809,8 @@
         "desc": "Глубокие впадины и много судов.",
         "tags": [
           "mediterranean"
-        ]
+        ],
+        "biome": "mediterranean"
       },
       {
         "id": "atlantic",
@@ -778,7 +819,8 @@
         "desc": "Открытая Атлантика у подводных гор.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "tropical_deep"
       },
       {
         "id": "japan",
@@ -787,7 +829,8 @@
         "desc": "Тёплое течение Куросио вдоль островов.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "kelp_coast"
       }
     ]
   },
@@ -824,7 +867,8 @@
         "desc": "Когда-то здесь были огромные стаи, теперь их всё меньше.",
         "tags": [
           "mediterranean"
-        ]
+        ],
+        "biome": "mediterranean"
       },
       {
         "id": "california",
@@ -833,7 +877,8 @@
         "desc": "Огромные стаи на богатом течении.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "kelp_coast"
       },
       {
         "id": "ireland",
@@ -842,7 +887,8 @@
         "desc": "Атлантика, полная сельди и олуш.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "cold_atlantic"
       },
       {
         "id": "nz",
@@ -851,7 +897,8 @@
         "desc": "Холодные течения и острова.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "kelp_coast"
       }
     ]
   },
@@ -888,7 +935,8 @@
         "desc": "Прибой и ветер Южной Америки.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "kelp_coast"
       },
       {
         "id": "kerguelen",
@@ -897,7 +945,8 @@
         "desc": "Далёкий холодный архипелаг почти без людей.",
         "tags": [
           "antarctic"
-        ]
+        ],
+        "biome": "antarctic"
       }
     ]
   },
@@ -935,7 +984,8 @@
         "desc": "Устья арктических рек и плавучий лёд.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "polar_ice"
       },
       {
         "id": "white_sea",
@@ -944,7 +994,8 @@
         "desc": "Тихие заливы у Соловецких островов.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "cold_atlantic"
       },
       {
         "id": "bristol",
@@ -953,7 +1004,8 @@
         "desc": "Мелкие заливы, куда идёт лосось.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "salmon_coast"
       },
       {
         "id": "st_lawrence",
@@ -962,7 +1014,8 @@
         "desc": "Загрязнённое устье: белух осталось около девятисот.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "muddy_river"
       },
       {
         "id": "cook",
@@ -971,7 +1024,8 @@
         "desc": "Маленькая изолированная популяция рядом с городом.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "salmon_coast"
       }
     ]
   },
@@ -1009,7 +1063,8 @@
         "desc": "Фьорды, ледяные поля и многие километры тёмной воды.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "polar_ice"
       },
       {
         "id": "w_greenland",
@@ -1018,7 +1073,8 @@
         "desc": "Узкие фьорды, где живут рыбаки на каяках.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "fjord"
       },
       {
         "id": "e_greenland",
@@ -1027,7 +1083,8 @@
         "desc": "Суровый берег, куда почти никто не доходит.",
         "tags": [
           "arctic"
-        ]
+        ],
+        "biome": "polar_ice"
       }
     ]
   },
@@ -1064,7 +1121,8 @@
         "desc": "Холодное мелкое море с рыболовными сетями.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "cold_atlantic"
       },
       {
         "id": "baltic",
@@ -1073,7 +1131,8 @@
         "desc": "Странное почти пресное море, где свиней осталось несколько сотен.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "cold_atlantic"
       },
       {
         "id": "california",
@@ -1082,7 +1141,8 @@
         "desc": "Береговые воды у больших городов.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "kelp_coast"
       },
       {
         "id": "maine",
@@ -1091,7 +1151,8 @@
         "desc": "Холодный залив с густой сельдью.",
         "tags": [
           "temperate"
-        ]
+        ],
+        "biome": "cold_atlantic"
       }
     ]
   },
@@ -1129,7 +1190,8 @@
         "desc": "Мелкая тёплая мутная вода в самой верхней части залива.",
         "tags": [
           "tropical"
-        ]
+        ],
+        "biome": "warm_bay"
       }
     ]
   },
@@ -1166,7 +1228,8 @@
         "tags": [
           "freshwater",
           "tropical"
-        ]
+        ],
+        "biome": "flooded_river"
       },
       {
         "id": "orinoco",
@@ -1176,7 +1239,8 @@
         "tags": [
           "freshwater",
           "tropical"
-        ]
+        ],
+        "biome": "flooded_river"
       }
     ]
   },
@@ -1213,7 +1277,8 @@
         "tags": [
           "freshwater",
           "temperate"
-        ]
+        ],
+        "biome": "muddy_river"
       }
     ]
   }

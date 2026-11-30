@@ -226,7 +226,7 @@ export function birthScreen({ species, sex, region, era, birthYear, onStart }) {
       rule(),
       el('div', { class: 'actions' }, button(STR.startLife, { primary: true, onclick: onStart, hint: STR.keyHint })),
     ),
-    { bg: [region ? `bg/region/${region.id}` : null, era ? `bg/era/${era.id}` : null, 'bg/birth'].filter(Boolean), screenId: 'birth' },
+    { bg: [region ? `bg/region/${region.id}` : null, region?.biome ? `bg/biome/${region.biome}` : null, era ? `bg/era/${era.id}` : null, 'bg/birth'].filter(Boolean), screenId: 'birth' },
   );
 }
 
@@ -237,6 +237,7 @@ export function backgroundFor(life, event) {
   if (event.art) chain.push(event.art);
   chain.push(`bg/event/${event.id}`);
   if (event.when?.regions && life.regionId) chain.push(`bg/region/${life.regionId}`);
+  if (event.when?.regions && life.biomeId) chain.push(`bg/biome/${life.biomeId}`);
   if (event.when?.years && eraId) chain.push(`bg/era/${eraId}`);
   chain.push(`bg/stage/${life.stage}`);
   return chain;

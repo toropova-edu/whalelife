@@ -91,6 +91,7 @@ export function createLife({ species, sex, region = null, birthYear = 2000 }, rn
     seed: rng.seed,
     regionId: region?.id ?? null,
     regionName: region?.name ?? null,
+    biomeId: region?.biome ?? null,
     birthYear,
     tags,
     age: 0,
