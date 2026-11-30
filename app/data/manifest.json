@@ -29,6 +29,9 @@
     "data/events/beluga.json",
     "data/events/harbour_porpoise.json",
     "data/events/regions.json",
-    "data/events/era-events.json"
+    "data/events/era-events.json",
+    "data/events/more-situations.json",
+    "data/events/more-situations-2.json",
+    "data/events/more-situations-3.json"
   ]
 }
