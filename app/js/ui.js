@@ -156,7 +156,7 @@ export function setHud(life) {
       ),
     ),
     el('span', { class: 'hud__age' }, STR.age(life.age)),
-    voiceButton(life.species),
+    ...[voiceButton(life.species)].filter(Boolean),
   );
 }
 

@@ -53,9 +53,9 @@ export async function renderCard({ species, sex, summary }) {
   // Шрифты для canvas должны быть загружены до рисования, иначе подставится запасной.
   await Promise.all([
     document.fonts.load('60px Marmelad', species.name),
-    document.fonts.load('500 38px "Alegreya Sans"', 'Аа'),
-    document.fonts.load('italic 34px "Alegreya Sans"', 'Аа'),
-    document.fonts.load('700 26px "Alegreya Sans"', 'Аа'),
+    document.fonts.load('500 38px "Alegreya Sans"', 'Aa Аа'),
+    document.fonts.load('italic 34px "Alegreya Sans"', 'Aa Аа'),
+    document.fonts.load('700 26px "Alegreya Sans"', 'Aa Аа'),
   ]).catch(() => {});
   const [card, portrait] = await Promise.all([tryLoad(`summary/card/${species.id}`), tryLoad(`species/${species.id}/portrait`)]);
 

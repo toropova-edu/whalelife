@@ -20,24 +20,28 @@ async function getJsonOptional(url) {
 
 export async function loadContent(lang = 'ru') {
   const manifest = await getJson('data/manifest.json');
-  const speciesList = await getJson(manifest.species);
-  const eras = await getJson(manifest.eras);
+  const [speciesList, eras] = await Promise.all([getJson(manifest.species), getJson(manifest.eras)]);
   const tr = lang === 'ru' ? null : await loadTranslations(lang, manifest);
-  const meters = await getJson(manifest.meters);
-  const patches = await getJson(manifest.patches);
-  let names = manifest.names ? await getJson(manifest.names) : null;
-  const ocean = manifest.ocean ? await getJson(manifest.ocean) : null;
-  const epitaphs = manifest.epitaphs ? await getJson(manifest.epitaphs) : [];
-  const achievements = manifest.achievements ? await getJson(manifest.achievements) : [];
+  const opt = (path, fallback) => (path ? getJson(path) : Promise.resolve(fallback));
+  const [meters, patches, namesData, ocean, epitaphs, achievements] = await Promise.all([
+    getJson(manifest.meters), getJson(manifest.patches), opt(manifest.names, null), opt(manifest.ocean, null), opt(manifest.epitaphs, []), opt(manifest.achievements, []),
+  ]);
+  let names = namesData;
   if (tr) {
     applyTranslations({ speciesList, eras, epitaphs, achievements, ocean }, tr);
     if (tr.names) names = { ...names, ...tr.names };
   }
 
+  // все файлы событий (и переводы) грузим параллельно: так игра стартует заметно быстрее
+  const loaded = await Promise.all(manifest.events.map(async (file) => {
+    const [list, evTr] = await Promise.all([
+      getJson(file),
+      tr ? getJsonOptional(`data/${lang}/events/${file.split('/').pop()}`) : null,
+    ]);
+    return { file, list, evTr };
+  }));
   const events = {};
-  for (const file of manifest.events) {
-    const list = await getJson(file);
-    const evTr = tr ? await getJsonOptional(`data/${lang}/events/${file.split('/').pop()}`) : null;
+  for (const { file, list, evTr } of loaded) {
     for (const ev of list) {
       if (evTr?.[ev.id]) applyEventTranslation(ev, evTr[ev.id]);
       if (events[ev.id]) console.warn(`Повторный id события: ${ev.id} (${file})`);

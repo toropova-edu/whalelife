@@ -123,6 +123,8 @@ Id слотов: `bg/title`, `bg/birth`, `bg/summary`, `bg/stage/<calf|juvenile|
 
 Все тексты событий одним читаемым файлом для вычитки: `node tools/export-texts.mjs` (пишет `../event-texts.md`).
 
+Обход интерфейса в браузере (все экраны, жизнь до конца, обрезанный текст, выход за край, мелкие кнопки): откройте игру через `node serve.mjs`, смените размер окна на нужный и в консоли выполните `const { audit } = await import('/tools/ui-audit.js'); console.log(await audit());`.
+
 Проверка данных и 300 жизней на вид: `node tools/check-content.mjs` (см. ниже).
 
 ## Что пока заглушка
