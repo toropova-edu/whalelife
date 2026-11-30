@@ -1,0 +1,360 @@
+{
+  "era_sail_whaleboat": {
+    "text": "From the surface comes the splash of oars and measured thumps: this is how whaleboats row. Six oarsmen and a harpooner in the bow are coming toward you slowly, without a word. You feel the shadow of the boat overhead.",
+    "choices": [
+      {
+        "label": "Dive deep and lie low",
+        "outcomes": [
+          {
+            "text": "You go down a kilometer and wait. When you surface, the whaleboats are far away: the oarsmen have tired of chasing the unseen."
+          },
+          {
+            "text": "They wait at the surface until you need air. The harpoon enters your back, and the line draws taut as a string.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Flee along the surface at full speed",
+        "outcomes": [
+          {
+            "text": "You race so fast that the whaleboats fall behind. But one harpoon still grazes your flank, leaving a long wound."
+          },
+          {
+            "text": "The whaleboats are faster than they look. The harpoon goes in deep, and the line runs down into the water.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Call the pod so you can escape together",
+        "outcome": {
+          "text": "Your kin answer your call. You move as a tight group, and the whaleboats lose their target: it is pointless to chase everyone at once. The boats return to the ship empty-handed."
+        }
+      }
+    ]
+  },
+  "era_sail_dolphins": {
+    "text": "A big sailing ship passes over you, creaking in its rigging. Sailors rush to the rail and point at you: they believe dolphins bring luck. You feel the ship cutting the water, leaving a long wave behind.",
+    "choices": [
+      {
+        "label": "Play in front of the ship's bow",
+        "outcome": {
+          "text": "You race right at the stem, and the sailors whistle with delight. One of them even tosses you a piece of dried fish. The ship disappears over the horizon, and you remember the smell of wood and tar."
+        }
+      },
+      {
+        "label": "Keep your distance",
+        "outcome": {
+          "text": "You watch the ship from afar. Ships are rare, and you are not sure what to expect from people."
+        }
+      }
+    ]
+  },
+  "era_steam_catcher": {
+    "text": "A small, fast vessel smokes on the horizon. In its bow is a long gun that fires a harpoon with an explosive charge. You used to be able to outrun a whaleboat, but the steamship does not care how fast you swim.",
+    "choices": [
+      {
+        "label": "Go deep and lie low",
+        "outcomes": [
+          {
+            "text": "You drop into the dark depths and stay there until the hum of the propeller fades. When you surface, the steamship is already hunting another target."
+          },
+          {
+            "text": "The steamship waits at the surface. You come up for air, and it all ends in a flash and pain.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Bolt at top speed",
+        "outcomes": [
+          {
+            "text": "You squeeze everything you have out of your body. The steamship falls behind, and you vanish into a curtain of rain. Your heart pounds so hard it can be heard a mile away."
+          },
+          {
+            "text": "The harpoon gun fires an instant before you can get away.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Zigzag, changing depth",
+        "outcomes": [
+          {
+            "text": "You dive, then surface, and the gunner cannot take aim. The chase lasts half a day, and you get away barely alive, but whole."
+          },
+          {
+            "text": "You miss the shot's timing, and the harpoon sinks into your flank. The explosive does the rest.",
+            "die": "Killed by whalers"
+          }
+        ]
+      }
+    ]
+  },
+  "era_factory_fleet": {
+    "text": "A ship the size of an island stands on the horizon. It is a floating factory: a pack of fast hunters follows it, and the catch is butchered on its stern. The water for many miles around is red and smells of blubber. You hear voices that will never sound again.",
+    "choices": [
+      {
+        "label": "Come closer and look",
+        "outcomes": [
+          {
+            "text": "You swim up and see mountains of what is left of your kin. You look in silence. The hunters notice you too late."
+          },
+          {
+            "text": "The hunters notice you at once. A shot rings out just above the water.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Keep away and take a different course",
+        "outcome": {
+          "text": "You turn aside and travel for weeks until the smell fades. But strange voices ring in your ears for a long time."
+        }
+      }
+    ]
+  },
+  "era_emptying_ocean": {
+    "text": "You notice something strange: you used to hear voices hundreds of miles away. Now for weeks it is quiet all around. Places where dozens of your kin once gathered are now empty. The ocean is becoming too spacious.",
+    "choices": [
+      {
+        "label": "Search for the others, going farther than usual",
+        "outcomes": [
+          {
+            "text": "After months of searching you hear a faint voice. You follow it for several days and find a few weary whales. You are together, and that is enough for now."
+          },
+          {
+            "text": "You go on and on, and there is only water around you. Your strength runs out faster than your hope."
+          }
+        ]
+      },
+      {
+        "label": "Stay in familiar waters and wait",
+        "outcome": {
+          "text": "You stay where you are, and no one comes. But you grow used to the silence, as one grows used to old age."
+        }
+      }
+    ]
+  },
+  "era_moratorium": {
+    "text": "Something has changed. The harpoon ships that have followed your trail all your life suddenly stop hunting. People have agreed: the hunt is banned. You do not yet understand what this means, but you notice that a few more voices can be heard around you.",
+    "choices": [
+      {
+        "label": "Approach the ship and see what it is doing",
+        "outcome": {
+          "text": "The ship stands still, and on the deck people look at you without weapons. You circle around and feel: these are different people. It seems you can breathe again."
+        }
+      },
+      {
+        "label": "Keep away until you believe it",
+        "outcome": {
+          "text": "You watch from afar. Trust comes slowly, but as harpoon ships grow fewer and fewer, you let yourself breathe out."
+        }
+      }
+    ]
+  },
+  "era_aquarium_nets": {
+    "text": "Boats move in step, a net winding between them. On board are people in wet suits: they are picking young and beautiful ones from the pod for aquariums. You hear mothers calling their calves, and the calves no longer answer.",
+    "choices": [
+      {
+        "label": "Dive deep with those near you and get away",
+        "outcomes": [
+          {
+            "text": "You slip under the net together with several of your kin. Behind you are left those who could not get away. You will never know where they were taken."
+          },
+          {
+            "text": "The net closes faster. You are lifted aboard, and then carried to a tank.",
+            "die": "Taken into captivity"
+          }
+        ]
+      },
+      {
+        "label": "Call the pod and break the net all together",
+        "outcomes": [
+          {
+            "text": "You cry out, and the pod throws itself at the net. The threads tear, and you leave together, losing almost no one. It is the best day in many years."
+          },
+          {
+            "text": "The net is too strong. Some of the pod get away, and you stay behind.",
+            "die": "Taken into captivity"
+          }
+        ]
+      }
+    ]
+  },
+  "era_trawl_boom": {
+    "text": "Trawlers have become huge and numerous. They scoop up whole shoals, and fish that used to come to the shore every spring vanish. You travel through familiar places, and they are empty.",
+    "choices": [
+      {
+        "label": "Go farther in search of new places",
+        "outcomes": [
+          {
+            "text": "You travel for several weeks, find a new shoal and eat while you can. Experience tells you where to look."
+          },
+          {
+            "text": "The journey wears you out, and there are no shoals. You return emaciated."
+          }
+        ]
+      },
+      {
+        "label": "Stay and catch what there is",
+        "outcomes": [
+          {
+            "text": "There is little fish, but there is some. You live more modestly and grow thin, but you hold on."
+          },
+          {
+            "text": "The hunger drags on. You grow weak and never rise again.",
+            "die": "Starvation: the fish were fished out"
+          }
+        ]
+      }
+    ]
+  },
+  "era_climate_ice": {
+    "text": "The ice retreats ahead of schedule and melts faster than you are used to. The familiar floes under which your family hunted drift north. The water warms, food shifts, and foreign predators, once held back by the ice, come into your waters.",
+    "choices": [
+      {
+        "label": "Follow the ice north",
+        "outcomes": [
+          {
+            "text": "You follow the ice edge and find a new, rich bottom. The road is long, but you know what you are doing."
+          },
+          {
+            "text": "The ice retreats faster than you can follow, and you lose strength chasing it."
+          }
+        ]
+      },
+      {
+        "label": "Stay in familiar places and adapt",
+        "outcomes": [
+          {
+            "text": "There is less food than before, but you find something to eat. It is possible to live, though more modestly."
+          },
+          {
+            "text": "There is not enough food. You grow weak and do not live to see spring.",
+            "die": "Starvation: the ice melted too early"
+          }
+        ]
+      }
+    ]
+  },
+  "era_blob": {
+    "text": "The water is unusually warm: a warm patch has stretched across half the ocean. The fish have gone deep or vanished altogether, and toxic algae have bloomed along the shores. Birds fall from the sky, and sea lions haul out onto the beaches starving.",
+    "choices": [
+      {
+        "label": "Go far from shore, where the water is colder",
+        "outcomes": [
+          {
+            "text": "You travel far out and find a cold strip with food. You will have to return later, but you are alive and fed."
+          },
+          {
+            "text": "The road is hard, and it costs you more strength than you gain. By autumn you are gaunt."
+          }
+        ]
+      },
+      {
+        "label": "Stay near shore, where you have always fed",
+        "outcomes": [
+          {
+            "text": "Food is scarce, but you endure. By next spring the water cools."
+          },
+          {
+            "text": "The toxic algae poison you. Your whole body burns, and your strength fails quickly.",
+            "die": "Poisoned by toxic algae"
+          }
+        ]
+      }
+    ]
+  },
+  "era_quiet_year": {
+    "text": "Something strange has happened to the world: ships hardly sail, there are no tourist boats, and the hum of motors has died away. The ocean you knew as noisy has suddenly gone quiet, as in the old stories. You hear voices you have not heard in years.",
+    "choices": [
+      {
+        "label": "Sing louder and call your relatives",
+        "outcomes": [
+          {
+            "text": "Your voice carries far, and answers come from a distance. You find those you thought lost, and spend a quiet, happy year together."
+          },
+          {
+            "text": "You sing, but there are few answers. It is still pleasant to hear how far your voice has gone."
+          }
+        ]
+      },
+      {
+        "label": "Go where it used to be too noisy",
+        "outcome": {
+          "text": "You feed in places you were afraid to enter because of the ships. There is no end of fish there. You put on fat and settle down."
+        }
+      }
+    ]
+  },
+  "era_drone": {
+    "text": "A small buzzing machine with blades hovers over you. It hangs above the water, and when you exhale, it flies closer and catches a drop of your breath. The scientists below, on a boat, wait for the result: from it they will learn whether you are healthy.",
+    "choices": [
+      {
+        "label": "Exhale straight into the machine",
+        "outcome": {
+          "text": "You blow a mighty spout, and the buzzing thing sways. A few weeks later an entry about you appears in a catalog, and in it, words about your health."
+        }
+      },
+      {
+        "label": "Dive and get away before it catches you",
+        "outcome": {
+          "text": "You go deep, and the machine is left over empty water. The scientists sigh and wait for another chance."
+        }
+      }
+    ]
+  },
+  "era_quiet_sail": {
+    "text": "A sailing ship passes over the water, creaking in its rigging. You hear the knock of oars, human voices, the ring of a bell. The water smells of tar and smoke. The times when the ocean belonged only to you are passing, but for now ships are rare and unhurried.",
+    "choices": [
+      {
+        "label": "Watch the ship from afar",
+        "outcome": {
+          "text": "You watch the sails until they dissolve over the horizon. Nothing special happens, and you go on living."
+        }
+      },
+      {
+        "label": "Pay no attention",
+        "outcome": {
+          "text": "You carry on with your business until the noise fades. Whatever the ship is looking for, it is no concern of yours."
+        }
+      }
+    ]
+  },
+  "era_quiet_steam": {
+    "text": "A steamship smokes on the horizon, leaving a black trail behind it. The hum of its engine can be heard for many miles. The ocean grows louder with every decade, but for now you can still find quiet places.",
+    "choices": [
+      {
+        "label": "Head away from the hum",
+        "outcome": {
+          "text": "You choose quiet water and find a good place to hunt. The smoke slips below the horizon."
+        }
+      },
+      {
+        "label": "Change nothing",
+        "outcome": {
+          "text": "You stay where you are and get used to the distant hum. Everything else goes on as usual."
+        }
+      }
+    ]
+  },
+  "era_quiet_modern": {
+    "text": "Far above the water an airplane passes, leaving a white trail. From the other side comes the hum of a container ship. The ocean has become as noisy as a big city, but you have learned to hear what matters through the noise.",
+    "choices": [
+      {
+        "label": "Listen to the ocean and work out where to go",
+        "outcome": {
+          "text": "You freeze and listen. Through the noise come familiar voices and the faraway splash of fish. That is enough to choose a direction."
+        }
+      },
+      {
+        "label": "Simply keep going",
+        "outcome": {
+          "text": "You go on, paying no attention to the noise. The road itself will show what comes next."
+        }
+      }
+    ]
+  }
+}

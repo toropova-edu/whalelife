@@ -1,0 +1,50 @@
+{
+  "quiet_feeding": {
+    "text": "A few weeks pass in ordinary routine: food, sleep, the road. Nothing special happens, and there is a charm in that.",
+    "choices": [
+      { "label": "Just live", "outcome": { "text": "You eat, doze near the surface and move on. The sea is familiar, and one day follows another." } },
+      { "label": "Look for a new place to feed", "outcomes": [
+        { "text": "You find a quiet corner with more fish than usual. You will remember it." },
+        { "text": "The search turns up nothing, but you have learned a little about new waters." }
+      ] }
+    ]
+  },
+  "quiet_weather": {
+    "text": "The wind has dropped and the water is smooth as glass. Long clouds drift over the horizon, and the sun warms your back as you rise for a breath.",
+    "choices": [
+      { "label": "Stop and breathe", "outcome": { "text": "You lie near the surface, listening to the water lap. The world feels very large and calm." } },
+      { "label": "Use the calm weather to go farther", "outcome": { "text": "The smooth water lets you move fast and without effort. You cover many miles before dark." } }
+    ]
+  },
+  "quiet_current": {
+    "text": "A warm current picks you up and carries you along like a big warm palm. You can swim with it or against it.",
+    "choices": [
+      { "label": "Give yourself to the current", "outcome": { "text": "You let the water carry you, only now and then correcting your course. After a few days you find yourself in places you have never been." } },
+      { "label": "Keep to your own course", "outcome": { "text": "You push against the current and go where you meant to go. It is harder, but you know where you are." } }
+    ]
+  },
+  "quiet_stars": {
+    "text": "A moonless night. The stars are reflected in the water, and it seems you are swimming in the sky itself. Somewhere far off you hear a voice.",
+    "choices": [
+      { "label": "Answer with your voice", "outcome": { "text": "You answer, and the distant voice sounds again. You never learn who it was, but all the next day you feel warmer." } },
+      { "label": "Listen in silence", "outcome": { "text": "You listen until the voice dissolves in the noise of the waves. It is good to know you are not alone." } }
+    ]
+  },
+  "quiet_shoal": {
+    "text": "A huge shoal of small fish passes beneath you. It flashes silver in the sun and swirls into a funnel. Gulls are already screaming above it.",
+    "choices": [
+      { "label": "Dive into the shoal", "outcomes": [
+        { "text": "You plunge into the silver cloud and eat all you can. Birds squabble overhead, and you do not care." },
+        { "text": "The shoal scatters before you can get close. The gulls seem to laugh at you." }
+      ] },
+      { "label": "Let it pass, you are full", "outcome": { "text": "You leave the fish to the birds and move on. Sometimes what you have is enough." } }
+    ]
+  },
+  "quiet_old_place": {
+    "text": "You come to a place you vaguely remember: the same outline of the seabed, the same taste of the water. Something happened here once, but you cannot recall what.",
+    "choices": [
+      { "label": "Stay and remember", "outcome": { "text": "You circle over the shoal until the smell of your mother and her warm voice rise in your memory. You leave a little changed." } },
+      { "label": "Move on without looking back", "outcome": { "text": "You do not linger. The past stays behind, and that is all right too." } }
+    ]
+  }
+}

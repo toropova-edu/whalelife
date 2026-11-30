@@ -6,7 +6,6 @@
   "bg/stage/juvenile": "assets/bg/stage_juvenile.jpg",
   "bg/stage/adult": "assets/bg/stage_adult.jpg",
   "bg/stage/elder": "assets/bg/stage_elder.jpg",
-
   "species/humpback/portrait": "assets/species/humpback_portrait.png",
   "species/orca/portrait": "assets/species/orca_portrait.png",
   "species/blue_whale/portrait": "assets/species/blue_whale_portrait.png",
@@ -29,7 +28,6 @@
   "species/baiji/portrait": "assets/species/baiji_portrait.png",
   "species/fin_whale/portrait": "assets/species/fin_whale_portrait.png",
   "species/boto/portrait": "assets/species/boto_portrait.png",
-
   "summary/card/humpback": "assets/summary/card.png",
   "summary/card/orca": "assets/summary/card.png",
   "summary/card/blue_whale": "assets/summary/card.png",
@@ -52,7 +50,6 @@
   "summary/card/baiji": "assets/summary/card.png",
   "summary/card/fin_whale": "assets/summary/card.png",
   "summary/card/boto": "assets/summary/card.png",
-
   "ui/age": "assets/ui/age.png",
   "ui/offspring": "assets/ui/offspring.png",
   "ui/male": "assets/ui/male.png",
@@ -60,5 +57,12 @@
   "ui/eye": "assets/ui/eye.png",
   "ui/next": "assets/ui/next.png",
   "ui/wave": "assets/ui/wave.png",
-  "ui/tail": "assets/ui/tail.png"
+  "ui/tail": "assets/ui/tail.png",
+  "audio/humpback": "assets/audio/humpback.ogg",
+  "audio/orca": "assets/audio/orca.ogg",
+  "audio/sperm_whale": "assets/audio/sperm_whale.ogg",
+  "audio/blue_whale": "assets/audio/blue_whale.ogg",
+  "audio/fin_whale": "assets/audio/fin_whale.ogg",
+  "audio/pilot_whale": "assets/audio/pilot_whale.ogg",
+  "audio/beluga": "assets/audio/beluga.ogg"
 }

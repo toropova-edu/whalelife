@@ -1,0 +1,112 @@
+{
+  "bh_ice_birth": {
+    "text": "You were born in cold water at the edge of the ice. Above you is a pale ceiling, below you black depth, and your mother is beside you, enormous and unhurried. Her blubber is thicker than your length, and she warms you simply by being near.",
+    "choices": [
+      { "label": "Press against your mother's warm side", "outcome": { "text": "You lie against her side, and the cold is barely felt. Your mother sings low, and her voice passes through you." } },
+      { "label": "Explore the ice overhead", "outcomes": [
+        { "text": "You rub your nose on the underside of the ice, and shivers run down your back. The ice is hard and ringing as glass." },
+        { "text": "You swim too far under a floe and nearly lose the opening. Your mother calls, and you return, shivering." }
+      ] }
+    ]
+  },
+  "bh_break_ice": {
+    "text": "Your air is running out. Above you the ice is as thick as an adult human's palm, or more. There is no sound of an opening nearby. You will have to break through: that is what your skull is for.",
+    "choices": [
+      { "label": "Strike upward with your head", "outcomes": [
+        { "text": "You build up speed and slam into the ice. It cracks but holds. A second blow, a third, and the slab splits. You draw a deep breath of frozen air." },
+        { "text": "The ice is thicker than you thought. You batter your snout and barely reach air with your strength nearly gone." }
+      ] },
+      { "label": "Find an opening by sound", "outcomes": [
+        { "text": "You swim under the ice, listening to it sing: where it is thinner, the sound is different. After a few minutes you find black water and surface." },
+        { "text": "There is no opening. The ice stretches in every direction, and the air is running out.", "die": "Suffocated under the ice" }
+      ] }
+    ]
+  },
+  "bh_improvised_song": {
+    "text": "Every winter you sing. Bowhead songs do not repeat: you have no single song, like humpbacks. You improvise like a jazzman, and every time it comes out new.",
+    "choices": [
+      { "label": "Sing something entirely new", "outcomes": [
+        { "text": "The melody comes by itself, soft and strange. Far off someone picks it up and changes it, and you answer. You sing all night." },
+        { "text": "You begin and lose the thread. The song falls apart, but to the others it seems that is how it should be." }
+      ] },
+      { "label": "Repeat the one you sang in your youth", "outcome": { "text": "You sing the old melody, and your whole life can be heard in it. Far off someone answers who remembers it too." } }
+    ]
+  },
+  "bh_orca_arrival": {
+    "text": "Orcas used to come here hardly at all: the ice kept them out. Now there is less ice, and they appear every year. You hear their whistles from afar and can tell by the sound that they are hunting.",
+    "choices": [
+      { "label": "Go under the ice", "outcomes": [
+        { "text": "You slip into a narrow gap between floes where orcas do not dare to go. They circle and leave without prey." },
+        { "text": "The ice is thinner than it seemed, and the orcas break it from above. You have to flee, and you take bites." }
+      ] },
+      { "label": "Meet them in open water", "outcomes": [
+        { "text": "You lash your tail, and the orcas see that what faces them is not a calf. They back off, growling." },
+        { "text": "The orcas surround you and will not let go for long hours. You break free, but having lost a lot of blood." }
+      ] }
+    ]
+  },
+  "bh_hunters": {
+    "text": "A small boat with people is visible above the water. They wait quietly, without an engine, and you know this hunt: these people have lived beside your family for thousands of years. They take one at a time and give thanks.",
+    "choices": [
+      { "label": "Go under the ice", "outcome": { "text": "You quietly slip into the deep and do not show yourself for several hours. The boat is left over empty water, and the hunters return to shore without prey." } },
+      { "label": "Stay at the surface", "outcomes": [
+        { "text": "The boat passes by: the hunters have chosen another. You breathe, watching it go." },
+        { "text": "You are the one chosen. It all happens quickly, and in the last minute you hear the people softly singing.", "die": "A traditional Arctic Indigenous hunt" }
+      ] }
+    ]
+  },
+  "bh_ship_route": {
+    "text": "Summer used to be short and the waters clean. Now ships sail the northern route, droning and steady as an avenue. They cross your old route, and you hear them from many miles away.",
+    "choices": [
+      { "label": "Let the ships pass and follow behind", "outcome": { "text": "You wait until the last drone fades, and only then go on. The journey will take a few days longer, but it is safe." } },
+      { "label": "Cross their course at speed", "outcomes": [
+        { "text": "You race along the wave, and a vast shadow passes behind you. You gain time, but your heart pounds." },
+        { "text": "You underestimated the ship's speed. The blow comes from your left side.", "die": "Collision with a ship" }
+      ] }
+    ]
+  },
+  "bh_stone_point": {
+    "text": "For many years you have felt something hard under the blubber on your shoulder. It is a fragment of a stone harpoon head, left from long ago. It was left by someone who died long ago. You have carried it longer than any human lives.",
+    "choices": [
+      { "label": "Think about the one who threw it", "outcome": { "text": "You recall that day: the boat, the hunters' song, the sharp pain. It was so long ago that it seems like someone else's life. But the stone is still there." } },
+      { "label": "Pay no attention", "outcome": { "text": "You have grown used to it as one grows used to an old scar. It has long been part of you." } }
+    ]
+  },
+  "bh_whaling_memory": {
+    "text": "You were born before the sailing ships, and you remember the times when the ocean was full of whales. Then came the ships with cauldrons on deck, and thousands of your kin vanished. You survived because you hid in the ice.",
+    "choices": [
+      { "label": "Tell the young how to hide", "outcome": { "text": "You show the young the passages under the ice and the quiet bays that ships cannot reach. They listen with eyes wide. The knowledge is passed on." } },
+      { "label": "Stay silent and remember", "outcome": { "text": "You go among the young without telling them anything. They do not know what you have seen. Perhaps it is for the best." } }
+    ]
+  },
+  "bh_ice_trap": {
+    "text": "The ice closes quickly. The wind has shifted, and before you understood, all around you is only a narrow opening that is slowly shrinking. You and several other whales are trapped.",
+    "choices": [
+      { "label": "Break the ice all together", "outcomes": [
+        { "text": "You strike with your head, and your kinsman strikes beside you. Slab by slab the ice gives way, and you come out into open water, exhausted but alive." },
+        { "text": "The ice is too thick. Your strength gives out, and the opening freezes over completely.", "die": "Trapped in the ice" }
+      ] },
+      { "label": "Wait for the wind to change", "outcomes": [
+        { "text": "After several days the wind shifts, and the ice parts. You are free, though hungry." },
+        { "text": "The wind does not change. The opening narrows to the size of your body.", "die": "Trapped in the ice" }
+      ] }
+    ]
+  },
+  "bh_copepods": {
+    "text": "The cold water is thick with copepods: small fatty crustaceans that you strain through four-meter plates of baleen. You swim with your mouth open, and the blubber on your sides grows even thicker.",
+    "choices": [
+      { "label": "Feed at the surface", "outcome": { "text": "You swim right along the surface, and the water sparkles around your snout. Warm sun and food: what more could you wish for?" } },
+      { "label": "Dive to the deep layer", "outcomes": [
+        { "text": "Below there are even more crustaceans. You eat so much that you can hardly move." },
+        { "text": "The deep layer is empty. You spend your strength and rise with nothing." }
+      ] }
+    ]
+  },
+  "bh_century": {
+    "text": "You are more than a hundred years old. Your mother died long ago, as did her mother, as did everything you knew in your youth. You swim the same waters, but the ocean around you is entirely different.",
+    "choices": [
+      { "label": "Stop and remember all those you outlived", "outcome": { "text": "You lie at the ice edge, and voices float before you: your mother, friends, rivals, children. They are all gone, and you remain. Someday you will understand why." } },
+      { "label": "Go on as if nothing had changed", "outcome": { "text": "You go on living. The ice, the currents and the cold remain the same: they do not change the way people do." } }
+    ]
+  }
+}

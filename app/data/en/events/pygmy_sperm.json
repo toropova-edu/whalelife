@@ -1,0 +1,82 @@
+{
+  "pk_birth": {
+    "text": "You are born far from shore, in dark, warm water. You look almost like a shark: a square head, a mouth set low, and behind the eyes a pale mark that resembles a gill. Your mother is silent and careful: you are rarely noticed, and you value that.",
+    "choices": [
+      { "label": "Stay right against your mother", "outcome": { "text": "You lie at her side, barely moving, like two logs in the water. The waves rock you gently, and no one notices." } },
+      { "label": "Carefully swim off and look around", "outcomes": [
+        { "text": "You make a few circles around your mother and see a school of glowing fish pass below you. It is the most beautiful thing you have ever seen." },
+        { "text": "Something shiny flashes nearby, and you are frightened. Your mother comes to the rescue and shields you with her side." }
+      ] }
+    ]
+  },
+  "pk_ink": {
+    "text": "A shark comes at you out of the darkness: gray, fast, silent. It has no time to think, and neither do you. Inside you there is a special sac, and in it a reddish-brown liquid.",
+    "choices": [
+      { "label": "Release the cloud and slip aside", "outcomes": [
+        { "text": "You release a thick cloud, like an octopus, and turn away. The shark plows into the dark murk and loses sight of you. You slip off while it circles." },
+        { "text": "The cloud comes out thin. The shark finds you by scent, and you take a bite in the side." }
+      ] },
+      { "label": "Dive deep without any tricks", "outcomes": [
+        { "text": "You go down, where the shark does not dare to follow. From the depths you hear it circle above you for a while." },
+        { "text": "The shark is faster. It all happens so quickly that you do not have time to understand anything.", "die": "Shark attack" }
+      ] }
+    ]
+  },
+  "pk_logging": {
+    "text": "You like to lie at the surface, motionless, like a log. The warm sun heats your back, and you doze, exhaling only now and then. This way you are almost never noticed: from above you look like a snag drifting with the current.",
+    "choices": [
+      { "label": "Doze as long as you can", "outcomes": [
+        { "text": "You spend the whole day at the surface, and no one disturbs you. By evening you feel more rested than you have in a long time." },
+        { "text": "A ship passes, and you wake to the drone at the last second. You barely manage to dive." }
+      ] },
+      { "label": "Go deep after squid", "outcome": { "text": "You skip the nap and go down for prey. You return in the evening with a full stomach and no unnecessary excitement." } }
+    ]
+  },
+  "pk_squid_dive": {
+    "text": "Squid rise at night, and you go to meet them. You dive almost soundlessly, guided by thin clicks that neither sharks nor orcas can hear. Your whole life is built on silence.",
+    "choices": [
+      { "label": "Dive four hundred meters", "outcomes": [
+        { "text": "You find a school of squid and take several. On the way back your body aches, but the prey is with you." },
+        { "text": "The squid scatter as you approach. You rise, hungry and cross." }
+      ] },
+      { "label": "Wait for them to rise closer on their own", "outcome": { "text": "You lie at a depth of a hundred meters, listening to the silence. The squid come, and you need only a few movements." } }
+    ]
+  },
+  "pk_shy": {
+    "text": "A boat is heading toward you. Aboard are scientists who have spent years looking for creatures like you: you are seen so rarely that many think you are made up. They hope for even a single good photograph.",
+    "choices": [
+      { "label": "Show yourself and let them photograph you", "outcome": { "text": "You lie at the surface while the people shout in delight and click their cameras. You will be entered in the catalog as a rare sighting. You feel like a small celebrity." } },
+      { "label": "Dive and vanish", "outcome": { "text": "You go into the depths without looking back. To people you remain a ghost, and you like that." } }
+    ]
+  },
+  "pk_false_gill": {
+    "text": "Behind your eye there is a pale, curved mark that looks like a shark's gill. Your mother explained that it is a trick: those who hunt you sometimes mistake you for something else. Today you will find out whether it is true.",
+    "choices": [
+      { "label": "Turn sideways to the predator and show the mark", "outcomes": [
+        { "text": "The predator slows, thinking it over, and loses a few seconds. You manage to get away. The mark worked!" },
+        { "text": "The mark does not fool it: the predator is too experienced, and you barely escape with a scratch." }
+      ] },
+      { "label": "Just run", "outcome": { "text": "You race off, trusting no tricks. You get away, but never learn how useful the mark is." } }
+    ]
+  },
+  "pk_stranding": {
+    "text": "Something throws you off course. You hear strange sounds, the water seems foreign and the current too weak. Your landmarks vanish, and you head where it is too shallow.",
+    "choices": [
+      { "label": "Turn around and head away from shore", "outcomes": [
+        { "text": "You turn while the depth still allows it. An hour later you are back in open sea, and your landmarks return." },
+        { "text": "You notice the shoal too late. A wave lifts you, and you barely manage to slide back." }
+      ] },
+      { "label": "Stay put and wait for it to pass", "outcomes": [
+        { "text": "After a few hours your sense returns, and you turn around unharmed." },
+        { "text": "The current carries you onto the sand. You thrash, but can do nothing.", "die": "Stranded on shore" }
+      ] }
+    ]
+  },
+  "pk_dwarf": {
+    "text": "Someone very much like you swims nearby, but even smaller: a dwarf sperm whale. Just as silent, with the same pale mark by the eye. You meet so rarely that you both freeze.",
+    "choices": [
+      { "label": "Swim up and say hello", "outcome": { "text": "You circle carefully nearby, trading soft clicks. After an hour you part, but the feeling that you are not the only ones like this stays with you for a long time." } },
+      { "label": "Freeze and wait for it to leave", "outcome": { "text": "You lie at the surface without moving. A few minutes later a shadow glides past. You both pretend to have seen no one." } }
+    ]
+  }
+}

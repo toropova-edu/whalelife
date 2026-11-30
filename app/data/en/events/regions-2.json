@@ -1,0 +1,121 @@
+{
+  "sw_azores_boats": {
+    "text": "On the slopes above the Azores stand lookouts. When they spot a blow, narrow wooden boats with sails and oars put out from the shore, with a harpooner standing in the bow. Whaling here was done from such boats right up to the 1980s.",
+    "choices": [
+      {
+        "label": "Dive deep at the first sound of oars",
+        "outcomes": [
+          {
+            "text": "You go down a kilometer and stay there for almost an hour. When you come up, the boats are gone, only foam on the water."
+          },
+          {
+            "text": "You go down, but your breath gives out, and you have to rise ahead of time. The boat is already close.",
+            "die": "Killed by a harpoon from an Azorean boat"
+          }
+        ]
+      },
+      {
+        "label": "Stay near the surface and rest",
+        "outcomes": [
+          {
+            "text": "The boats pass to one side: it was not you they noticed."
+          },
+          {
+            "text": "The harpoon flies almost silently. You have no time for anything more.",
+            "die": "Killed by a harpoon from an Azorean boat"
+          }
+        ]
+      }
+    ]
+  },
+  "bw_santa_barbara_lanes": {
+    "text": "The Santa Barbara Channel feeds you with krill every summer. But ships bound for the ports of Los Angeles pass through it too: the traffic lanes run right over the feeding grounds. Recently captains have been asked to slow down, but not everyone listens.",
+    "choices": [
+      {
+        "label": "Feed right at the lane, where the krill is thicker",
+        "outcomes": [
+          {
+            "text": "There is plenty of krill, ships pass close, but you manage to get away. You eat all day."
+          },
+          {
+            "text": "A huge ship bears down on you, and you hear it too late.",
+            "die": "Ship strike in the channel"
+          }
+        ]
+      },
+      {
+        "label": "Move from the lane to the far side of the channel",
+        "outcome": {
+          "text": "There is less krill near the far shore, but the hum does not trouble you. By evening you are fed, though not to bursting."
+        }
+      }
+    ]
+  },
+  "bw_sri_lanka_lane": {
+    "text": "South of Sri Lanka the depth drops quickly near the shore, and the krill stands thick. One of the busiest sea routes in the world runs here too: container ships and tankers move in a wall, one vessel after another.",
+    "choices": [
+      {
+        "label": "Feed closer to shore, where it is shallower",
+        "outcome": {
+          "text": "There is a little less krill there, but the ships pass to one side. You take your time and eat until dark."
+        }
+      },
+      {
+        "label": "Feed right at the shipping lane",
+        "outcomes": [
+          {
+            "text": "The krill is thickest here. You eat, letting ships pass one by one, and leave having gained strength."
+          },
+          {
+            "text": "A ship comes too close, and you do not have time to dive.",
+            "die": "Ship strike off Sri Lanka"
+          }
+        ]
+      }
+    ]
+  },
+  "or_type_c": {
+    "text": "Not all orcas in Antarctica are the same. Some families are strong enough for seals, others go after penguins, and your pod hunts in the Ross Sea for a large fish: the Antarctic toothfish. You have small patches above your eyes, and a very different diet from your neighbors.",
+    "choices": [
+      {
+        "label": "Dive deep for toothfish",
+        "outcomes": [
+          {
+            "text": "The toothfish lie heavy as logs, and you pull them out one by one. The whole pod eats its fill."
+          },
+          {
+            "text": "The toothfish goes deeper than you need to. You return with an empty stomach and heavy breathing."
+          }
+        ]
+      },
+      {
+        "label": "Hunt at the ice edge for whatever turns up",
+        "outcome": {
+          "text": "You feed on what you find. Nothing special, but it takes no effort either."
+        }
+      }
+    ]
+  },
+  "hb_capelin_newfoundland": {
+    "text": "In June and July capelin come to spawn on the beaches of Newfoundland, and humpbacks follow them right up to the shore, as they do every year. The water churns with fish, gulls scream, and the heads of seals can be seen near the shore.",
+    "choices": [
+      {
+        "label": "Enter the cove, right into the shallows",
+        "outcomes": [
+          {
+            "text": "There is so much capelin that you eat almost without moving. The bottom shows beneath you, and birds swirl around."
+          },
+          {
+            "text": "Fishing nets stand in the cove. You notice them too late and barely tear free."
+          }
+        ]
+      },
+      {
+        "label": "Feed at the edge of the cove in deep water",
+        "outcome": {
+          "text": "You catch the shoals leaving the cove. It is not as dense as right by the shore, but it is calmer."
+        }
+      }
+    ]
+  }
+}

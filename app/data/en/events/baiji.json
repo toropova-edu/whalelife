@@ -1,0 +1,124 @@
+{
+  "bj_birth": {
+    "text": "You are born in the murky water of the Yangtze, where the sun lies on the surface in a yellow haze. Your eyes see almost nothing: you hear the world rather than look at it. Your mother sings low and soft, and that voice is the only thing you know.",
+    "choices": [
+      { "label": "Follow your mother's voice", "outcome": { "text": "You follow the warm sound through the murky water. Shadows move around you and barges drone, but your mother's voice always leads you." } },
+      { "label": "Try making clicks yourself", "outcomes": [
+        { "text": "The echo comes back quickly, and suddenly you see everything around you: sandbars, fish, the shore. The world is born anew out of sound." },
+        { "text": "Your clicks blend into the noise of ships, and you lose your way. Your mother finds you by your voice." }
+      ] }
+    ]
+  },
+  "bj_goddess": {
+    "text": "People stand on boats along the bank and watch you. They toss grains of rice into the water and quietly call you the Goddess of the Yangtze. An old legend says you were once a princess who drowned in the river.",
+    "choices": [
+      { "label": "Swim up and show yourself", "outcome": { "text": "You surface beside a boat, and the people freeze. An old man at the stern bows his head and whispers something. You do not understand the words, but you feel their respect." } },
+      { "label": "Dive and disappear", "outcome": { "text": "You slip quietly into the depths. Legends live on without you, and you do not have to live up to them." } }
+    ]
+  },
+  "bj_ships": {
+    "text": "The river is packed with barges. The drone of engines never stops, day or night, and your clicks drown in the noise. You are almost blind, and the last thing you have left is hearing. Now even that is under threat.",
+    "choices": [
+      { "label": "Move toward the bank, where there are fewer ships", "outcomes": [
+        { "text": "It is quieter by the bank, and your clicks return as echoes once more. You put on weight without fearing propellers." },
+        { "text": "The shoal is closer than you thought. You run aground and take a long time to get free, scraping your skin." }
+      ] },
+      { "label": "Stay in the shipping channel: there is more fish here", "outcomes": [
+        { "text": "You feed among the barges and get used to the noise. It does not kill you, but it makes you hard of hearing." },
+        { "text": "You do not hear the propeller approaching. It turns out to be right beside you.", "die": "Ship strike" }
+      ] }
+    ]
+  },
+  "bj_hooks": {
+    "text": "A long line lies on the bottom, studded with dozens of hooks. Fishermen call it a rolling hook. The fish you eat get caught on these hooks, and you with them.",
+    "choices": [
+      { "label": "Go around the line, guided by echoes", "outcomes": [
+        { "text": "The echo draws a row of sharp objects before you. You carefully go around them and reach clean bottom." },
+        { "text": "A hook catches your skin, and you tear free with a ragged wound. It will take a long time to heal." }
+      ] },
+      { "label": "Pick the fish right off the line", "outcomes": [
+        { "text": "You carefully take a fish off the line without touching the hooks. Dexterity saves you." },
+        { "text": "A hook sinks into your mouth. You thrash, and the line only pulls tighter.", "die": "Caught on a hook line" }
+      ] }
+    ]
+  },
+  "bj_electric": {
+    "text": "The water suddenly shudders. Fish all around float up belly-first, and goose bumps run over your skin. This is electrofishing: a boat sends current into the water to gather stunned fish. You feel it with your whole body.",
+    "choices": [
+      { "label": "Get away from the boat as fast as you can", "outcomes": [
+        { "text": "You race off until the current fades. You are out of breath, but unharmed." },
+        { "text": "The current catches you, and something in your head snaps. For a long time you hear nothing." }
+      ] },
+      { "label": "Grab some stunned fish and go", "outcomes": [
+        { "text": "You quickly gather fish and vanish. The catch is good, though your conscience is uneasy." },
+        { "text": "The current returns suddenly, and you fall to the bottom, unable to move.", "die": "Electrofishing" }
+      ] }
+    ]
+  },
+  "bj_dam": {
+    "text": "You swim upstream, as you always have, and suddenly there is a roar ahead. A huge concrete wall has blocked the river: where there used to be a path of hundreds of kilometers, there is now a dead end.",
+    "choices": [
+      { "label": "Look for a way through along the wall", "outcomes": [
+        { "text": "You find a narrow lock and slip through it. The water on the other side is much cleaner, and you stay there." },
+        { "text": "There is no way through. You beat against the concrete for a whole week before giving up." }
+      ] },
+      { "label": "Turn around and go downstream", "outcome": { "text": "You turn and go back. The river is no longer yours: now it has a boundary, and you know where it runs." } }
+    ]
+  },
+  "bj_silence": {
+    "text": "You call. One click, a second, a long series. The echo returns from the banks, from the barges, from a distant shoal. But there are no other voices. The river used to be full of whistles, and now there is silence.",
+    "choices": [
+      { "label": "Call louder and longer", "outcomes": [
+        { "text": "After a few hours you hear a faint reply. It is very far away, but it is there. You swim to meet it." },
+        { "text": "No one answers. You fall silent, exhausted, and simply breathe, listening to the river." }
+      ] },
+      { "label": "Keep quiet and just listen to the water", "outcome": { "text": "You listen to the river: the drone of engines, the splash of fish, the distant barking of dogs. In this chorus you are not alone, at least as a listener." } }
+    ]
+  },
+  "bj_distant_call_f": {
+    "text": "You notice that someone is in the river. A whistle, barely audible, but in it you recognize your own language. You have not heard anything like it in years.",
+    "choices": [
+      { "label": "Go toward the sound as fast as you can", "outcomes": [
+        { "text": "You find a male at a bend in the river. You are both so glad to meet that you could not quarrel if you tried. A year later you are carrying a calf." },
+        { "text": "The whistle falls silent before you draw near. You search all night and find no one." }
+      ] },
+      { "label": "Stay where you are and answer", "outcomes": [
+        { "text": "Your voice is clear enough: the male finds you himself. A year later you are carrying a calf." },
+        { "text": "There is no reply. You wait until dawn, then leave." }
+      ] }
+    ]
+  },
+  "bj_distant_call_m": {
+    "text": "You notice that someone is in the river. A whistle, barely audible, but in it you recognize your own language. You have not heard anything like it in years.",
+    "choices": [
+      { "label": "Go toward the sound as fast as you can", "outcomes": [
+        { "text": "You find a female at a bend in the river. A year later you have a calf." },
+        { "text": "The whistle falls silent before you draw near. You search all night and find no one." }
+      ] },
+      { "label": "Stay where you are and answer", "outcomes": [
+        { "text": "The female finds you by your voice. A year later you have a calf." },
+        { "text": "There is no reply. You wait until dawn, then leave." }
+      ] }
+    ]
+  },
+  "bj_survey": {
+    "text": "Two boats of scientists move along the river. For six weeks they stand on the bridges, scan with binoculars and listen through the water. They are looking for creatures like you: every newspaper is already arguing about whether any of you are left in the world at all.",
+    "choices": [
+      { "label": "Rise to the surface and show yourself", "outcomes": [
+        { "text": "You surface a few dozen meters from the boat. Someone aboard cries out, and everyone runs to the rail. But you are already sinking: a brief flash of a gray back, and that is all. They are not sure they saw you, but hope remains." },
+        { "text": "You rise and breathe, but no one notices you: they are looking the other way. A whole world is searching for you, and no one sees you." }
+      ] },
+      { "label": "Stay on the bottom", "outcome": { "text": "You give nothing away. After six weeks the boats leave, and you remain in a river where no one looked for you any further." } }
+    ]
+  },
+  "bj_lake": {
+    "text": "The rainy season arrives, and the river overflows its banks. The huge lakes Dongting and Poyang fill with water, and the whole plain turns into a flood. There is a lot of fish here and no barges at all.",
+    "choices": [
+      { "label": "Go into the lake for the season", "outcomes": [
+        { "text": "You spend months in still water. Here you eat, doze and almost forget that the rest of the world drones beyond the lake's walls." },
+        { "text": "The water recedes faster than you expected, and you barely make it out of the shrinking lake." }
+      ] },
+      { "label": "Stay in the river channel", "outcome": { "text": "You keep to the river, where everything is familiar. The lake is left to someone else." } }
+    ]
+  }
+}

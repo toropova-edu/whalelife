@@ -1,0 +1,97 @@
+{
+  "sw_clan": {
+    "text": "A large family surrounds you: mothers, aunts, grown cousins. They communicate in clicks, in series of several sounds, and you begin to tell that each series has a meaning. It is called a coda. Your family's coda sounds like \"one, one, three.\"",
+    "choices": [
+      { "label": "Listen and memorize your family's coda", "outcome": { "text": "You memorize the rhythm. One day this coda will let you be recognized from many kilometers away. You belong to a clan, and that is enough for you." } },
+      { "label": "Try clicking yourself", "outcomes": [
+        { "text": "Your clicks come out uneven, but an aunt answers them. It is your first conversation. You feel that you have been heard." },
+        { "text": "You click out of rhythm, and the whole family falls silent in displeasure. You will have to learn more." }
+      ] }
+    ]
+  },
+  "sw_babysitter": {
+    "text": "Your mother goes down into the deep to hunt and leaves you with your aunts. The depth is still too great for you: you cannot hold your breath that long. Your aunts guard you from the surface while she is gone.",
+    "choices": [
+      { "label": "Stay with your aunts at the surface", "outcome": { "text": "You lie near the surface while your aunts take turns standing watch over you. When your mother returns, smelling of the deep and of squid, you feel safe." } },
+      { "label": "Dive after your mother", "outcomes": [
+        { "text": "You go down until the pressure begins to squeeze your ears. Then you turn and surface, out of breath. It was foolish, but you have glimpsed your mother's world." },
+        { "text": "You go in too deep. The dark water squeezes you, and you barely find your way back. Your aunts scold you, and your mother never leaves you unwatched again." },
+        { "text": "You go too deep to return, and the dark water closes over you.", "die": "Dived too deep as a calf" }
+      ] }
+    ]
+  },
+  "sw_first_dive": {
+    "text": "You have grown enough to really dive. At the surface you take a series of deep breaths and go down, to where the light ends. At first the water is blue, then black, then you hear only your own clicks.",
+    "choices": [
+      { "label": "Descend three hundred meters and return", "outcome": { "text": "You find a small squid, swallow it and surface. It is a taste you will seek all your life." } },
+      { "label": "Follow the adults down a kilometer", "outcomes": [
+        { "text": "You follow the females down, deeper than ever. The clicks come back as a strange echo: ahead is the huge body of a squid. You get your share, and your family approves." },
+        { "text": "At a kilometer you start to feel ill and return with your head spinning. The adults wait patiently." }
+      ] }
+    ]
+  },
+  "sw_giant_squid": {
+    "text": "In the darkness a large body flashes before you: a giant squid, as long as a bus. Suckers the size of saucers, a beak like a parrot's. It has noticed you too.",
+    "choices": [
+      { "label": "Attack first", "outcomes": [
+        { "text": "You seize the mantle and drag the squid upward. Its tentacles scratch your skin, leaving round scars, but you win. It is the biggest meal in years." },
+        { "text": "The squid proves nimbler. It releases ink and slips away while you thrash in the black cloud." }
+      ] },
+      { "label": "Give way and look for smaller prey", "outcome": { "text": "You yield the road and find several smaller squid. Your stomach is full, but at night you dream of enormous eyes." } }
+    ]
+  },
+  "sw_male_leaves": {
+    "text": "You are growing, and the family is getting cramped. Your aunts look at you more and more as an extra, and the older teenage males have already left. It is time to decide.",
+    "choices": [
+      { "label": "Leave now, before you are driven out", "outcome": { "text": "You leave the family. At first you long for the familiar voices, but soon you find other young males, and together you head north." } },
+      { "label": "Stay a couple more years", "outcome": { "text": "You stay close to your mother, though quarrels grow more frequent. When you finally leave, you are stronger and more experienced." } }
+    ]
+  },
+  "sw_bachelors": {
+    "text": "A bachelor group: several young males traveling together like schoolboys. They shove, race each other and click at one another. One of them challenges you to a contest.",
+    "choices": [
+      { "label": "Accept the challenge", "outcomes": [
+        { "text": "You race until your lungs burn and finish second. Your friends roar with laughter. It is the best day of the past year." },
+        { "text": "You overdo it and take a head to the ribs. The winner does not apologize, but shares a squid." }
+      ] },
+      { "label": "Leave and hunt alone", "outcome": { "text": "You leave the company and go into the deep. Solitude suits you: it is quiet here and you can think." } }
+    ]
+  },
+  "sw_orca_circle": {
+    "text": "Orcas approach swiftly and in silence. You hear them at the very edge of hearing. Calves are beside you, and the mother of the nearest is already calling everyone to close the circle.",
+    "choices": [
+      { "label": "Take your place in the circle, head in, tail out", "outcomes": [
+        { "text": "You turn, and the tails around the calves form a living rosette. The orcas circle but do not dare come near. After an hour they leave." },
+        { "text": "The orcas find a weak spot and tear away a calf. The circle loses its shape, and you are left with blood in the water and emptiness inside." }
+      ] },
+      { "label": "Dive deep and lead the orcas away from the calves", "outcomes": [
+        { "text": "You go down, and some of the orcas follow you. The others prove too fast. You surface off to the side, but alive." },
+        { "text": "The orcas surround you in the depths. This is the end.", "die": "Orca attack" }
+      ] }
+    ]
+  },
+  "sw_ambergris": {
+    "text": "Something hard, heavy and unpleasant sits inside you. For years you have swallowed squid beaks that would not digest, and a heavy, fragrant lump has grown around them. It is ambergris, and you must be rid of it.",
+    "choices": [
+      { "label": "Expel it on the move", "outcome": { "text": "With effort you push out the lump, and it floats up like gray wax. A few weeks later the current washes it onto the sand, where a man picks it up. He will be rich, and you will never know." } },
+      { "label": "Bear it and wait", "outcomes": [
+        { "text": "The lump gradually passes on its own, and the pain subsides." },
+        { "text": "The pain grows. You stop diving and grow weak. All that is left is to lie at the surface.", "die": "Intestinal blockage" }
+      ] }
+    ]
+  },
+  "sw_north_old_male": {
+    "text": "You are old and huge, and families have long since stopped being your home. But the north is quiet, cold and full of squid. Lone males go there to live out their days, diving without witnesses.",
+    "choices": [
+      { "label": "Go north", "outcome": { "text": "You cross several oceans until the water turns gray with cold. Here you feed in silence, deep and long. The days are now alike, but you like it that way." } },
+      { "label": "Stay by the warm shoals", "outcome": { "text": "You stay in familiar waters. Sometimes you hear the voices of families and remember what it is like to be among your own." } }
+    ]
+  },
+  "sw_clan_conversation": {
+    "text": "Clicks reach you from afar, and you do not recognize them at once. A foreign series, but almost yours. The other clan's coda is like yours but ends differently. They are not your kin, but they seem to expect an answer.",
+    "choices": [
+      { "label": "Answer with your own coda", "outcome": { "text": "You give out the series \"one, one, three.\" Another comes back, slightly puzzled but friendly. After a few hours you part, neither friends nor enemies." } },
+      { "label": "Do not answer, and quietly go around", "outcome": { "text": "You freeze and take a detour. Clans are not at war, but they are not friends either: each has its own part of the ocean." } }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "cm_birth": {
+    "text": "You are born in summer in the cold water off the coast of Patagonia, where the wind never dies down. You are tiny, black and white and round as a ball, and you love the surf more than anything. Your mother stays right by the shore, where it is shallow and foamy.",
+    "choices": [
+      { "label": "Lie by your mother in the warm strip of surf", "outcome": { "text": "You doze in the foam, and the waves gently roll you along the sandy bottom. Gulls cry all around, and somewhere on the rocks penguins are bustling." } },
+      { "label": "Throw yourself into the waves and try surfing", "outcomes": [
+        { "text": "You catch a wave and race along it until it breaks on the sand. It is the best thing you have ever done. Your mother only shakes her head." },
+        { "text": "A wave flings you onto the sand, and you barely wrench free into the deep. Your mother calls, and you snort in fright for a long time." }
+      ] }
+    ]
+  },
+  "cm_surf": {
+    "text": "The waves here are high, foamy and loud, and you love it. You like playing in the surf: catching the crest, sliding down the slope, leaping out of the foam and leaving bubbles behind you.",
+    "choices": [
+      { "label": "Ride the biggest wave", "outcomes": [
+        { "text": "You race on the crest, and the world blurs into one white streak. You shoot out right by the shore, wet and happy." },
+        { "text": "The wave proves too strong and throws you onto the rocks. You get away, scraped raw." }
+      ] },
+      { "label": "Hunt small fish in the foam", "outcome": { "text": "You circle in the surf, snatching fish the waves cast onto the shallows. Simple and filling." } }
+    ]
+  },
+  "cm_penguins": {
+    "text": "A flock of Magellanic penguins teems near shore. They dive, catch fish, jostle pointlessly and shake themselves off. You swim up among them, and they are not afraid: to them you are one of their own, black and white like themselves.",
+    "choices": [
+      { "label": "Hunt together with the penguins", "outcome": { "text": "You race among their bubbles, and fish leap from the water right into your mouth. The penguins squawk in outrage, but they share the catch exactly as much as needed." } },
+      { "label": "Just swim nearby without interfering", "outcome": { "text": "You circle the penguins as you would friends and listen to their hoarse laughter. It is warm here, despite the cold water." } }
+    ]
+  },
+  "cm_panda": {
+    "text": "People gather on the shore and point at you. They call you a panda: black and white, round as a stuffed toy. You do not know what that is, but they seem to like it.",
+    "choices": [
+      { "label": "Swim up and spin for the people", "outcome": { "text": "You leap out of the water, twirl and splash back down. People squeal, clap and film you. To them you are a star, and you find that pleasant." } },
+      { "label": "Stay aside and hunt", "outcome": { "text": "You stay at the edge of the surf, pretending not to notice the audience. Fame can wait." } }
+    ]
+  },
+  "cm_orca_coast": {
+    "text": "A pod of killer whales moves along the shore. They are stalking sea lions, but they notice you as well. You are small and fast, but in the shallows there is nowhere to hide.",
+    "choices": [
+      { "label": "Dive into the surf, where it is too shallow for orcas", "outcomes": [
+        { "text": "You go into the very foam, where the orcas do not dare follow. They circle, grumble and move on." },
+        { "text": "An orca lunges after you and almost reaches you. You slip away between the rocks by a miracle." }
+      ] },
+      { "label": "Head out to open sea", "outcomes": [
+        { "text": "You race away as fast as you can, and the orcas lose interest." },
+        { "text": "The orcas are faster. The chase ends quickly.", "die": "Killer whale attack" }
+      ] }
+    ]
+  },
+  "cm_trawl": {
+    "text": "A trawler moves near the shore, with a thick cloud of fish behind it. The net stretches for several hundred meters, and gulls are already circling it. The fish is tasty, but the net is too close.",
+    "choices": [
+      { "label": "Risk it and catch fish at the edge of the net", "outcomes": [
+        { "text": "You snatch fish and break away before the net closes. It was too dangerous, but delicious." },
+        { "text": "The net catches on your flipper, and you barely free yourself, scraping your skin." },
+        { "text": "The net closes faster than you can grasp. Your strength runs out.", "die": "Tangled in a fishing net" }
+      ] },
+      { "label": "Keep well away from the net", "outcome": { "text": "You stay to the side and catch what slips out of the net. There is little fish, but it is calmer." } }
+    ]
+  },
+  "cm_kelp": {
+    "text": "Dense kelp beds stretch from the bottom to the surface like a forest. Small fish hide between the stalks, and light filters down through the fronds. You love this place: you can play hide-and-seek here.",
+    "choices": [
+      { "label": "Drape a strand of kelp over your head and run with it", "outcome": { "text": "You race through the beds with a green ribbon on your nose, and the other dolphins take up the game. By evening the whole pod is in seaweed, like festive garlands." } },
+      { "label": "Hunt the little fish among the stalks", "outcome": { "text": "You weave between the fronds, snatching prey. The beds help: the fish cannot get far." } }
+    ]
+  },
+  "cm_sea_lion": {
+    "text": "A young sea lion bobs beside you, slapping its flippers and showing its teeth. It is big, noisy and very curious. It challenges you to a race.",
+    "choices": [
+      { "label": "Accept the challenge", "outcomes": [
+        { "text": "You race through the shallows, and the sea lion can barely keep up. In the end you win by half a body length, and it laughs." },
+        { "text": "The sea lion proves nimbler, and you lose. But you have found a friend." }
+      ] },
+      { "label": "Don't get involved", "outcome": { "text": "You leave. The sea lion barks in disappointment and goes off the other way." } }
+    ]
+  },
+  "cm_cold": {
+    "text": "A wind from the south brings cold and a storm. The water by the shore turns icy, and the small fish retreat into the deep. You are thin and small, and it is hard for you to keep warm.",
+    "choices": [
+      { "label": "Go to a sheltered bay and wait it out", "outcomes": [
+        { "text": "In the quiet bay you wait out the storm, pressed against your kin. Gradually the wind dies down, and you return to hunting." },
+        { "text": "The bay turns out to be empty: there is no fish. You have to go hungry for several days." }
+      ] },
+      { "label": "Head out to open sea for fish", "outcomes": [
+        { "text": "You find a school in the deep and eat your fill before the storm strengthens. You return to shore content." },
+        { "text": "The storm catches you far from shore. Your strength fades quickly.", "die": "Storm" }
+      ] }
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "first_life": {
+    "name": "First Breath",
+    "desc": "Live your first life."
+  },
+  "five_lives": {
+    "name": "Five Lives",
+    "desc": "Live five lives."
+  },
+  "twenty_lives": {
+    "name": "Twenty Lives",
+    "desc": "Live twenty lives."
+  },
+  "natural_end": {
+    "name": "Your Own Time",
+    "desc": "Live to old age and die a natural death."
+  },
+  "century": {
+    "name": "A Century in the Ocean",
+    "desc": "Live for a hundred years."
+  },
+  "family": {
+    "name": "A Big Family",
+    "desc": "Leave five offspring."
+  },
+  "dynasty": {
+    "name": "A Whole Generation",
+    "desc": "Leave ten offspring."
+  },
+  "three_eras": {
+    "name": "Witness of Eras",
+    "desc": "Live a life spanning three eras."
+  },
+  "four_eras": {
+    "name": "Through All the Eras",
+    "desc": "Live a life spanning all four eras."
+  },
+  "survived_whalers": {
+    "name": "Outlive the Whalers",
+    "desc": "Be born before 1940 and live into the present day."
+  },
+  "hope": {
+    "name": "Hope for the Species",
+    "desc": "Leave offspring in a rare species."
+  },
+  "catalogued": {
+    "name": "In the Catalog",
+    "desc": "Be entered in researchers’ catalog."
+  },
+  "rescued": {
+    "name": "Rescued",
+    "desc": "Be rescued by people."
+  },
+  "loyal_friend": {
+    "name": "A Loyal Friend",
+    "desc": "Save one of your kin."
+  },
+  "lost_friend": {
+    "name": "Loss",
+    "desc": "Lose a close friend."
+  },
+  "matriarch": {
+    "name": "Leader",
+    "desc": "Lead a pod."
+  },
+  "explorer": {
+    "name": "New Places",
+    "desc": "Find a new feeding ground."
+  },
+  "answered": {
+    "name": "An Answer",
+    "desc": "Hear an answer to your voice."
+  },
+  "unscarred": {
+    "name": "Without a Scar",
+    "desc": "Live thirty years without getting a scar."
+  },
+  "wise": {
+    "name": "The Wise One",
+    "desc": "End your life with experience 8 or more."
+  },
+  "strong": {
+    "name": "In Your Prime",
+    "desc": "End your life with strength 8 or more."
+  },
+  "not_alone": {
+    "name": "Not Alone",
+    "desc": "End your life with bonds 8 or more."
+  },
+  "collector5": {
+    "name": "Collector",
+    "desc": "Live the lives of five different species."
+  },
+  "collector12": {
+    "name": "Ocean Connoisseur",
+    "desc": "Live the lives of twelve different species."
+  },
+  "collector_all": {
+    "name": "The Whole Ocean",
+    "desc": "Live the life of every species."
+  },
+  "many_ends": {
+    "name": "Many Paths",
+    "desc": "End your life in eight different ways."
+  },
+  "end_whaling": {
+    "name": "Hard Times",
+    "desc": "Die to whalers."
+  },
+  "end_ship": {
+    "name": "Too Loud",
+    "desc": "Die in a collision with a ship."
+  },
+  "end_orcas": {
+    "name": "Someone Stronger",
+    "desc": "Become another predator’s prey."
+  },
+  "end_ice": {
+    "name": "Ice Trap",
+    "desc": "Be left under the ice."
+  },
+  "end_starvation": {
+    "name": "A Hungry Year",
+    "desc": "Die of hunger."
+  },
+  "end_captivity": {
+    "name": "The Pool",
+    "desc": "End your life in captivity."
+  },
+  "end_net": {
+    "name": "Nets",
+    "desc": "Die in fishing gear."
+  }
+}

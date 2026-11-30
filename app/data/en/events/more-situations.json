@@ -1,0 +1,451 @@
+{
+  "hp_summer_calf": {
+    "text": "Porpoise calves are born mostly in May to July, in the warmest time of year. Beside you once more is a small dark shape pressed against your side. It will take milk for eight months to a year, and try fish after about five.",
+    "choices": [
+      {
+        "label": "Stay in a quiet bay and feed unhurriedly",
+        "outcomes": [
+          {
+            "text": "You keep to shallow water where there are few boats. The calf grows, learns to catch small fish, and you hardly leave its side."
+          },
+          {
+            "text": "There are too many people and motorboats in the bay. You have to retreat into deep water with the calf, and you lose a lot of strength."
+          }
+        ]
+      },
+      {
+        "label": "Lead the calf to the herring shoals",
+        "outcomes": [
+          {
+            "text": "You show it how to drive small herring along the bottom. It misses again and again, but by the end of summer it catches fish on its own."
+          },
+          {
+            "text": "The shoal goes too far. The calf falls behind, and you go back for it tired and hungry."
+          }
+        ]
+      }
+    ]
+  },
+  "hp_deep_herring": {
+    "text": "The fish have left the surface. Small herring and mackerel stand in a dense wall deeper than you are used to. Porpoises regularly dive to two hundred meters, and sometimes below four hundred, and that is not the same as diving for prey near the shore.",
+    "choices": [
+      {
+        "label": "Dive after the shoal",
+        "outcomes": [
+          {
+            "text": "It grows dark and cold, but the shoal is even and dense. You come back with a full stomach and top up your fat reserves."
+          },
+          {
+            "text": "The depth squeezes out all your strength. You rise slowly and rest a long time at the surface, with no catch at all."
+          }
+        ]
+      },
+      {
+        "label": "Catch what is left near the shore",
+        "outcome": {
+          "text": "You pick up loners right by the coast. The prey is small, and your stomach stays half empty, but you are in familiar water."
+        }
+      }
+    ]
+  },
+  "hp_baltic_hear": {
+    "text": "You are crossing the Baltic and you hear clicks. Not your own. There are only a few hundred of you left in this sea, and by scientists' estimates the population can bear the loss of only about one individual a year. You never know whether you will ever see another.",
+    "choices": [
+      {
+        "label": "Go toward the sound",
+        "outcomes": [
+          {
+            "text": "You find a small group. You swim beside them for several days, and in a sea where there are so few of you, it feels like a holiday."
+          },
+          {
+            "text": "Those were your own clicks, returning from a distant bank. There is no one nearby, and you do not move for a long time."
+          }
+        ]
+      },
+      {
+        "label": "Stay in your own area",
+        "outcome": {
+          "text": "You stay in familiar water and take no risks. It is quieter than you would like, but without needless worry."
+        }
+      }
+    ]
+  },
+  "hp_tide_race": {
+    "text": "Off the cape two currents collide, and the water boils and swirls into eddies. Small fish cannot hold their place here, and porpoises know it. Several others are already feeding around, with gulls flashing between them.",
+    "choices": [
+      {
+        "label": "Take the fastest stream",
+        "outcomes": [
+          {
+            "text": "The fish fly into your mouth on their own. You eat as long as your breath lasts, and surface somewhere else with a full belly."
+          },
+          {
+            "text": "You are thrown against rocks near the bottom. You tear free, but with a scraped flank."
+          }
+        ]
+      },
+      {
+        "label": "Stay at the edge, where it is calmer",
+        "outcome": {
+          "text": "You catch what the whirlpool throws out. The catch is more modest, but without risk."
+        }
+      }
+    ]
+  },
+  "cm_newborn_size": {
+    "text": "Your calf is seventy centimeters long and weighs about five kilograms, smaller than the big fish you catch. It presses against your side, while terns and gulls circle overhead.",
+    "choices": [
+      {
+        "label": "Stay in the kelp",
+        "outcomes": [
+          {
+            "text": "It is quiet and dim in the kelp. Predators find it harder to dive in here, and the calf quickly gets used to you and your signals."
+          },
+          {
+            "text": "A sea lion finds you and begins to circle. You drive it off, but for a long time the calf will not leave your side by even a meter."
+          }
+        ]
+      },
+      {
+        "label": "Follow the shore after fish",
+        "outcomes": [
+          {
+            "text": "You show the calf where the fish tend to be, and it catches its first small one right by the bottom."
+          },
+          {
+            "text": "A wave rolls in, and the calf is lost in the foam. You find it a couple of minutes later, trembling."
+          }
+        ]
+      }
+    ]
+  },
+  "cm_patagonia_menu": {
+    "text": "Off the Patagonian coast you feed both at the bottom and in the water column: there are bottom fish and small shoals alike. Today both are close by, but you cannot spend your strength on both hunts at once.",
+    "choices": [
+      {
+        "label": "Hunt at the bottom",
+        "outcomes": [
+          {
+            "text": "You nose into the sandy bottom and pull fish from under the rocks. The prey comes steadily, and you return well fed."
+          },
+          {
+            "text": "The bottom is poor here, and you come back having caught nothing."
+          }
+        ]
+      },
+      {
+        "label": "Drive a shoal in the water column",
+        "outcomes": [
+          {
+            "text": "The pod works well together. The shoal heads away from shore, and you eat until your stomach is full."
+          },
+          {
+            "text": "The shoal goes too far, and you are carried farther from shore than you wanted."
+          }
+        ]
+      }
+    ]
+  },
+  "cm_kerguelen_icefish": {
+    "text": "Around the Kerguelen Islands you feed mostly on small fish from the water column, most often icefish. Around you are bare rocks, wind and flocks of seabirds, and the nearest other coast is hundreds of kilometers away.",
+    "choices": [
+      {
+        "label": "Hunt icefish right above the bottom",
+        "outcomes": [
+          {
+            "text": "The shoal stands thick above the bottom. You eat for a long time, without hurry."
+          },
+          {
+            "text": "The shoal goes into the deep. You spend the whole day and come back with one or two catches."
+          }
+        ]
+      },
+      {
+        "label": "Follow the shore and look for something else",
+        "outcome": {
+          "text": "You follow the kelp and find a few bottom fish. Your menu here, it turns out, is wider than it seemed."
+        }
+      }
+    ]
+  },
+  "cm_gillnet": {
+    "text": "Fishing nets stand along the shore, and Commerson's dolphin lives exactly where fish are caught. You sense them by echo, but in the shallows, where the fish are thick, you often forget to watch.",
+    "choices": [
+      {
+        "label": "Stay a little deeper, where there are no nets",
+        "outcome": {
+          "text": "You move a little farther from shore. There is less fish, but you feel calmer."
+        }
+      },
+      {
+        "label": "Hunt right at the nets",
+        "outcomes": [
+          {
+            "text": "The fish near the nets are thick, and you eat your fill, deftly slipping past the threads."
+          },
+          {
+            "text": "A thread catches on your flipper, and you cannot break free.",
+            "die": "Entangled in a gillnet"
+          }
+        ]
+      }
+    ]
+  },
+  "vq_cpod": {
+    "text": "On the bottom stands a small device on a cable. It listens: every click of yours is recorded. Scientists place these in the gulf every year to find out where you still remain and how many of you there are. Sometimes such devices disappear, because they are stolen.",
+    "choices": [
+      {
+        "label": "Pass by, clicking as usual",
+        "outcome": {
+          "text": "Your clicks go onto the recording. In a few months, aboard some boat, they will be matched with others, and it will show that you are still here."
+        }
+      },
+      {
+        "label": "Steer clear of the device",
+        "outcome": {
+          "text": "You do not know what it is, and you avoid it. The device is left alone and goes on listening to empty water."
+        }
+      }
+    ]
+  },
+  "vq_refuge_edge": {
+    "text": "You live in a place where gillnet fishing is officially banned. It is the safest thing you have in the gulf. But shoals sometimes drift across the invisible boundary, and you sense that the fish are thicker there.",
+    "choices": [
+      {
+        "label": "Do not leave the protected zone",
+        "outcome": {
+          "text": "You stay where it is quiet. There is a little less fish, but no threads snap and no motors hum around you."
+        }
+      },
+      {
+        "label": "Cross the boundary while the shoal is at the edge",
+        "outcomes": [
+          {
+            "text": "You quickly catch a few fish and come back while no one is around."
+          },
+          {
+            "text": "Beyond the boundary stand nets, invisible to echo. You get tangled before you can understand what happened.",
+            "die": "Entangled in a gillnet beyond the protected zone"
+          }
+        ]
+      }
+    ]
+  },
+  "vq_few_calves": {
+    "text": "It is quiet around you. By scientists' counts only a handful of you are left, and in one year a calf was seen, and in another not. You cross the gulf and listen for anyone besides yourself.",
+    "choices": [
+      {
+        "label": "Follow a faint click in the distance",
+        "outcomes": [
+          {
+            "text": "You find another. It swims beside you for several days, and in this quiet gulf that is almost a miracle."
+          },
+          {
+            "text": "The click turns out to be an echo of your own. You are left alone."
+          }
+        ]
+      },
+      {
+        "label": "Stay put and feed",
+        "outcome": {
+          "text": "You feed in your usual place and build up your strength."
+        }
+      }
+    ]
+  },
+  "bg_lost_river": {
+    "text": "Belugas enter river mouths, where the water is warmer and softer. You swim upstream farther than usual. The water grows fresher, the bottom turns silty, and the banks narrow. There is fish here, but you have not heard your kin for a long time.",
+    "choices": [
+      {
+        "label": "Turn around and go back to the sea",
+        "outcome": {
+          "text": "You turn back. The water becomes salty and cold again, and familiar voices whistle nearby."
+        }
+      },
+      {
+        "label": "Keep going until the current ends",
+        "outcomes": [
+          {
+            "text": "You reach the rapids and find good fish there. The way back will take time, but you have eaten well."
+          },
+          {
+            "text": "The fresh water is warm. Your skin comes off in pieces, you cannot eat, and your strength melts away. The way back turns out to be too long.",
+            "die": "Went too far up the river"
+          }
+        ]
+      }
+    ]
+  },
+  "bg_estuary_traffic": {
+    "text": "The river mouth is clogged with ships: cargo vessels, ferries, tourist boats. The world's southernmost population of belugas lives here, and it is small. The roar of motors drowns out your whistles, and everything washed from the factories flows into the water from the shores.",
+    "choices": [
+      {
+        "label": "Retreat to a side bay where it is quieter",
+        "outcomes": [
+          {
+            "text": "The bay is quiet. You feed and hear your kin in the distance without straining your voice."
+          },
+          {
+            "text": "There is little fish in the bay. You return to the main channel hungry."
+          }
+        ]
+      },
+      {
+        "label": "Keep feeding in the main channel",
+        "outcomes": [
+          {
+            "text": "There is fish here, and you eat your fill, deftly dodging ships."
+          },
+          {
+            "text": "A ship passes too close. The propeller strikes you, and you are left with a deep scar."
+          }
+        ]
+      }
+    ]
+  },
+  "bg_saguenay": {
+    "text": "In autumn you head for the Saguenay fjord. Narrow dark water between high banks, where the echo bounces many times off the cliffs. Belugas once came here in autumn and even farther up the river, past Quebec.",
+    "choices": [
+      {
+        "label": "Go deep into the fjord",
+        "outcomes": [
+          {
+            "text": "The echo bounces off the cliffs, and you hear every whistle of the pod as if it were beside you. You stay a long time."
+          },
+          {
+            "text": "The fjord is crowded and noisy with boats. You leave quickly."
+          }
+        ]
+      },
+      {
+        "label": "Stay at the river mouth",
+        "outcome": {
+          "text": "You feed in familiar water, where you know every bank and current."
+        }
+      }
+    ]
+  },
+  "cd_echelon": {
+    "text": "The pod moves fast, and you are very small. Your mother keeps you right at her side, in the stream of water she creates as she moves. This is called echelon swimming: you barely paddle, yet you keep up with everyone.",
+    "choices": [
+      {
+        "label": "Stay in your mother's flow",
+        "outcome": {
+          "text": "You spend little strength and do not fall behind. By evening you simply fall asleep as you move."
+        }
+      },
+      {
+        "label": "Try swimming on your own",
+        "outcomes": [
+          {
+            "text": "You swim out to the side, and manage to hold the pace for only a few minutes. Your mother puts you back in place with one nudge."
+          },
+          {
+            "text": "You fall behind, and the pod moves on. Your mother comes back, but strength and time are lost."
+          }
+        ]
+      }
+    ]
+  },
+  "cd_biscay_winter": {
+    "text": "Late winter in the Bay of Biscay. Sardines and anchovies stand thick along the shelf, and the pod follows them. Nearby move pair trawlers, two boats towing one net. In such weeks many dead dolphins are found on the French coast.",
+    "choices": [
+      {
+        "label": "Move off the shelf into the deep",
+        "outcomes": [
+          {
+            "text": "You lead the pod away from the boats. There is less fish, but the water beneath you is deeper and calmer."
+          },
+          {
+            "text": "The pod does not listen and stays on the shelf. You follow, and it is hungry in the deep."
+          }
+        ]
+      },
+      {
+        "label": "Stay at the shelf with the shoal",
+        "outcomes": [
+          {
+            "text": "The shoal is thick, and you eat your fill, while the boats pass to one side."
+          },
+          {
+            "text": "A huge net closes around the shoal, and you find yourself inside. There is no way out.",
+            "die": "Caught in a pair trawl"
+          }
+        ]
+      }
+    ]
+  },
+  "pk_warm_current": {
+    "text": "The Gulf Stream veers away from the coast farther than usual, and the warm water carries you toward a shoal. You can see little up close, and you do not like the direction. More than once this is exactly how small sperm whales have ended up on a beach.",
+    "choices": [
+      {
+        "label": "Turn toward the open ocean",
+        "outcomes": [
+          {
+            "text": "You move away from the shoal and return to deep water. The shore stays somewhere beyond the horizon."
+          },
+          {
+            "text": "The current is stronger than you thought. You barely make it out to the deep."
+          }
+        ]
+      },
+      {
+        "label": "Follow the warm water while you look for food",
+        "outcomes": [
+          {
+            "text": "The current carries you onto squid, and you eat your fill."
+          },
+          {
+            "text": "The bottom rises too fast, and you do not realize you are in the shallows until it is too late.",
+            "die": "Stranded"
+          }
+        ]
+      }
+    ]
+  },
+  "pk_plastic_bag": {
+    "text": "A pale, soft lump hangs in the water. You catch it with your echo: it looks like a squid, and you feed on squid. But it does not move and gives off no light. In the stomachs of small sperm whales stranded on beaches, plastic is sometimes found.",
+    "choices": [
+      {
+        "label": "Grab it before it drifts away",
+        "outcomes": [
+          {
+            "text": "It is just a scrap, and you spit it out as soon as you taste it."
+          },
+          {
+            "text": "The plastic lodges in your stomach. You weaken, stop eating and do not have time to understand what is happening to you.",
+            "die": "Swallowed plastic mistaken for squid"
+          }
+        ]
+      },
+      {
+        "label": "Leave it alone and go deeper",
+        "outcome": {
+          "text": "You leave it swaying in the deep. A few days later you find real squid."
+        }
+      }
+    ]
+  },
+  "pk_nursing_year": {
+    "text": "The calf beside you is longer than a meter. You nurse it for about a year, but you are seen so rarely that no one can say for sure. You travel along dark water, and it stays close: the shore is dangerous for you both.",
+    "choices": [
+      {
+        "label": "Keep to deep water away from shore",
+        "outcome": {
+          "text": "You go into the open ocean, where the chances of getting tangled in the shallows are lower. The calf quickly gains weight."
+        }
+      },
+      {
+        "label": "Go closer to shore for food",
+        "outcomes": [
+          {
+            "text": "You catch squid along the slope and return well fed."
+          },
+          {
+            "text": "You notice the shallows are near only when the calf is already starting to panic. The two of you barely get away."
+          }
+        ]
+      }
+    ]
+  }
+}

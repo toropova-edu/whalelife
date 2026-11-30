@@ -79,6 +79,9 @@ export function has(id) {
   return Boolean(manifest[id]);
 }
 
+/** Записать id как «желаемые» (запрошенные), даже если арта для них нет: нужно для списка художнику. */
+export function noteWanted(ids) { for (const id of ids) requested.add(id); }
+
 /** Все id, которые игра успела запросить. Нужно, чтобы собрать список арта для художника. */
 export function requestedSlots() {
   return [...requested].sort();

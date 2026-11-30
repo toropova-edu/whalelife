@@ -16,13 +16,31 @@ import * as history from './history.js';
 import * as session from './session.js';
 import * as ui from './ui.js';
 import { renderCard, deliverCard } from './share.js';
-import { STR } from './strings.js';
+import * as achievements from './achievements.js';
+import { epitaphFor, earned } from './meta.js';
+import { STR, setLang } from './strings.js';
+import './strings.en.js';
 
 const params = new URLSearchParams(location.search);
 let content;
 
+const LANG_KEY = 'whalelife.lang';
+const startLang = () => params.get('lang') ?? localStorage.getItem(LANG_KEY) ?? (navigator.language?.startsWith('ru') ? 'ru' : 'en');
+
+async function loadLang(lang) {
+  setLang(lang);
+  content = await loadContent(lang);
+  engine.setTextHelpers({ names: content.names?.names, roleWords: content.names?.roleWords, years: (n) => STR.years(n) });
+  try { localStorage.setItem(LANG_KEY, STR.langCode); } catch { /* хранилище недоступно */ }
+}
+
+async function switchLang() {
+  await loadLang(STR.langCode === 'ru' ? 'en' : 'ru');
+  toTitle();
+}
+
 async function boot() {
-  content = await loadContent();
+  await loadLang(startLang());
   await assets.load();
   ui.initArtToggle();
   if (params.has('debug')) startDebugPanel();
@@ -40,6 +58,9 @@ function toTitle() {
     onBegin: () => confirmNewLife(saved, () => startLife()),
     onChoose: () => confirmNewLife(saved, toChooseSpecies),
     onHistory: toHistory,
+    onAchievements: toAchievements,
+    onLang: switchLang,
+    achievementsCount: Object.keys(achievements.all()).length,
     onResume: () => resumeLife(saved),
   });
 }
@@ -86,6 +107,10 @@ function toChooseEra(species, sex, region) {
   });
 }
 
+function toAchievements() {
+  ui.achievementsScreen({ list: content.achievements, have: achievements.all(), onBack: toTitle });
+}
+
 function toHistory() {
   ui.historyScreen({
     lives: history.all(),
@@ -113,11 +138,14 @@ function startLife(chosen) {
   const forced = chosen ?? { species: params.get('species'), sex: params.get('sex'), region: params.get('region'), era: params.get('era') };
   const birth = engine.rollBirth(rng, content, forced);
   const life = engine.createLife(birth, rng);
+  const era = eraOf(birth.birthYear);
+  life.eraId = era?.id ?? null;
 
   session.save(life, rng);
-  const era = content.eras.find((e) => birth.birthYear >= e.years[0] && birth.birthYear <= e.years[1]) ?? null;
   ui.birthScreen({ species: life.species, sex: life.sex, region: birth.region, era, birthYear: birth.birthYear, onStart: () => step(life, rng) });
 }
+
+const eraOf = (year) => content.eras.find((e) => year >= e.years[0] && year <= e.years[1]) ?? null;
 
 function resumeLife(saved) {
   if (!saved) return toTitle();
@@ -131,6 +159,7 @@ function step(life, rng) {
   ui.eventScreen({
     life,
     event,
+    ocean: content.ocean?.states.find((s) => s.id === life.ocean) ?? null,
     choices: engine.visibleChoices(life, event),
     onChoose: (i) => {
       const flagsBefore = new Set(Object.keys(life.flags));
@@ -167,6 +196,10 @@ function notesFor(life, flagsBefore, offspringBefore, delta = {}) {
 
 function finish(life) {
   const summary = engine.summarize(life);
+  const ctx = { history: history.all(), eras: content.eras };
+  const epitaph = epitaphFor(summary, content.epitaphs, ctx)?.text ?? null;
+  const fresh = earned(summary, content.achievements, ctx).filter((a) => achievements.unlock([a.id]).length);
+  summary.epitaph = epitaph;
   history.add(summary);
   session.clear();
   // Карточка рисуется один раз: показывается на экране и уходит в файл.
@@ -174,6 +207,8 @@ function finish(life) {
   ui.summaryScreen({
     life,
     summary,
+    epitaph,
+    fresh,
     onNewLife: toTitle,
     cardImage,
     onSaveImage: async () => {
@@ -188,12 +223,12 @@ function startDebugPanel() {
   const panel = document.createElement('pre');
   panel.id = 'debug-slots';
   document.body.append(panel);
-  const render = () => { panel.textContent = ['Слоты арта:', ...assets.requestedSlots()].join('\n'); };
+  const render = () => { panel.textContent = [STR.artMissing, ...assets.requestedSlots()].join('\n'); };
   new MutationObserver(render).observe(document.getElementById('app'), { subtree: true, childList: true });
   render();
 }
 
 boot().catch((err) => {
   console.error(err);
-  document.getElementById('stage').textContent = `Ошибка запуска: ${err.message}`;
+  document.getElementById('stage').textContent = STR.bootError(err.message);
 });

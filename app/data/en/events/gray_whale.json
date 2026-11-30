@@ -1,0 +1,136 @@
+{
+  "gw_lagoon_birth": {
+    "text": "You were born in a warm lagoon in Baja California, where the shallow water protects against predators. Mothers gather here from all over the Pacific. The lagoon is full of splashing, snorting and the heavy smell of nursing whales.",
+    "choices": [
+      { "label": "Stay near your mother in the shallowest spot", "outcome": { "text": "You lie in the shallows, and lazy waves rock you like a cradle. Your mother dozes beside you, and you need no ocean." } },
+      { "label": "Explore the lagoon", "outcomes": [
+        { "text": "You swim along the shore and discover soft sandy bottom, shells, gulls. You can play here until evening." },
+        { "text": "You swim into a shallow channel and nearly run aground. Your mother snorts so loudly that the whole lagoon hears." }
+      ] }
+    ]
+  },
+  "gw_first_migration": {
+    "text": "Spring arrives, and your mother turns north. Ahead is the longest journey of any mammal on Earth: more than eight thousand kilometers along the coast to the Arctic waters where you will feed. You are still small, but you go.",
+    "choices": [
+      { "label": "Keep right by the shore, in the surf zone", "outcomes": [
+        { "text": "Your mother leads you through the surf foam, and you feel the water press against your sides. It is hard, but deep-water predators cannot reach you there." },
+        { "text": "The waves fling you against rocks, and you get scrapes on your side. Your mother patiently leads you on." }
+      ] },
+      { "label": "Go farther out to sea, to be faster", "outcomes": [
+        { "text": "You travel in open water, quick and easy. Dolphins accompany you along the way, and your mother smiles." },
+        { "text": "Open water hides danger: black fins appear on the horizon. Your mother turns sharply toward shore." }
+      ] }
+    ]
+  },
+  "gw_orca_gauntlet": {
+    "text": "Monterey Bay. The water smells of blood from other hunts. Dark fins appear on the horizon: a pack of orcas, and they are not in your path by chance. Your mother notices them before you do.",
+    "choices": [
+      { "label": "Press against your mother and swim right by the shore", "outcomes": [
+        { "text": "Your mother shields you with her body, and the orcas circle for hours. They do not dare a real attack, and by evening they leave. You breathe so fast your head spins." },
+        { "text": "The hunt lasts many hours. Your mother bleeds but does not give up, and at last the orcas back off. You both stay alive, though there are scars enough for a lifetime." },
+        { "text": "The orcas skillfully separate you from your mother. After that everything happens too fast.", "die": "Orca attack during the first migration" }
+      ] },
+      { "label": "Hide in the kelp", "outcomes": [
+        { "text": "You bury yourself in thick kelp, and the giant stalks close over you. The orcas do not find you, and your mother calls until she hears an answer." },
+        { "text": "The thicket does not help: the orcas recognize your shadow by sound. It is over quickly.", "die": "Orca attack during the first migration" }
+      ] }
+    ]
+  },
+  "gw_mud_feeding": {
+    "text": "You lie on your side and draw a layer of bottom silt into your mouth, then strain it through your baleen and release a cloud of muddy water. What stays inside are amphipods: tiny crustaceans, your daily bread. Gulls are already circling behind you, catching what you stir up.",
+    "choices": [
+      { "label": "Dig with your right side, as always", "outcome": { "text": "The right side of your snout is worn smooth, and the baleen on that side is shorter. You are right-sided, and the seabed knows it. The catch is rich, and the gulls are delighted." } },
+      { "label": "Try your left side", "outcomes": [
+        { "text": "Your left side is clumsy, but the bottom here is softer, and you manage. It feels as if you are learning your work anew." },
+        { "text": "The left side works poorly: you lose a heap of crustaceans and tire. By evening you go back to your usual side." }
+      ] }
+    ]
+  },
+  "gw_friendly_lagoon": {
+    "text": "You are back in the lagoon where you were born. Small boats float above the water, and in them people reach out their hands to you. Mothers with calves are already approaching them on their own: they tolerate it, and sometimes enjoy it, when they are scratched on the nose.",
+    "choices": [
+      { "label": "Swim up and let yourself be stroked", "outcomes": [
+        { "text": "A human hand touches your snout, and you go still. The people cry and laugh at once. You will remember this all your life." },
+        { "text": "You come too close and bump the boat with your nose. The people squeal, and you shyly move away." }
+      ] },
+      { "label": "Keep your distance", "outcome": { "text": "You stay at a distance, in a quiet corner of the lagoon. The people in the boats wave after you in disappointment." } }
+    ]
+  },
+  "gw_thin_year": {
+    "text": "The crustaceans are gone. The ice in the northern seas is melting ahead of schedule, and the bottom where you always fed is empty. Your ribs show under your skin, your body is light, and your breathing is quick. Many of your kind have not returned from the north.",
+    "choices": [
+      { "label": "Go farther north, into the Chukchi Sea", "outcomes": [
+        { "text": "You follow the ice edge and find unfamiliar bottom, thick with crustaceans. A month later you are putting on fat again. Now you know a new road." },
+        { "text": "The journey wears you out so much that you barely hold at the surface. But there is food in place, and you stay alive." }
+      ] },
+      { "label": "Stay in the familiar places", "outcomes": [
+        { "text": "There is little food, but enough to scrape by. You grow thin, but you live." },
+        { "text": "The hunger drags on. You lose your strength and never rise again.", "die": "Starvation: fewer amphipods" }
+      ] }
+    ]
+  },
+  "gw_varvara": {
+    "text": "You travel along the northern shore like your ancestors, but something makes you turn aside. To the east. You suddenly notice that you are going where you have never been, and that no one stopped you.",
+    "choices": [
+      { "label": "Cross the whole ocean", "outcomes": [
+        { "text": "You travel thousands of miles without meeting a single familiar face. After months you reach a shore that is not in your memory. You are the first in your family to cross an entire ocean." },
+        { "text": "Over thousands of miles you lose count of the days. When you finally find land, you are too weak to enjoy it." },
+        { "text": "The road proves longer than you reckoned. Your strength gives out in the middle of the ocean.", "die": "Died on a long ocean crossing" }
+      ] },
+      { "label": "Return to the familiar route", "outcome": { "text": "You force yourself to turn back and find the familiar shoals. But deep down a question remains: what if you had gone?" } }
+    ]
+  },
+  "gw_rig": {
+    "text": "Platforms stand along the shore where you feed. In the evening a film of oil is visible on the water, and at night the air hums with test explosions. There are plenty of amphipods here, but it is also very loud.",
+    "choices": [
+      { "label": "Feed by the platforms while there is food", "outcomes": [
+        { "text": "The noise does not stop, but the crustaceans are good, and you quickly gain weight. You get used to it, like bad weather." },
+        { "text": "After a few weeks you notice that you hear your kin worse, and you cannot understand why." }
+      ] },
+      { "label": "Move to another shore", "outcome": { "text": "You travel for several days and find a quiet cove. There are fewer crustaceans, but nobody is shooting into the water." } }
+    ]
+  },
+  "gw_lice": {
+    "text": "The skin on your back itches. White and orange patches of barnacles and whale lice cover you from head to tail. Gulls sometimes peck at them, but it is not enough. Each of your sides is now like a map of a foreign country.",
+    "choices": [
+      { "label": "Rub against the pebbles by the shore", "outcomes": [
+        { "text": "You rub your side against the stones, and the itch recedes. The parasites stay put, but you get a brief relief." },
+        { "text": "The stones cut your skin, and it is left with bloody streaks. The itch remains, and pain is added to it." }
+      ] },
+      { "label": "Put up with it", "outcome": { "text": "You get used to it. In a couple of weeks you no longer notice that your skin lives a life of its own." } }
+    ]
+  },
+  "gw_mating_trio_f": {
+    "text": "Two males swirl around you. Gray whales like to do things in threes: one helps, the other tries, and it is hard to say where love ends and struggle begins. You can decide for yourself what you want.",
+    "choices": [
+      { "label": "Accept both males", "outcomes": [
+        { "text": "You roll onto your side, and the two males support you from both sides. A year later you are carrying a calf." },
+        { "text": "The males shove and get in each other's way. After a few hours it all comes to nothing." }
+      ] },
+      { "label": "Swim away from both", "outcome": { "text": "You turn sharply, and the males are left behind. You are alone, and you chose it yourself." } }
+    ]
+  },
+  "gw_mating_trio_m": {
+    "text": "A female accepts courtship, and your rival is already circling beside her. Gray whales like to do things in threes: if you support her while the rival does his part, you may come out ahead too.",
+    "choices": [
+      { "label": "Support the female, helping the rival", "outcomes": [
+        { "text": "You hold the female while the rival does his work. A year later your contribution pays off: the female gives birth, and you may well be the father." },
+        { "text": "The rival proves quicker, and you remain only a helper. The season brings you no offspring." }
+      ] },
+      { "label": "Push the rival away and act yourself", "outcomes": [
+        { "text": "You shove the rival and take the initiative. The female consents, and a year later you become a father." },
+        { "text": "The rival is stronger: you are thrown aside, taking a blow. The season is lost." }
+      ] }
+    ]
+  },
+  "gw_bering_ice": {
+    "text": "The Bering Sea. It is spring here, and the ice edge is retreating north. There are so many amphipods under it that the bottom looks like a squirming carpet. Overhead are the crack of ice floes and the cries of birds.",
+    "choices": [
+      { "label": "Feed under the ice edge", "outcomes": [
+        { "text": "You eat as in childhood: without counting, without haste. The ice hums overhead, and you listen and chew." },
+        { "text": "The ice has closed, and your breathing hole is gone. You barely find another before the air runs out." }
+      ] },
+      { "label": "Keep to open water", "outcome": { "text": "You stay by the edge and eat cautiously. There is less food, but free water for a breath is always near." } }
+    ]
+  }
+}

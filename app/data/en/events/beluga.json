@@ -1,0 +1,265 @@
+{
+  "bg_birth": {
+    "text": "You are born a grey calf in cold water, at the mouth of a wide Arctic river. All around you in the shallows are dozens of mothers with their young, every one of them white as snow. You are dark as stone for now, but in time you will turn white too.",
+    "choices": [
+      {
+        "label": "Stay pressed against your mother",
+        "outcome": {
+          "text": "You lie against her white flank, and the warm water laps softly around you. Your mother makes a quiet, whistling twitter, and you answer in the same way."
+        }
+      },
+      {
+        "label": "Try talking to the other calves",
+        "outcomes": [
+          {
+            "text": "You whistle, twitter and click, and suddenly realize that someone is listening. The calves answer, and the conversation goes on all day."
+          },
+          {
+            "text": "You call out too loudly, and your mother quickly leads you away from the annoyed adults."
+          }
+        ]
+      }
+    ]
+  },
+  "bg_moult": {
+    "text": "Summer comes, and your whole skin begins to peel. Belugas gather in river mouths where the water is shallow and warm, and rub against the pebbles to shed the old layer. It is one huge communal bath.",
+    "choices": [
+      {
+        "label": "Rub against the pebbles with the others",
+        "outcomes": [
+          {
+            "text": "You roll along the stony bottom, and the old skin comes off in tatters. The new skin underneath is smooth and white. You feel as if you have been born again."
+          },
+          {
+            "text": "You overdo it and scrape your flank raw. The wound takes a long time to heal."
+          }
+        ]
+      },
+      {
+        "label": "Stay in the deep and put up with the itch",
+        "outcome": {
+          "text": "You keep away from the crowd. Your skin sheds more slowly, but it is quiet around you."
+        }
+      }
+    ]
+  },
+  "bg_canary": {
+    "text": "All around you there is whistling, clicking, twittering, cooing. The whole pod is talking, discussing food, weather and gossip. Sailors once called you the canaries of the sea, because you could be heard even through a ship's hull.",
+    "choices": [
+      {
+        "label": "Join the conversation",
+        "outcomes": [
+          {
+            "text": "You whistle and twitter, and the pod answers. You learn the news about fish and ice, and hear about other people's calves and some old grudges."
+          },
+          {
+            "text": "You get carried away with the chatter, and one of the elders hushes you. It is time to be quiet."
+          }
+        ]
+      },
+      {
+        "label": "Listen in silence, shaping your forehead into different expressions",
+        "outcome": {
+          "text": "You lie at the surface and change the shape of your forehead like a smile. The old belugas smile back. Sometimes words are unnecessary."
+        }
+      }
+    ]
+  },
+  "bg_ice_trap": {
+    "text": "The ice comes suddenly. In a single night the bay is covered with a solid shell, and the whole pod is shut into a small patch of open water. Air reaches you only through a narrow crack, and every breath counts.",
+    "choices": [
+      {
+        "label": "Stay together and breathe in turns",
+        "outcomes": [
+          {
+            "text": "The pod breathes in turns until the wind changes direction. The ice cracks, and you break free. A few of your kin are lost."
+          },
+          {
+            "text": "The wind does not change. The crack narrows and closes.",
+            "die": "Ice trap"
+          }
+        ]
+      },
+      {
+        "label": "Take the risk and look for a way out under the ice",
+        "outcomes": [
+          {
+            "text": "You swim under the ice for several kilometers and find a gap. You call the others, and half the pod follows you."
+          },
+          {
+            "text": "There is not enough air. Darkness closes over you.",
+            "die": "Suffocated under the ice"
+          }
+        ]
+      }
+    ]
+  },
+  "bg_polluted_estuary": {
+    "text": "The river mouth where you were born has changed. The water has grown murkier, the banks are locked in concrete, and an oily film spreads over the bottom. The fish here taste fine, but your kin grow weak and die more and more often. Something about them is wrong.",
+    "choices": [
+      {
+        "label": "Move to another river mouth and look for new places",
+        "outcome": {
+          "text": "You travel for weeks and find a clean river. The fish are easier to catch here, and you stay a long time, though you miss your home waters."
+        }
+      },
+      {
+        "label": "Stay: this is your home",
+        "outcomes": [
+          {
+            "text": "You stay, and life goes on as before. But at night you feel a strange weariness in your body."
+          },
+          {
+            "text": "The poison has built up in your body too much. You grow weak and never rise again.",
+            "die": "Sickness from polluted water"
+          }
+        ]
+      }
+    ]
+  },
+  "bg_harness": {
+    "text": "Something strange lies on the bottom: a light strap with a buckle and a mount for a camera. It smells of humans. You notice a small boat approaching, and the people in it politely hold out a hand.",
+    "choices": [
+      {
+        "label": "Swim closer and let them put the harness on",
+        "outcomes": [
+          {
+            "text": "You get used to the people, and they get used to you. You chase balls, bring back lost things and become the village favorite. But you will never again have your old free life."
+          },
+          {
+            "text": "The harness chafes your skin, and you struggle to get it off. You never trust boats again."
+          }
+        ]
+      },
+      {
+        "label": "Dive and go back to your own",
+        "outcome": {
+          "text": "You slip away from the boat, and the harness stays on the bottom. Your own pod matters more."
+        }
+      }
+    ]
+  },
+  "bg_captors": {
+    "text": "Two boats move in step and noisily. A net is stretched between them, and you hear mothers calling their calves. The boats are trying to drive you toward the shallows, where you can be caught.",
+    "choices": [
+      {
+        "label": "Dive deep and break away",
+        "outcomes": [
+          {
+            "text": "You slip under the edge of the net, and several of your kin follow you. The rest are caught, and the echo of their cries stays in the water."
+          },
+          {
+            "text": "The net closes faster. You are pulled out of the water and will never see the ocean again.",
+            "die": "Taken into captivity"
+          }
+        ]
+      },
+      {
+        "label": "Call the others and break through together",
+        "outcomes": [
+          {
+            "text": "You cry out loudly, and the pod gathers quickly. Together you strike the net, and it tears."
+          },
+          {
+            "text": "The net is too strong. You are surrounded and hauled out one by one.",
+            "die": "Taken into captivity"
+          }
+        ]
+      }
+    ]
+  },
+  "bg_orca_arctic": {
+    "text": "The orcas come fast, and their whistles carry from afar. The ice used to protect you from them, but now it melts early. The pod huddles in a shallow bay, and everyone is silent so as not to give themselves away.",
+    "choices": [
+      {
+        "label": "Retreat into a shallow estuary the big orcas will not enter",
+        "outcomes": [
+          {
+            "text": "You swim up the river until the water is too shallow for orcas. They circle at the entrance and leave."
+          },
+          {
+            "text": "The orcas follow you and manage to seize one of the weak. The rest reach safety."
+          }
+        ]
+      },
+      {
+        "label": "Hide together under an ice floe",
+        "outcomes": [
+          {
+            "text": "The pod presses against the ice and holds its breath. The orcas pass over you and go away."
+          },
+          {
+            "text": "The ice is thin, and the orcas break it from above.",
+            "die": "Orca attack"
+          }
+        ]
+      }
+    ]
+  },
+  "bg_face": {
+    "text": "You have a bulge on your forehead that you can change: squeeze it, puff it out, stretch it. These are muscles, and you use them the way people use their faces. Today you have decided to put on a show.",
+    "choices": [
+      {
+        "label": "Make funny faces at the other belugas",
+        "outcome": {
+          "text": "You puff out your forehead, then pull it in, then pretend to be upset. The whole pod roars with laughter, and you feel like a performer."
+        }
+      },
+      {
+        "label": "Blow a bubble ring",
+        "outcomes": [
+          {
+            "text": "You release a perfect ring, and it rises to the surface, trembling. The calves reach for it as if for a toy."
+          },
+          {
+            "text": "The ring comes out crooked and bursts. Everyone laughs, and so do you."
+          }
+        ]
+      }
+    ]
+  },
+  "bg_narwhal": {
+    "text": "A pod of narwhals is passing nearby: spotted, with long tusks. You are relatives, though you do not know it. They call you to join them, and there is something familiar in their whistles.",
+    "choices": [
+      {
+        "label": "Join the narwhals for a few weeks",
+        "outcomes": [
+          {
+            "text": "You spend time with these strange distant cousins, learning their ways. When you part, you feel you have become a little different."
+          },
+          {
+            "text": "You stay longer than you should have. A year later a calf swims beside you, half beluga, half narwhal."
+          }
+        ]
+      },
+      {
+        "label": "Stay with your own",
+        "outcome": {
+          "text": "You politely decline. The narwhals shrug their flippers and move on, and you go back to your own."
+        }
+      }
+    ]
+  },
+  "bg_cook_inlet": {
+    "text": "You live in a small inlet where very few of you are left: a few hundred in the whole bay. You recognize acquaintances by their voices, but you rarely see strangers. Ports are being built all around, ships hum, and drilling rigs roar.",
+    "choices": [
+      {
+        "label": "Stay in your home bay despite the noise",
+        "outcome": {
+          "text": "You hold on here, where you were born. The noise gradually becomes part of your life. There are very few of you, but you do not leave."
+        }
+      },
+      {
+        "label": "Leave and look for a quieter place",
+        "outcomes": [
+          {
+            "text": "You find a quiet cove where you can feed and raise calves. The others have not yet realized how lucky you are."
+          },
+          {
+            "text": "The search drags on, and you return to the old bay, having lost a season."
+          }
+        ]
+      }
+    ]
+  }
+}

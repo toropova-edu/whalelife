@@ -1,0 +1,41 @@
+{
+  "names": [
+    "Ray",
+    "Foam",
+    "Tide",
+    "Echo",
+    "Gale",
+    "Amber",
+    "Shadow",
+    "Chime",
+    "North",
+    "Ripple",
+    "Breeze",
+    "Mist",
+    "Gleam",
+    "Calm",
+    "Dawn",
+    "Ice",
+    "Crag",
+    "Bell",
+    "Sail",
+    "Anchor",
+    "Cape",
+    "Lagoon",
+    "Song",
+    "Whistle",
+    "Wake",
+    "Reed",
+    "Silver",
+    "Wave",
+    "Surf",
+    "Drift"
+  ],
+  "roleWords": {
+    "mother": "your mother",
+    "friend": "a friend",
+    "mate": "your mate",
+    "rival": "a rival",
+    "calf": "your calf"
+  }
+}

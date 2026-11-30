@@ -1,0 +1,68 @@
+{
+  "rc_shelf_break": {
+    "text": "You live almost entirely in one strip of sea: where the shallow shelf drops off into a canyon, at depths of one hundred to four hundred meters. Your world fits into a narrow ribbon at the edge of the shelf, about a hundred kilometers from the coast of Florida. Today the fish stand a little off the usual path.",
+    "choices": [
+      {
+        "label": "Follow the fish beyond the strip",
+        "outcomes": [
+          {
+            "text": "You go out to unfamiliar depths and find dense shoals. You return well fed, remembering the new place."
+          },
+          {
+            "text": "You leave the familiar strip and feel it is quiet and empty all around. You return with nothing."
+          }
+        ]
+      },
+      {
+        "label": "Stay at the edge of the shelf",
+        "outcome": {
+          "text": "You stay in your familiar ribbon at the shelf edge and feed on what there is. Here you know every turn."
+        }
+      }
+    ]
+  },
+  "rc_fifty": {
+    "text": "You do not need to count to feel it: there are few of you here. By scientists' estimates, there are only about fifty individuals of your kind, and all of them live in one canyon. Every moan you hear from afar is almost certainly one you already know.",
+    "choices": [
+      {
+        "label": "Call and wait for an answer",
+        "outcomes": [
+          {
+            "text": "A few hours later a familiar voice answers. You go toward it and stay together for several weeks."
+          },
+          {
+            "text": "No one answers. You go on, and feel the silence thicken."
+          }
+        ]
+      },
+      {
+        "label": "Stay quiet and save your strength",
+        "outcome": {
+          "text": "You keep quiet and feed. There is no one to call, and no need."
+        }
+      }
+    ]
+  },
+  "bj_finless_neighbour": {
+    "text": "At a bend in the river another creature surfaces next to you: dark, with no fin on its back, smaller than you. It is a finless porpoise, your neighbor on the river. She lives right here and eats the same fish, but speaks differently.",
+    "choices": [
+      {
+        "label": "Share the shallows and feed side by side",
+        "outcomes": [
+          {
+            "text": "You feed side by side without getting in each other's way. Together you notice where the fish stand thickest."
+          },
+          {
+            "text": "There is not enough fish for two, and you part ways along different banks."
+          }
+        ]
+      },
+      {
+        "label": "Go into the deep and keep your distance",
+        "outcome": {
+          "text": "You go into deep water, where you are alone. It is quieter and roomier, though the fish are scarcer there."
+        }
+      }
+    ]
+  }
+}

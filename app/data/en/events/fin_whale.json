@@ -1,0 +1,99 @@
+{
+  "fw_calf_speed": {
+    "text": "You were born into a family called the greyhounds of the ocean. Your mother moved so fast that you could barely keep up. You are still small, but you already feel the water itself wanting to flow past you.",
+    "choices": [
+      { "label": "Try to catch up with your mother", "outcomes": [
+        { "text": "You squeeze everything out of yourself and catch her on a turn. Your mother snorts, pleased. You quickly learn to move in her rhythm." },
+        { "text": "You cannot keep up and fall behind. Your mother returns and patiently leads you alongside until you gather strength." }
+      ] },
+      { "label": "Go slower and save your strength", "outcome": { "text": "You go at your own pace. Your mother glances back, but waits. You will not get faster, but you will not tire." } }
+    ]
+  },
+  "fw_race": {
+    "text": "A ship is passing nearby, huge and unwieldy, and you are bored. You accelerate to thirty-odd kilometers an hour, and the water behind you boils. You are probably the fastest thing in the ocean, and that thing is you.",
+    "choices": [
+      { "label": "Overtake the ship and show who is boss here", "outcomes": [
+        { "text": "You pass the ship by three hull lengths, and the people aboard lean over the side. No one believes it is possible. You dive, pleased." },
+        { "text": "You are too close to the hull, and the propeller grazes your tail. You get a deep cut, but you live." }
+      ] },
+      { "label": "Do not get involved", "outcome": { "text": "You stay aside. You have speed in reserve, but you need not show it to everyone." } }
+    ]
+  },
+  "fw_lunge": {
+    "text": "Ahead is a shoal. You accelerate and with a final burst roll onto your right side, open your mouth and take in an enormous gulp of water, and herring with it. The white side of your lower jaw flashes, and the shoal scatters in every direction.",
+    "choices": [
+      { "label": "Lunge again at once", "outcomes": [
+        { "text": "The shoal gathers again, and you attack once more. You eat your fill, barely catching your breath." },
+        { "text": "The fish scatter too widely. You tire, but you have eaten enough for today." }
+      ] },
+      { "label": "Wait for the shoal to gather itself", "outcome": { "text": "You circle at a distance while the herring settle. Then a new lunge, and your catch is bigger than the last." } }
+    ]
+  },
+  "fw_20hz": {
+    "text": "You make the lowest sound your throat can make: twenty vibrations a second. It cannot be heard, only felt with the body. It travels across the ocean for hundreds of kilometers, and somewhere far off someone like you answers.",
+    "choices": [
+      { "label": "Join the chorus", "outcome": { "text": "You join a long chain of voices that stretches across the whole ocean. You feel part of something enormous." } },
+      { "label": "Stay silent and listen", "outcome": { "text": "You go still and listen. The distant voices sound like the beating of a huge heart. It is good simply to be in this sound." } }
+    ]
+  },
+  "fw_whaler": {
+    "text": "Far off you hear the drone of a ship unlike the others. It is coming straight at you, with a long iron structure at its bow. You hardly remember what a whaling ship is, but the elders in your family did not like the sound of its engine.",
+    "choices": [
+      { "label": "Dive deep and escape at depth", "outcomes": [
+        { "text": "You go down a kilometer and travel a long way in the dark. Overhead the drone gradually fades." },
+        { "text": "You miscalculated: the ship has time to come close. You hear a whistle, and the world turns red.", "die": "A whalers' hunt" }
+      ] },
+      { "label": "Flee at full speed", "outcomes": [
+        { "text": "You race as never before in your life. The ship is left far behind, and your heart pounds for several more hours." },
+        { "text": "The ship proves faster. All you remember after that is a whistle.", "die": "A whalers' hunt" }
+      ] }
+    ]
+  },
+  "fw_med_ferries": {
+    "text": "You travel through a sea that looks warm and quiet, where storms never come. But steamers pass here, fast and smooth as blades. They run along the shores where you feed, and you hear them only when they are already close.",
+    "choices": [
+      { "label": "Dive deep when you hear the drone", "outcomes": [
+        { "text": "You go down, and the ferry passes overhead. The drone makes you tremble, but you are unharmed." },
+        { "text": "You were too late. The ferry's hull grazes your back, leaving a long scar." }
+      ] },
+      { "label": "Keep far from shore", "outcome": { "text": "You head out to the open sea. Feeding is poorer here, but there is no such traffic." } }
+    ]
+  },
+  "fw_blue_hybrid": {
+    "text": "A blue whale is swimming nearby, almost your size. It sings low and strangely, as if in another language, but you understand everything. When there are so few whales on the horizon, any kindred body feels almost like family.",
+    "choices": [
+      { "label": "Swim beside it for a few weeks", "outcomes": [
+        { "text": "You feed together and sing to each other. After a month it leaves for the south, leaving you with a strange feeling of warmth." },
+        { "text": "You travel together longer than you should have. A year later you have a calf that no one can name: it sings with your voice but looks different." }
+      ] },
+      { "label": "Go your own way", "outcome": { "text": "You go your own way. The blue whale sings after you, and you hear it for a long time." } }
+    ]
+  },
+  "fw_herring_run": {
+    "text": "In spring an enormous shoal of herring heads for the shore, and all the water around turns silver. Gulls, seals and other whales are already hurrying to the feast. You can drive the fish toward shore or pick up what is left.",
+    "choices": [
+      { "label": "Drive the shoal to shore and cut off its retreat", "outcomes": [
+        { "text": "The shoal is pinned against the shallows, and you eat as long as your breath lasts. For the next week you do not even think about hunting." },
+        { "text": "You come too close to shore and touch the bottom with your belly. You will have to get out carefully." }
+      ] },
+      { "label": "Pick up what others leave", "outcome": { "text": "You slowly follow the main shoal, picking up the stragglers. Not a feast, but quite enough." } }
+    ]
+  },
+  "fw_companion": {
+    "text": "Fin whales more often keep in pairs than in herds. Not far from you swims another adult, about your age. It does not try to come closer, but does not leave either. Something tells you it would like to swim beside you.",
+    "choices": [
+      { "label": "Swim up and go together", "outcome": { "text": "You swim side by side, and your voices blend into one low drone. You say nothing, but you understand everything. Years later you are still together." } },
+      { "label": "Do not seek company", "outcome": { "text": "You do not change course, and in time the companion falls behind. Solitude suits you, until you notice that you have no one to share a find with." } }
+    ]
+  },
+  "fw_old_speed": {
+    "text": "You are no longer as fast as you used to be. Your body is heavier, your lunges shorter, but you remember what it was like when you were a greyhound of the ocean. The young ones race past, not noticing you.",
+    "choices": [
+      { "label": "Try to keep up with the young", "outcomes": [
+        { "text": "You squeeze out the last of your strength and keep pace with them for a few minutes. Then you fall behind, but you will remember those minutes forever." },
+        { "text": "Your heart pounds so hard that you barely hold at the surface. That was unnecessary." }
+      ] },
+      { "label": "Go slowly, as is more comfortable now", "outcome": { "text": "You take your time and notice what you have missed for years: the color of the water, the shape of the clouds, warm currents. Old age brings a different speed." } }
+    ]
+  }
+}

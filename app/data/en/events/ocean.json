@@ -1,0 +1,113 @@
+{
+  "oc_warm_krill": {
+    "text": "The water this year is warm as a bath. The krill you are used to meeting near the surface has gone deeper and farther. It is empty all around, and your stomach notices.",
+    "choices": [
+      {
+        "label": "Go after the cold water",
+        "outcomes": [
+          {
+            "text": "After a few days you find a cold current with food. At the cost of a few hundred kilometers, you eat your fill."
+          },
+          {
+            "text": "You travel for a long time and find only emptiness. You have to return with an empty stomach."
+          }
+        ]
+      },
+      {
+        "label": "Wait it out where you are",
+        "outcomes": [
+          {
+            "text": "A few weeks later the current changes, and the food returns."
+          },
+          {
+            "text": "The water stays warm, and you grow weak. You have to go looking for food on an empty belly."
+          }
+        ]
+      }
+    ]
+  },
+  "oc_warm_fish": {
+    "text": "A warm year. The usual fish have gone after cold water, and in their place has come an unfamiliar kind, fast and skinny. You try it, and it tastes like empty water.",
+    "choices": [
+      {
+        "label": "Follow the usual fish",
+        "outcomes": [
+          {
+            "text": "You find a shoal where the water is colder, and eat to build up reserves."
+          },
+          {
+            "text": "The shoal has gone too far. You return with an empty belly and weariness."
+          }
+        ]
+      },
+      {
+        "label": "Eat what is there",
+        "outcome": {
+          "text": "The new fish is not as nourishing, and you weaken slowly but surely. At least you do not spend strength on the journey."
+        }
+      }
+    ]
+  },
+  "oc_warm_bloom": {
+    "text": "The water near shore has taken on a strange color: reddish, murky, with the smell of rotting algae. A warm summer has fed the bloom, and with it poison has entered the water.",
+    "choices": [
+      {
+        "label": "Move into open water",
+        "outcome": {
+          "text": "You go far from shore, where the water is clean, and wait out the bloom there. There is less fish, but you are alive."
+        }
+      },
+      {
+        "label": "Stay near shore and feed",
+        "outcomes": [
+          {
+            "text": "The fish near shore are dense, and you eat them without noticing the strange aftertaste. The poison leaves only a slight weakness."
+          },
+          {
+            "text": "The poison builds up in your body faster than you expected. By evening you can no longer stay afloat.",
+            "die": "Poisoned during an algal bloom"
+          }
+        ]
+      }
+    ]
+  },
+  "oc_rich_year": {
+    "text": "This year is a rich one: the currents have brought so much food that fish run in a solid wall, and the birds over the water scream as if at a festival. Such years are rare.",
+    "choices": [
+      {
+        "label": "Feed as long as your strength lasts",
+        "outcome": {
+          "text": "You eat day and night. By the end of the season the fat has grown in a thick layer, and you feel you can do anything."
+        }
+      },
+      {
+        "label": "Call your kin",
+        "outcome": {
+          "text": "You sing about the shoal, and voices answer from every side. A feast of feeding goes on together."
+        }
+      }
+    ]
+  },
+  "oc_cold_ice": {
+    "text": "Winter came early and stayed long. Ice holds near the shore longer than usual, and the dark water between the floes grows ever narrower. The feeding grounds are still open, but for how long?",
+    "choices": [
+      {
+        "label": "Head for the ice edge before it closes",
+        "outcomes": [
+          {
+            "text": "You make it: the edge is rich in fish, and the ice has not yet closed. You eat your fill and leave."
+          },
+          {
+            "text": "The ice closes faster than you thought. You pick your way back along narrow cracks, spending a lot of strength."
+          }
+        ]
+      },
+      {
+        "label": "Go south ahead of time",
+        "outcome": {
+          "text": "You leave without waiting for the cold. The feeding is poorer, but you do not risk ending up under the ice."
+        }
+      }
+    ]
+  }
+}

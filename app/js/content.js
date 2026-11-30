@@ -8,17 +8,38 @@ async function getJson(url) {
   return res.json();
 }
 
-export async function loadContent() {
+/** Необязательный файл перевода: нет файла, значит остаётся русский текст. */
+async function getJsonOptional(url) {
+  try {
+    const res = await fetch(url);
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null;
+  }
+}
+
+export async function loadContent(lang = 'ru') {
   const manifest = await getJson('data/manifest.json');
   const speciesList = await getJson(manifest.species);
   const eras = await getJson(manifest.eras);
+  const tr = lang === 'ru' ? null : await loadTranslations(lang, manifest);
   const meters = await getJson(manifest.meters);
   const patches = await getJson(manifest.patches);
+  let names = manifest.names ? await getJson(manifest.names) : null;
+  const ocean = manifest.ocean ? await getJson(manifest.ocean) : null;
+  const epitaphs = manifest.epitaphs ? await getJson(manifest.epitaphs) : [];
+  const achievements = manifest.achievements ? await getJson(manifest.achievements) : [];
+  if (tr) {
+    applyTranslations({ speciesList, eras, epitaphs, achievements, ocean }, tr);
+    if (tr.names) names = { ...names, ...tr.names };
+  }
 
   const events = {};
   for (const file of manifest.events) {
     const list = await getJson(file);
+    const evTr = tr ? await getJsonOptional(`data/${lang}/events/${file.split('/').pop()}`) : null;
     for (const ev of list) {
+      if (evTr?.[ev.id]) applyEventTranslation(ev, evTr[ev.id]);
       if (events[ev.id]) console.warn(`Повторный id события: ${ev.id} (${file})`);
       events[ev.id] = ev;
     }
@@ -28,7 +49,49 @@ export async function loadContent() {
   applyPatches(events, patches);
   deriveMeterEffects(events, meters);
   validate(species, events, eras);
-  return { species, events, eras };
+  return { species, events, eras, names, ocean, epitaphs, achievements };
+}
+
+// ---- Переводы: data/<язык>/*.json накладываются на русские данные, id остаются теми же ----
+async function loadTranslations(lang, manifest) {
+  const get = (name) => getJsonOptional(`data/${lang}/${name}.json`);
+  const [species, eras, epitaphs, achievements, ocean, names] = await Promise.all(['species', 'eras', 'epitaphs', 'achievements', 'ocean', 'names'].map(get));
+  return { species, eras, epitaphs, achievements, ocean, names };
+}
+
+export function applyTranslations({ speciesList, eras, epitaphs, achievements, ocean }, tr) {
+  for (const s of speciesList) {
+    const t = tr.species?.[s.id];
+    if (!t) continue;
+    if (t.name) s.name = t.name;
+    for (const r of s.regions ?? []) {
+      const rt = t.regions?.[r.id];
+      if (rt?.name) r.name = rt.name;
+      if (rt?.desc) r.desc = rt.desc;
+    }
+  }
+  for (const e of eras) Object.assign(e, tr.eras?.[e.id] ?? {});
+  for (const e of epitaphs) if (tr.epitaphs?.[e.id]) e.text = tr.epitaphs[e.id];
+  for (const a of achievements) Object.assign(a, tr.achievements?.[a.id] ?? {});
+  for (const st of ocean?.states ?? []) Object.assign(st, tr.ocean?.[st.id] ?? {});
+}
+
+/** tr = { title?, text, choices: [{ label, outcome: { text, die }, outcomes: [{ text, die }] }] }: по порядку, как в русском событии. */
+export function applyEventTranslation(ev, tr) {
+  if (tr.title) ev.title = tr.title;
+  if (tr.text) ev.text = tr.text;
+  const patch = (o, t) => {
+    if (!o || !t) return;
+    if (t.text) o.text = t.text;
+    if (t.die && o.effects?.die) o.effects.die.label = t.die;
+  };
+  (tr.choices ?? []).forEach((tc, i) => {
+    const ch = ev.choices?.[i];
+    if (!ch || !tc) return;
+    if (tc.label) ch.label = tc.label;
+    patch(ch.outcome, tc.outcome);
+    (tc.outcomes ?? []).forEach((t, j) => patch(ch.outcomes?.[j], t));
+  });
 }
 
 /** Правки к событиям из data/event-patches.json: when объединяется, остальные поля заменяются. */
@@ -77,6 +140,7 @@ export function validate(species, events, eras) {
     for (const ch of ev.choices ?? []) {
       for (const o of ch.outcomes ?? (ch.outcome ? [ch.outcome] : [])) {
         for (const f of o.effects?.setFlags ?? []) setFlags.add(f);
+        for (const b of [].concat(o.effects?.bond ?? [])) { if (b.add) setFlags.add(`had_${b.add}`); if (b.lose) setFlags.add(`lost_${b.lose}`); }
         if (o.effects?.die && !o.effects.die.label) console.warn(`Событие ${ev.id}: у смерти нет label`);
       }
       for (const f of ch.when?.flags?.require ?? []) usedFlags.push([ev.id, f]);

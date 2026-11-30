@@ -1,0 +1,144 @@
+{
+  "humpback_boat_curious": {
+    "text": "Oh, what are those things bobbing in the water? Take a closer look?",
+    "choices": [
+      { "label": "No", "outcome": { "text": "A few minutes later the creatures climb into their boat and sail away. You will not see them again for a long time." } },
+      { "label": "Yes", "outcome": { "text": "You swim up and examine the strange, flailing creatures up close. Your interest does not go unnoticed: they pull out little black boxes and point them at you as you pass. You swim off, but it is already too late. It is a reel." } }
+    ]
+  },
+  "humpback_boats_swarm": {
+    "text": "The next year, five boats full of people a day come to your favorite bay. You no longer approach them, but they follow you themselves.",
+    "choices": [
+      { "label": "Go on", "outcome": { "text": "You cannot socialize with your kin: you have to keep getting away from the boats. The calves grow weak, and the breeding season is a bad one for everyone." } }
+    ]
+  },
+  "humpback_new_song": {
+    "text": "You are a grown male now, and you come to the breeding grounds. You see and hear many males. But one of them sings a slightly unusual song. Learn it?",
+    "choices": [
+      { "label": "Yes", "outcome": { "text": "Though this season you are not yet looking for a mate, the next one finds you among the first to sing this unusual song. There are few like you, so the females pay you more attention. Reproductive success is achieved, and you head back to the cold waters to feed." } },
+      { "label": "No, it sounds odd", "outcomes": [
+        { "text": "You skip the next several breeding seasons, growing older. When you finally return to the breeding grounds, it turns out that everyone is using the new song. Your outdated version interests no one: you will have to practice and skip one more season." },
+        { "text": "You skip the next several breeding seasons, growing older. When you return to the breeding grounds, it turns out that everyone is using the new song. So you decide to add the new melody to your old song, and it draws the females' attention. Reproductive success is achieved, and you head back to the cold waters to feed and invent new melodies." }
+      ] }
+    ]
+  },
+  "hb_bubble_net": {
+    "text": "A shoal of herring gathers into a dense ball underwater. You hear several of your kin begin to circle, releasing a spiral of bubbles: the fish do not dare leave the ring. It is a net woven of air.",
+    "choices": [
+      { "label": "Join the ring", "outcomes": [
+        { "text": "You fall into the shared rhythm: some blow bubbles, some sing, and you rise from below with your mouth open. At the surface you burst out with a mouthful of fish. For a while all you do is eat." },
+        { "text": "You come in at the wrong moment and break the spiral. The fish scatter in every direction, and your kin snort in annoyance. Today you go hungry." }
+      ] },
+      { "label": "Hunt on your own", "outcomes": [
+        { "text": "You pick up fish that have slipped out of the ring. Not as many as the shared net would give, but enough." },
+        { "text": "Hunting alone does not work: the fish are too fast. The day ends in vain." }
+      ] }
+    ]
+  },
+  "hb_song_revolution": {
+    "text": "A new song is creeping across the ocean. Males from the far shore brought it, and within a few months your whole region is singing it. The old tunes sound out of date.",
+    "choices": [
+      { "label": "Be the first to take up the new song", "outcomes": [
+        { "text": "You master it before your neighbors. The females respond eagerly, and the season is a good one." },
+        { "text": "For now only you sing the new song, and the females are confused. The season turns out dull." }
+      ] },
+      { "label": "Stick to the old song", "outcomes": [
+        { "text": "You sing the old way. The females are in no hurry, but one is found who likes your classic." },
+        { "text": "Your song is out of date, and you are barely noticed. The season passes in vain." }
+      ] }
+    ]
+  },
+  "hb_heat_run": {
+    "text": "Ten males race ahead. They shove, slap with their tails and strain forward after a single female. The water boils. It is called a heat run, and you are either in it or you are not.",
+    "choices": [
+      { "label": "Join the race", "outcomes": [
+        { "text": "You fight your way forward, taking blows from flippers, and in the end find yourself beside the female. She tolerates you. A year later you have an offspring." },
+        { "text": "You run out of breath halfway. The others pull ahead, and you are left with a battered nose." }
+      ] },
+      { "label": "Become the female's escort", "outcomes": [
+        { "text": "You take a place beside the female and drive the others off. She gets used to you, and an offspring is not long in coming." },
+        { "text": "The rivals prove stronger and push you out. You watch the run from the sidelines." }
+      ] }
+    ]
+  },
+  "hb_orca_seal": {
+    "text": "You hear strange sounds: a pod of orcas is cornering a seal that has jumped onto an ice floe. They beat their tails, and the floe cracks apart. The seal is terrified. You are not really one to interfere.",
+    "choices": [
+      { "label": "Step in and raise a wave", "outcomes": [
+        { "text": "You rise beside the floe, and the seal ends up on your belly. The orcas back off, snorting. The seal clings to you all the way to the ice." },
+        { "text": "The orcas notice you and decide that you are worthy prey too. You have to leave, with several bites to show for it." },
+        { "text": "Your intervention is in vain: the seal dies, and the orcas will not leave you alone for a long while. You grow weak and leave with a spoiled reputation among your kin." }
+      ] },
+      { "label": "Stay out of it", "outcome": { "text": "You swim away, and the sounds of the hunt fade in the distance. It is none of your business. But sometimes at night you hear that sound." } }
+    ]
+  },
+  "hb_breach": {
+    "text": "Something in you simply demands that you leap. Thirty tons of your own weight, and still you want to fly above the water, roll over and come down on your side.",
+    "choices": [
+      { "label": "Leap out of the water", "outcomes": [
+        { "text": "You build up speed and shoot into the sky, for a moment seeing the whole ocean at once. The landing sounds like a cannon shot. Far off, someone answers with a leap of their own." },
+        { "text": "The leap goes wrong, and you land flat. The blow is such that breathing hurts for days." }
+      ] },
+      { "label": "Just keep swimming", "outcome": { "text": "You hold back the urge and go on. Sometimes it is more proper to stay underwater." } }
+    ]
+  },
+  "hb_migration": {
+    "text": "The time comes to leave the cold waters and head south, where it is warm and where calves are born. The way is long, up to eight thousand kilometers, and every year you choose your route anew.",
+    "choices": [
+      { "label": "Follow the coast, like everyone else", "outcomes": [
+        { "text": "You take the familiar route, meeting friends and familiar shoals along the way. You reach the south without adventure, but whole." },
+        { "text": "Near a port, huge ships block your path. You weave among them, losing precious days." }
+      ] },
+      { "label": "Risk it and cut straight across the ocean", "outcomes": [
+        { "text": "In the open sea you move fast, feed along the way and arrive before everyone else. Your fresh strength lasts the whole season." },
+        { "text": "A storm catches you in mid-ocean. For several days you go on the last of your strength and arrive exhausted." }
+      ] }
+    ]
+  },
+  "hb_female_escort": {
+    "text": "A pack of males follows you. They fight, sing and shove, while you swim ahead as if you notice nothing. The choice is yours, not theirs.",
+    "choices": [
+      { "label": "Lead the pack into shallow water and see who holds out", "outcomes": [
+        { "text": "The shallows single out the most determined. One of them does not fall behind a step, and you accept. A year later you are carrying a calf." },
+        { "text": "The males tire and leave. You are left alone, and the season ends without result." }
+      ] },
+      { "label": "Let the strongest male come close at once", "outcomes": [
+        { "text": "The strongest male ends up beside you, and the others make way. A year later you are carrying a calf." },
+        { "text": "The male turns out to be aggressive and wounds you in his fights with rivals." }
+      ] }
+    ]
+  },
+  "hb_crab_pot": {
+    "text": "A long chain of buoys stretches along the shore. Beneath each one, down in the depths, a rope runs to a crab trap. Down by the bottom there is good food.",
+    "choices": [
+      { "label": "Pass over, keeping close to the surface", "outcomes": [
+        { "text": "You pass over the line, barely touching the buoys. A row of quiet traps is left below." },
+        { "text": "A rope catches on your tail, and you drag a string of heavy traps behind you." }
+      ] },
+      { "label": "Go around, many miles out", "outcome": { "text": "You spend several days on the detour, but come back whole." } }
+    ]
+  },
+  "hb_song_teach": {
+    "text": "An old male sings at a distance: a long, intricate song with repeating phrases. You listen, and something in you tries to sing along.",
+    "choices": [
+      { "label": "Repeat after him, memorizing", "outcome": { "text": "You repeat phrase after phrase until it becomes yours. The old male falls silent and seems to snort in approval." } },
+      { "label": "Make up your own", "outcomes": [
+        { "text": "Your phrases come out clumsy, but there is something of your own in them. The old male listens, head slightly tilted." },
+        { "text": "You get tangled up and fall silent. The elder waits patiently until you are ready again." }
+      ] }
+    ]
+  },
+  "hb_feeding_return": {
+    "text": "You return to the cold waters where you fed in your youth. Everything here is familiar: the same shoals, the same currents, the same taste of water. But there are fewer fish and more boats.",
+    "choices": [
+      { "label": "Stay at the familiar place", "outcomes": [
+        { "text": "There is enough food, though less than before. You get used to the new order." },
+        { "text": "The food has run out. You weaken and have to leave later than you should have." }
+      ] },
+      { "label": "Look for new places farther north", "outcomes": [
+        { "text": "You find a new feeding ground: cold, rich and empty. Now you know where to lead others." },
+        { "text": "The north turns out to be empty. You spend a lot of strength and return to the old place." }
+      ] }
+    ]
+  }
+}

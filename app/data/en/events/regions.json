@@ -1,0 +1,671 @@
+{
+  "hb_hawaii_winter": {
+    "text": "Winter. You arrive at Hawaii: warm, clear water, sand on the bottom, columns of sunlight reaching down into the depths. Calves are born here and males sing. The reefs are far away, but there are dozens of your kin around, and all of them are saying something.",
+    "choices": [
+      {
+        "label": "Stay in a quiet lagoon until spring",
+        "outcomes": [
+          {
+            "text": "The months pass in warm water. You eat almost nothing, but you feel your skin growing softer and your heart calmer."
+          },
+          {
+            "text": "Boats with tourists find you in the shallows. They circle, and you lose a lot of strength dodging them."
+          }
+        ]
+      },
+      {
+        "label": "Head for Alaska ahead of the others",
+        "outcome": {
+          "text": "You strike out into the open ocean weeks before the rest and reach the icy bays first. The feeding is rich, and you quickly put on fat."
+        }
+      }
+    ]
+  },
+  "hb_alaska_glacier": {
+    "text": "In summer you feed in a bay where blocks of ice fall from a glacier. The water is grey-blue like milk, and seals lie along the shores. Every few hours the ice crashes into the water with a roar like a gunshot.",
+    "choices": [
+      {
+        "label": "Feed right by the glacier",
+        "outcomes": [
+          {
+            "text": "The fish crowd tightly in the cold streams along the ice wall. You eat all day, while the ice around you hisses and sways."
+          },
+          {
+            "text": "A huge slab collapses very close, and a wave of ice washes over you. You surface with a bruised back."
+          }
+        ]
+      },
+      {
+        "label": "Keep to clear water away from the ice",
+        "outcome": {
+          "text": "You stay to one side and catch what the current brings. It is less filling, but peaceful."
+        }
+      }
+    ]
+  },
+  "hb_silver_bank": {
+    "text": "You arrive at Silver Bank: a warm shoal in the middle of the Atlantic where thousands of humpbacks gather in winter. Males sing here day and night, and every female trails a wake of suitors.",
+    "choices": [
+      {
+        "label": "Choose a strong male from the escort",
+        "outcomes": [
+          {
+            "text": "After several days of racing, the winner stays beside you and the others fall behind. A year later you are carrying a calf."
+          },
+          {
+            "text": "The males fight too fiercely, and you have to retreat into deep water. The season is lost."
+          }
+        ]
+      },
+      {
+        "label": "Go into the deep and wait for the noise to die down",
+        "outcome": {
+          "text": "You keep out of the fights and feed along the deep edge of the bank. The season passes without a calf, but you regain your strength."
+        }
+      }
+    ]
+  },
+  "hb_antarctic_ice": {
+    "text": "Off the Antarctic Peninsula the krill is thick as jelly. But orcas patrol the ice edge, and you can hear them hunting a seal. They will go for you too, if you are careless.",
+    "choices": [
+      {
+        "label": "Call other humpbacks and stay together",
+        "outcome": {
+          "text": "Several voices answer your call. You move as a tight group and feed together, while the orcas circle in the distance and leave to find easier prey."
+        }
+      },
+      {
+        "label": "Feed in the deep, away from the ice edge",
+        "outcomes": [
+          {
+            "text": "The deep is safe, and there is plenty of krill. You eat your fill and return to the surface without incident."
+          },
+          {
+            "text": "The orcas notice you after all and follow. You get away, but lose a lot of strength."
+          }
+        ]
+      }
+    ]
+  },
+  "hb_east_australia_song": {
+    "text": "The coast of Australia. New songs are born here: a year passes, and males from all over the ocean switch to the new melody like a new fashion. You hear it growing, and you feel you can carry it farther east.",
+    "choices": [
+      {
+        "label": "Take the new song with you and sing it along the way",
+        "outcomes": [
+          {
+            "text": "You cross the ocean, and males in every new place pick up the song. Your voice now lives in thousands of other throats, and it feels like a small immortality."
+          },
+          {
+            "text": "The males around you do not want to hear a foreign tune and drive you away from the females. The season is lost, but the song stays with you."
+          }
+        ]
+      },
+      {
+        "label": "Stay with the old song",
+        "outcome": {
+          "text": "You sing as before. The new fashion passes you by, and the old melody keeps the warmth of memory in you."
+        }
+      }
+    ]
+  },
+  "or_ecotype_norway": {
+    "text": "You were born in a Norwegian fjord, where the polar night lasts for months and the water smells of herring. Your family speaks its own dialect and has known how to hunt here since long ago.",
+    "choices": [
+      {
+        "label": "Listen to your family",
+        "outcomes": [
+          {
+            "text": "Your relatives hunt herring. They circle the shoal, strike it with their tails and collect the stunned fish. You were born among fish-eaters."
+          },
+          {
+            "text": "Your family sometimes hunts seals lying on the ice floes near shore. It is a quiet, patient hunt. You are one of those called mammal hunters."
+          }
+        ]
+      }
+    ]
+  },
+  "or_ecotype_antarctic": {
+    "text": "You were born among the ice. Several kinds of orcas live here, and each hunts in its own way. Your family speaks a language only you understand, and is used to the bitter cold.",
+    "choices": [
+      {
+        "label": "Listen to your family",
+        "outcomes": [
+          {
+            "text": "Your relatives hunt seals on floating ice, raising a wave to wash the prey into the water. It is the cleverest hunt in the ocean."
+          },
+          {
+            "text": "Your relatives follow the ice edge after Antarctic toothfish, a large cold-water fish. They are louder and chattier than the seal hunters."
+          }
+        ]
+      }
+    ]
+  },
+  "or_ecotype_iberia": {
+    "text": "You were born in a narrow strait between two seas. There are very few of you here, about forty in the whole world. Your mother leads you after tuna when it runs through the strait, and the whole family follows her.",
+    "choices": [
+      {
+        "label": "Follow your mother after the tuna",
+        "outcome": {
+          "text": "The chase after bluefin tuna: the fastest hunt you have ever seen. You were born among fish-eaters, and without tuna there would be no family."
+        }
+      }
+    ]
+  },
+  "or_ecotype_patagonia": {
+    "text": "You were born off the coast of Patagonia, where sea lions lie on the sandy beaches. Your mother hunts where almost no one hunts: right at the surf line, where the water foams knee-deep.",
+    "choices": [
+      {
+        "label": "Watch your mother from a safe depth",
+        "outcome": {
+          "text": "You see her wait right at the edge of the surf, then suddenly lunge onto the sand after a pup. You were born among sea lion hunters."
+        }
+      }
+    ]
+  },
+  "or_carousel_norway": {
+    "text": "Winter herring is coming into the fjord. Your family surrounds the shoal and squeezes it into a ball: the whole group circles, some dive beneath the fish, some release bubbles. You feel the shoal tremble. It is your turn to strike with your tail.",
+    "choices": [
+      {
+        "label": "Strike the shoal with your tail",
+        "outcomes": [
+          {
+            "text": "Your tail lands true, and dozens of fish freeze, stunned. You and your family pick them up one by one, while the northern lights shine overhead."
+          },
+          {
+            "text": "You strike at the wrong moment, and the shoal scatters. The family whistles in displeasure."
+          }
+        ]
+      },
+      {
+        "label": "Help by picking up stunned fish from below",
+        "outcome": {
+          "text": "You feed on what falls down. Nobody minds, and you learn how the others do it."
+        }
+      }
+    ]
+  },
+  "or_tuna_gibraltar": {
+    "text": "Bluefin tuna is running through the strait: huge, swift, powerful. Your whole family stretches into a line and drives the shoal against the current. Ferries drone overhead, and fishing nets stir on the bottom.",
+    "choices": [
+      {
+        "label": "Go to intercept along the fastest current",
+        "outcomes": [
+          {
+            "text": "You race along the rapids like an arrow and cut off the tuna at the rocks. It is the best meal in many months."
+          },
+          {
+            "text": "The current pushes you into a fishing fleet, and you nearly get tangled in the nets."
+          }
+        ]
+      },
+      {
+        "label": "Stay close to your mother and hunt together",
+        "outcome": {
+          "text": "You follow your mother and repeat her every maneuver. The catch is smaller, but it is safer, and you learn the real craft."
+        }
+      }
+    ]
+  },
+  "or_valdes_beach": {
+    "text": "You know the trick: swim right up to the shore, ride a light wave onto the sand, snatch a sea lion pup and get back into the water before the ebb leaves you stranded. Mothers teach this for years, and there is no room for mistakes.",
+    "choices": [
+      {
+        "label": "Launch onto the beach for prey",
+        "outcomes": [
+          {
+            "text": "A wave lifts you, and you slide over the sand as if over ice. A second, and the prey is in your jaws; another wave, and you are back in the water. Your mother watches you with pride."
+          },
+          {
+            "text": "The wave is too weak. You stay on the sand until the next one comes, and it feels like an eternity. Your body aches for weeks."
+          },
+          {
+            "text": "You hesitate, and the ebb beats you. The beach becomes your end.",
+            "die": "Stranded during a hunt"
+          }
+        ]
+      },
+      {
+        "label": "Stay at the surf line and catch what the water brings",
+        "outcome": {
+          "text": "You keep watch right at the edge. Sometimes a wave brings prey on its own. It is less bold, but without risk."
+        }
+      }
+    ]
+  },
+  "or_boats_pnw": {
+    "text": "In summer the straits fill with boats: hundreds of people with cameras watch you. Everyone wants to see an orca. Motor after motor drones above you, and you can hardly hear each other.",
+    "choices": [
+      {
+        "label": "Get away from the boats",
+        "outcome": {
+          "text": "You lead the family to a distant strait where it is quiet. There is less fish here, but you can hear each other, and that is worth more."
+        }
+      },
+      {
+        "label": "Stay: the salmon run right here",
+        "outcomes": [
+          {
+            "text": "You feed amid the noise. The hunt is hard, but there is enough fish."
+          },
+          {
+            "text": "The noise keeps you from hearing your prey, and you lose a lot of fish. The family goes hungry."
+          }
+        ]
+      }
+    ]
+  },
+  "bw_california_lanes": {
+    "text": "You feed where the main route of container ships to the Californian ports passes. The krill is thick here, but every few hours a mountain of steel goes by, and you are so big that you cannot dodge quickly.",
+    "choices": [
+      {
+        "label": "Leave the shipping lane and feed at its edge",
+        "outcome": {
+          "text": "You keep away from the main road. There is a little less krill, but the ships pass you by."
+        }
+      },
+      {
+        "label": "Feed right on the lane: there is the most krill here",
+        "outcomes": [
+          {
+            "text": "You eat and dive, barely hearing the hum. The ships pass to one side, and you put on fat."
+          },
+          {
+            "text": "A huge shadow looms over you as you surface. The blow comes almost without a sound.",
+            "die": "Ship strike"
+          }
+        ]
+      },
+      {
+        "label": "Choose a safe route from memory",
+        "outcome": {
+          "text": "You remember when ships pass and when they stay in port. You feed in the empty hours and come to the lane when it is quiet. Experience saves you from what others consider inevitable."
+        }
+      }
+    ]
+  },
+  "bw_sri_lanka_road": {
+    "text": "You do not go south for the winter: the warm water off Sri Lanka feeds you all year round. But south of the island runs the busiest sea road on the planet, and ships follow one another like beads on a string.",
+    "choices": [
+      {
+        "label": "Feed near the coast, away from the road",
+        "outcomes": [
+          {
+            "text": "There is less krill near the coast, but the water is quiet. You live here as your parents lived."
+          },
+          {
+            "text": "A fishing net unexpectedly lies in your path. You barely tear free."
+          }
+        ]
+      },
+      {
+        "label": "Cross the road to the other side, where there is more food",
+        "outcomes": [
+          {
+            "text": "You pick a gap between ships and cross the lane. On the far side the krill is so thick that you fill up in a day."
+          },
+          {
+            "text": "You do not make it in time, and a huge hull blots out the light.",
+            "die": "Ship strike"
+          }
+        ]
+      }
+    ]
+  },
+  "sw_dominica_clan": {
+    "text": "Off the volcanic island of Dominica, several families meet at once. They all click in one style, but each inserts its own pauses. Those pauses reveal who you are and where you come from. You are recognized just by how you place your stops.",
+    "choices": [
+      {
+        "label": "Approach and exchange codas with another family",
+        "outcomes": [
+          {
+            "text": "You click your own coda, and the family answers with theirs. They are polite and a little wary, but within an hour you are listening to each other's stories. You learn where there are no orcas this week."
+          },
+          {
+            "text": "The other family is cold: your stops sound wrong. You back off, but you remember their pauses."
+          }
+        ]
+      },
+      {
+        "label": "Stay with your own family",
+        "outcome": {
+          "text": "You stay close to your relatives and listen to them talking. Other families pass by like ships in the fog."
+        }
+      }
+    ]
+  },
+  "sw_azores_lookouts": {
+    "text": "White towers stand on the cliffs above the Azores. From them, lookouts watch the sea and send a smoke signal when they see a blow. You know that at the signal whaleboats put out from the coves. Your blows can be seen from afar.",
+    "choices": [
+      {
+        "label": "Dive leaving little spray, and keep well away from shore",
+        "outcomes": [
+          {
+            "text": "You move with minimal blows and leave the islands far beyond the horizon. The feeding is poorer there, but you are not seen."
+          },
+          {
+            "text": "You are noticed all the same. A whaleboat heads toward you, and you barely get away into the deep."
+          }
+        ]
+      },
+      {
+        "label": "Feed on the island's slope as always",
+        "outcomes": [
+          {
+            "text": "The squid hunt goes well, and the towers stay silent. You are lucky."
+          },
+          {
+            "text": "Smoke flares from a tower. An hour later whaleboats are coming for you.",
+            "die": "Killed by whalers"
+          }
+        ]
+      }
+    ]
+  },
+  "sw_med_nets": {
+    "text": "There are very few of you in the Mediterranean, and drift nets stretch for kilometers. They hang right under the surface and tangle everything. You dive to hunt and suddenly feel a net catch on your tail.",
+    "choices": [
+      {
+        "label": "Dive sharply, tearing the net",
+        "outcomes": [
+          {
+            "text": "The thread snaps with a crunch, leaving deep marks on your skin. You get out, but lose your strength for a long time."
+          },
+          {
+            "text": "The net winds around you tighter and tighter. You can no longer rise for air.",
+            "die": "Entangled in a drift net"
+          }
+        ]
+      },
+      {
+        "label": "Stop and call your family for help",
+        "outcome": {
+          "text": "Your clicks carry far, and soon several of your kin swim up to you. They carefully tear the threads with their teeth and pull you out of the net. You will remember this all your life."
+        }
+      }
+    ]
+  },
+  "bn_moray_porpoise": {
+    "text": "Scottish bottlenose dolphins are the largest in the world, and they are not always kind. Sometimes they catch porpoises and batter them to death without eating them. The older males call it play. A small group of porpoises swims nearby, and your friends are already turning toward them.",
+    "choices": [
+      {
+        "label": "Join your friends",
+        "outcome": {
+          "text": "You chase the porpoises along with everyone until it makes you sick. Something about this is wrong, but you are bound to the company, and that matters more."
+        }
+      },
+      {
+        "label": "Stay out of it and swim away",
+        "outcome": {
+          "text": "You slowly swim off. Your friends laugh at you, but you feel you have done the right thing. They will remember this day for years."
+        }
+      }
+    ]
+  },
+  "bn_med_ferries": {
+    "text": "In summer the sea fills with fast boats and ferries, and the whole bay hums like a hive. You hear them long before they appear, but you cannot always change course in time: the water is too crowded and there are too many boats.",
+    "choices": [
+      {
+        "label": "Go into deep water and wait it out",
+        "outcome": {
+          "text": "You head out to open sea, where it is quiet. There is less fish here, but you can rest from the noise."
+        }
+      },
+      {
+        "label": "Stay in the bay: the hunting is best here",
+        "outcomes": [
+          {
+            "text": "The boats pass by, and you eat as always. By autumn the noise dies down."
+          },
+          {
+            "text": "A boat comes too close, and the propeller clips your fin. A scar remains."
+          }
+        ]
+      }
+    ]
+  },
+  "gw_western_birth": {
+    "text": "You belong to the smallest group of gray whales: about two hundred in the whole world. You are born far from the others, and your mother leads you along the shores of Asia. Where to go next, only the elders know.",
+    "choices": [
+      {
+        "label": "Stay close to your mother",
+        "outcome": {
+          "text": "Your mother leads you along the coast of Japan and Korea, then north to the Sea of Okhotsk. The road is long, but you feel she knows every turn."
+        }
+      },
+      {
+        "label": "Swim a little farther and take a look",
+        "outcomes": [
+          {
+            "text": "You peek around a cape and see a huge island that smells of pine needles and oil. Your mother comes back for you and gently turns you around."
+          },
+          {
+            "text": "You have swum too far and lost your mother. Luckily she finds you by your voice before dark."
+          }
+        ]
+      }
+    ]
+  },
+  "gw_sakhalin_feeding": {
+    "text": "Off the northeastern shore of Sakhalin lies a shallow lagoon where you feed in summer. The bottom here is rich in small crustaceans, and in the distance stand platforms. When the wind blows from them, you hear the din.",
+    "choices": [
+      {
+        "label": "Feed in the lagoon itself",
+        "outcomes": [
+          {
+            "text": "The lagoon is quiet, and you put on fat in calm water. Only now and then does noise drift in from the sea."
+          },
+          {
+            "text": "The noise from the platforms is louder than usual this time. You try to wait it out, but lose your appetite."
+          }
+        ]
+      },
+      {
+        "label": "Move to another feeding ground away from the platforms",
+        "outcome": {
+          "text": "You swim along the shore for several days and find a poorer but quieter bottom. There is enough food to last until autumn."
+        }
+      }
+    ]
+  },
+  "bh_svalbard_empty": {
+    "text": "You travel along the shores of Svalbard, through the same bays where whole fleets of whalers once stood. Thousands of bowhead whales used to come here, and now it is empty and quiet around you. You can sing as much as you like: no one will answer.",
+    "choices": [
+      {
+        "label": "Sing and wait for an answer",
+        "outcomes": [
+          {
+            "text": "A week later a faint voice reaches you from far away. You follow it for several days and find another. Maybe you are not the last."
+          },
+          {
+            "text": "There is no answer. You sing and sing, and gradually grow used to the silence."
+          }
+        ]
+      },
+      {
+        "label": "Head west, toward Greenland",
+        "outcome": {
+          "text": "You travel for months through icy water. The road is hard, but off the eastern shores of Greenland you begin to hear other songs. You are not alone."
+        }
+      }
+    ]
+  },
+  "bh_baffin_icebergs": {
+    "text": "In Baffin Bay, glaciers give birth to icebergs the size of cities. They drift slowly south, roll over and crack loudly. You hear them at night: a low rumble, as if the ocean itself were speaking.",
+    "choices": [
+      {
+        "label": "Shelter behind an iceberg from a storm",
+        "outcome": {
+          "text": "A huge ice wall shields you from the waves. You doze in its shadow until the storm dies down. Sometimes ice is the best of friends."
+        }
+      },
+      {
+        "label": "Keep away from the drifting blocks",
+        "outcomes": [
+          {
+            "text": "You steer around the ice mountains and feed in clear water. All is calm."
+          },
+          {
+            "text": "A huge block rolls over nearby, and a wave washes over you. You come up, but your body aches for weeks."
+          }
+        ]
+      }
+    ]
+  },
+  "bg_white_sea_solovki": {
+    "text": "In summer belugas gather at the Solovetsky Islands. The water is shallow and warm, and the white walls of the monastery stand on the shore. Mothers give birth in the coves, and calves learn to swim holding on to their mothers' sides.",
+    "choices": [
+      {
+        "label": "Join the pod in the cove",
+        "outcomes": [
+          {
+            "text": "The cove is noisy and warm. You listen to other whistles, discuss the weather and learn where the fish are most plentiful this year."
+          },
+          {
+            "text": "A noisy boat full of tourists approaches the shore, and the whole pod grows nervous. You barely get away from it."
+          }
+        ]
+      },
+      {
+        "label": "Stay in the open sea",
+        "outcome": {
+          "text": "You feed by the islands, away from the cove. It is quieter and calmer here, but there is less conversation."
+        }
+      }
+    ]
+  },
+  "bg_bristol_salmon": {
+    "text": "Salmon run to the rivers of Bristol Bay by the million. A silver mass heaves over the shoal, and brown bears stand at the river mouths catching fish with their paws. Belugas gather at the water by the whole pod and eat until they burst.",
+    "choices": [
+      {
+        "label": "Enter the river mouth behind the shoal",
+        "outcomes": [
+          {
+            "text": "You swim up the river, snapping up fish until it gets crowded. By evening you are so full you can hardly move."
+          },
+          {
+            "text": "You swim in too far, and the ebb leaves you on the sand. You lie there for hours until the water returns."
+          }
+        ]
+      },
+      {
+        "label": "Hunt at the edge of the shoal in the bay",
+        "outcome": {
+          "text": "You catch the fish that have not yet made it to the rivers. The catch is smaller, but it is safer."
+        }
+      }
+    ]
+  },
+  "nw_greenland_kayaks": {
+    "text": "In a narrow fjord a silent kayak glides out from behind a cape. The man in it sits motionless, holding a harpoon, and makes no sound. His ancestors hunted like this for hundreds of years. Your group freezes: the water is too still.",
+    "choices": [
+      {
+        "label": "Retreat deep into the fjord and wait",
+        "outcomes": [
+          {
+            "text": "You go deep and wait for several hours. The kayak returns to shore empty, and you surface when the echo fades."
+          },
+          {
+            "text": "In the narrow fjord you are found all the same. It happens fast.",
+            "die": "Traditional hunt by Greenland's native people"
+          }
+        ]
+      },
+      {
+        "label": "Stay in place and do not move",
+        "outcomes": [
+          {
+            "text": "The kayak passes by, choosing another. You breathe as if you had surfaced from an abyss."
+          },
+          {
+            "text": "You are spotted. The harpoon flies without a sound.",
+            "die": "Traditional hunt by Greenland's native people"
+          }
+        ]
+      }
+    ]
+  },
+  "nw_east_greenland_remote": {
+    "text": "Almost nobody visits the coast of East Greenland. Ice holds here nearly all year, and there are no roads or settlements for hundreds of kilometers. You live in silence, broken only by the cracking of floes.",
+    "choices": [
+      {
+        "label": "Winter in the deep under the ice",
+        "outcomes": [
+          {
+            "text": "The winter passes in dark, cold water. You dive for halibut and return to the open lead to breathe. Everything is predictable, and there is a calm of its own in that."
+          },
+          {
+            "text": "The leads close sooner than you expected. You barely find air before your strength gives out."
+          }
+        ]
+      },
+      {
+        "label": "Head south along the ice edge",
+        "outcome": {
+          "text": "You travel for months along the ice, and by spring you reach shores that smell of people and smoke. It is all strange, but you see a great deal that is new."
+        }
+      }
+    ]
+  },
+  "hp_baltic_few": {
+    "text": "In the Baltic the water is almost fresh, the shores are low, and there are very few of you. You can swim for weeks here without meeting a single porpoise. Sometimes you hear foreign clicks from afar, but by the time you get there, nobody is left.",
+    "choices": [
+      {
+        "label": "Look for the others by their clicks",
+        "outcomes": [
+          {
+            "text": "On the third day you find a small group. You swim together until a storm scatters you. But you know there are a few more of you here."
+          },
+          {
+            "text": "The clicks fall silent, and you are left alone in an empty bay."
+          }
+        ]
+      },
+      {
+        "label": "Hunt and try not to think about the emptiness",
+        "outcome": {
+          "text": "You chase small fish and almost forget your loneliness. But at night it comes back."
+        }
+      }
+    ]
+  },
+  "hp_north_sea_trawl": {
+    "text": "The North Sea is thickly dotted with trawlers. They drag nets along the bottom, raising clouds of silt and scooping up all the fish. Behind them is left murky, empty water. But gulls gather around the nets, which means there may be fish nearby for you too.",
+    "choices": [
+      {
+        "label": "Follow a trawler and pick up what falls out",
+        "outcomes": [
+          {
+            "text": "You pick up herring and small fish that fall from the nets. It is filling, but dangerous: the net sometimes comes too close."
+          },
+          {
+            "text": "The net touches you, and you get tangled in the mesh. You barely tear free."
+          }
+        ]
+      },
+      {
+        "label": "Hunt away from the trawlers",
+        "outcome": {
+          "text": "There is less fish in the quiet places, but there is some. You live modestly, but peacefully."
+        }
+      }
+    ]
+  },
+  "cm_kerguelen_remote": {
+    "text": "Kerguelen: distant rocky islands at the end of the world. There are no people here, only wind, elephant seals and clouds of birds. You are almost alone. Small fish teem so thickly near the shore that there is enough for everyone.",
+    "choices": [
+      {
+        "label": "Play in the surf by the rocks",
+        "outcome": {
+          "text": "You race on the crests of the waves until your body tires. An elephant seal roars nearby, but you do not care. It is the best day in months."
+        }
+      },
+      {
+        "label": "Hunt in the kelp forest",
+        "outcome": {
+          "text": "You weave between giant stalks and snap up countless fish. The cold water invigorates you, and the wind howls overhead like an orchestra."
+        }
+      }
+    ]
+  }
+}

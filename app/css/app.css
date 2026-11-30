@@ -273,6 +273,30 @@ button.species-card:active { transform: translateY(1px); }
 .slot--sprite { height: auto; background-repeat: no-repeat; background-size: calc(var(--frames) * 100%) 100%; animation: sprite-run var(--dur) steps(var(--frames), jump-none) infinite; }
 @keyframes sprite-run { from { background-position: 0 0; } to { background-position: 100% 0; } }
 
+/* Близкие рядом */
+.family { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 17px; }
+.family__label { font-weight: 700; color: var(--ink-soft); }
+.family__chip { padding: 2px 12px; background: var(--water); border: 2px solid var(--teal-dark); border-radius: 999px; }
+
+/* Эпитафия и новые достижения на итоговом экране */
+.epitaph { font-style: italic; font-size: 21px; line-height: 1.45; padding: 12px 18px; border-left: 5px solid var(--coral); border-radius: 3px; background: var(--cream-deep); }
+.fresh { display: flex; flex-direction: column; gap: 8px; padding: 12px 16px; background: var(--coral-light); border: 2.5px solid var(--coral-dark); border-radius: 22px 28px 20px 26px; }
+.fresh__title { font-family: var(--font-display); font-size: 20px; }
+.fresh__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.fresh__item { display: flex; align-items: center; gap: 12px; font-size: 18px; line-height: 1.3; }
+
+/* Достижения */
+.achievements { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.achievement { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border: 2.5px dashed var(--ink-soft); border-radius: 22px 26px 20px 24px; opacity: 0.75; }
+.achievement.is-on { border: 2.5px solid var(--ink); background: var(--cream); opacity: 1; }
+.achievement__text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.achievement__name { font-family: var(--font-display); font-size: 19px; }
+.achievement__desc { font-size: 16px; color: var(--ink-soft); line-height: 1.3; }
+.slot--badge { width: 56px; height: 56px; flex: none; border-radius: 50%; }
+.slot--badge img { object-fit: contain; }
+.slot--badge.slot--ph { font-size: 7px; line-height: 1.1; padding: 4px; overflow: hidden; text-align: center; word-break: break-all; }
+.achievement:not(.is-on) .slot--badge { filter: grayscale(1); }
+
 /* Режим отладки (?debug=1) */
 #debug-slots { position: fixed; right: 8px; bottom: 8px; z-index: 10; max-width: 320px; max-height: 40vh; overflow: auto; background: #fff; border: 1px solid #999; padding: 8px; font: 11px/1.4 ui-monospace, monospace; }
 
@@ -335,3 +359,15 @@ button.species-card:active { transform: translateY(1px); }
   .eyebrow, .group__title, .stages__label { color: var(--ink); }
   .quote { color: var(--ink); }
 }
+
+/* Голос вида: включается только по нажатию */
+.hud__voice { display: inline-flex; align-items: center; gap: 8px; margin-left: 12px; flex: none; padding: 4px 12px; font: inherit; font-weight: 700; font-size: 16px; color: var(--ink); background: var(--cream); border: 2px solid var(--ink); border-radius: 999px; cursor: pointer; }
+.hud__voice.is-on { background: var(--coral-light); border-color: var(--coral-dark); }
+.hud__voice:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.hud__key { font-size: 13px; padding: 0 6px; border: 1.5px solid currentColor; border-radius: 6px; line-height: 1.4; }
+@media (max-width: 520px) { .hud__voice .hud__key { display: none; } }
+.birth__voice { font-size: 17px; font-style: italic; color: var(--ink-soft); margin: 0; }
+
+.lang-switch { align-self: center; padding: 2px 14px; font: inherit; font-size: 16px; font-weight: 700; color: var(--ink-soft); background: transparent; border: 2px solid var(--ink-soft); border-radius: 999px; cursor: pointer; }
+.lang-switch:hover { color: var(--ink); border-color: var(--ink); }
+.lang-switch:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }

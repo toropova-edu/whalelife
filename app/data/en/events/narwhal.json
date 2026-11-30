@@ -1,0 +1,141 @@
+{
+  "nw_birth": {
+    "text": "You are born in a quiet northern fjord, where the water is cold as a blade and ice floes drift overhead. Your mother keeps you close, and nearby are other mothers with calves: all waiting for the summer to grow longer.",
+    "choices": [
+      { "label": "Stay near your mother and doze by an ice floe", "outcome": { "text": "You lie on your back at the ice edge, and the water gently rocks you. The polar sky drifts overhead, and it seems to you that it will always be like this." } },
+      { "label": "Explore the fjord with the other calves", "outcomes": [
+        { "text": "You race through the dark water with your peers and dive under the ice floes. The mothers wait patiently, and you make plans for your whole future life." },
+        { "text": "You swim into a narrow passage between floes and barely get out when they close together. Your mother is displeased." }
+      ] }
+    ]
+  },
+  "nw_deep_dive": {
+    "text": "In the darkness, a kilometer and a half down, lies a halibut: thick, lazy, fat. It is a long, cold dive to reach it, but the catch is worth it. You take a series of deep breaths.",
+    "choices": [
+      { "label": "Dive more than a kilometer", "outcomes": [
+        { "text": "You fall into the dark until the pressure begins to squeeze your ribs. The clicks return heavy: the halibut is there. You seize it and rise, warmed by your prey." },
+        { "text": "On the way back your lungs burn, and you barely make it to the nearest opening in the ice." }
+      ] },
+      { "label": "Hunt closer to the surface", "outcome": { "text": "You catch small fish and squid higher up. It is not as rich a meal, but you do not spend as much strength." } }
+    ]
+  },
+  "nw_tusk_fencing": {
+    "text": "Male narwhals cross tusks at the surface: it looks like fencing. The clatter of bone spears carries underwater. Nearby, females watch how you will behave.",
+    "choices": [
+      { "label": "Join the duel", "outcomes": [
+        { "text": "You cross tusks with a rival and in the end prove stronger. The females swim up to you, and a year later you have a calf." },
+        { "text": "The rival turns out to be a master. Your tusk bends, and you retreat with no prize." }
+      ] },
+      { "label": "Keep aside and wait for your chance", "outcomes": [
+        { "text": "While the males fight, you find a female who dislikes brawls. A year later you have a calf." },
+        { "text": "The females leave with the winner. You are left with nothing." }
+      ] }
+    ]
+  },
+  "nw_tusk_senses": {
+    "text": "Your tusk is not just a weapon. It is covered with tiny pores, and through them you sense how the water changes: salinity, temperature, pressure. Today something in the water tells you that the ice is coming.",
+    "choices": [
+      { "label": "Trust the tusk and head for open water", "outcome": { "text": "You turn long before the ice begins to close. The others follow you, not understanding how you know." } },
+      { "label": "Stay and check whether you are right", "outcomes": [
+        { "text": "The ice does come, but you manage to get away. Next time you will trust the tusk from the start." },
+        { "text": "The ice arrives faster than you expected, and you lose several days picking your way through the slush." }
+      ] }
+    ]
+  },
+  "nw_female_lead": {
+    "text": "You have no tusk: that happens with females. But from the way your kin listen to your whistle and follow you, it is clear you do not need one. You know where the ice is, where the fish are, where the danger lies.",
+    "choices": [
+      { "label": "Lead the group to familiar fjords", "outcome": { "text": "You go through the cold water, and the pod follows you. You know every bend, and they need no other guides." } },
+      { "label": "Take a new route and show the others", "outcomes": [
+        { "text": "The new fjord turns out to be rich and quiet. The group is grateful, and your route is remembered." },
+        { "text": "The new route is empty, and the group loses time. You will have to apologize for a long while." }
+      ] }
+    ]
+  },
+  "nw_ice_trap": {
+    "text": "The ice closes fast, and in a single night the whole surface around you turns into a solid dome. You and your group are left in an opening in the ice that narrows day after day. There is no air below, and above it is running out.",
+    "choices": [
+      { "label": "Stay in the middle of the opening and breathe in turns", "outcomes": [
+        { "text": "You breathe in turns until the wind changes direction. The ice cracks, and you break free, exhausted but alive." },
+        { "text": "The wind does not change. The opening shrinks to the size of your body.", "die": "Ice entrapment" }
+      ] },
+      { "label": "Risk it and look for a way out under the ice", "outcomes": [
+        { "text": "You swim under solid ice for several kilometers and find a lead. Air. You call to the others, and half the group follows you." },
+        { "text": "The air runs out. You lose your direction in the dark.", "die": "Ice entrapment" }
+      ] }
+    ]
+  },
+  "nw_orca_ice": {
+    "text": "You hear them long before you see them: killer whales. They are coming your way, silent and fast. Narwhals do not know how to fight, only how to hide: you have no dorsal fin to cling to, but you do have ice.",
+    "choices": [
+      { "label": "Go under the ice and freeze", "outcomes": [
+        { "text": "You press against the underside of an ice floe and hold your breath. The orcas circle, not daring to break the ice, and after a few hours they leave." },
+        { "text": "The ice is thinner than you thought. One of the orcas finds you through a gap.", "die": "Killer whale attack" }
+      ] },
+      { "label": "Run for a shallow fjord", "outcomes": [
+        { "text": "You race deep into the fjord, where the water is too shallow for big orcas. They do not follow." },
+        { "text": "The orcas are faster than you. The fjord is too far away.", "die": "Killer whale attack" }
+      ] }
+    ]
+  },
+  "nw_hunters": {
+    "text": "People with harpoons stand at the ice edge. They wait quietly, motionless: for their families you are the only source of meat and fat for the long winter. The hunt has gone on for thousands of years.",
+    "choices": [
+      { "label": "Move well away from the ice edge", "outcome": { "text": "You quietly slip deeper into the fjord. The people are left at the water without a catch, and you do not know how they will get through this winter." } },
+      { "label": "Stay: the water here is best for feeding", "outcomes": [
+        { "text": "The hunters choose another. You breathe quietly until it is clear that the danger has passed." },
+        { "text": "You are the one chosen. It all happens fast, and in the last moment you hear the people quietly give thanks.", "die": "Traditional Indigenous Arctic hunt" }
+      ] }
+    ]
+  },
+  "nw_summer_fjord": {
+    "text": "Summer comes, and the ice begins to retreat. Narwhals head for narrow, deep fjords to spend the warm months there. The route is familiar, but every time it is a little different.",
+    "choices": [
+      { "label": "Follow the coast, as always", "outcome": { "text": "You take the familiar path and meet old acquaintances. By evening the whole group gathers in a quiet bay." } },
+      { "label": "Risk a shortcut through the ice", "outcomes": [
+        { "text": "You gain a week and reach the fjord first. The best water is yours." },
+        { "text": "The ice has not melted where you hoped. You have to turn back and lose precious days." }
+      ] }
+    ]
+  },
+  "nw_icebreaker": {
+    "text": "A sound you have never heard: low, heavy, continuous, as if the ice itself were screaming. It is an icebreaker. It moves through your favorite fjord, leaving a black corridor behind it.",
+    "choices": [
+      { "label": "Move to the neighboring fjord", "outcome": { "text": "You retreat into a quiet side fjord and listen as the rumble fades into the distance. The ice here is still whole." } },
+      { "label": "Stay: there is plenty of food here", "outcomes": [
+        { "text": "The noise does not stop, but you get used to it. After a couple of weeks it seems like nothing more than bad weather." },
+        { "text": "After the icebreaker leaves, you feel that you hear worse, and the sound of your own voice has grown duller." }
+      ] }
+    ]
+  },
+  "nw_beluga": {
+    "text": "A pod of belugas swims alongside: white, ringing, talkative. You are related to them, though you do not know it. They invite you to join, and laughter can be heard in their whistles.",
+    "choices": [
+      { "label": "Join the belugas for a few weeks", "outcomes": [
+        { "text": "You spend time with this cheerful company, learning their strange whistles. When you part, you feel that you have become a little different." },
+        { "text": "You stay longer than you should have. A year later a calf swims beside you, half narwhal, half beluga. No one has seen the like." }
+      ] },
+      { "label": "Stay with your own", "outcome": { "text": "You politely decline the invitation. The belugas shrug their flippers and leave, and you return to your group." } }
+    ]
+  },
+  "nw_polar_bear": {
+    "text": "You make your way along a narrow crack in the ice to breathe. Over the edge lies a large yellowish patch, motionless: a polar bear. It has been here a long time, waiting. The crack is the only place to breathe for miles.",
+    "choices": [
+      { "label": "Surface, take a breath and leave instantly", "outcomes": [
+        { "text": "You surface, gulp air and dive while the bear's paw only cleaves the water. You are unharmed, but your heart takes a long time to settle." },
+        { "text": "A paw hooks your side, leaving deep furrows. You barely tear free." }
+      ] },
+      { "label": "Look for another crack", "outcomes": [
+        { "text": "You swim under the ice and find another gap. You breathe freely, and no one is waiting for you above." },
+        { "text": "You swim too long, and the air runs out before you find a gap.", "die": "Suffocated under the ice" }
+      ] }
+    ]
+  },
+  "nw_old_tusk": {
+    "text": "Your tusk has grown longer than anyone's in the pod and become covered with a fine web of cracks and moss. The young look at you with respect. But with age it has grown harder to carry, and duels are a thing of the past.",
+    "choices": [
+      { "label": "Show the young how to carry a tusk", "outcome": { "text": "You patiently explain how not to break it in the very first fight. The young listen without interrupting. One of them will become just like you." } },
+      { "label": "Just swim alongside and stay out of it", "outcome": { "text": "You swim among the young, enjoying their bustle. The tusk hangs before you like a memory." } }
+    ]
+  }
+}

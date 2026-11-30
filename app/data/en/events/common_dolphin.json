@@ -1,0 +1,96 @@
+{
+  "cd_birth": {
+    "text": "You are born into an enormous pod: hundreds, perhaps thousands of dolphins move in a single stream, and the water around you literally boils. You cannot make out individual voices, only a common noise, laughter and whistling. Your mother stays close, and around you are thousands who will protect you.",
+    "choices": [
+      { "label": "Stay right against your mother in the crush", "outcome": { "text": "You swim at her side, and the common noise recedes into the background. You know: as long as she is near, you are safe." } },
+      { "label": "Spin and leap along with everyone", "outcomes": [
+        { "text": "You soar over the water, and the world seems bright, fast and endless. Thousands of dolphins do the same, and you suddenly realize that you are part of this." },
+        { "text": "You fall behind in the commotion, and your mother has to find you by your whistle. She is displeased." }
+      ] }
+    ]
+  },
+  "cd_megapod": {
+    "text": "On the horizon you see a dark band that stirs as if alive. It is another pod: another thousand dolphins, perhaps more. The two pods converge, and the whole sea suddenly turns into a boiling cauldron.",
+    "choices": [
+      { "label": "Join the general crush", "outcomes": [
+        { "text": "You race among thousands of bodies, and their whistles merge into one roar. After a few hours the pods part, but you will remember this day all your life." },
+        { "text": "In the crush you lose your own and spend a long time looking for them by their whistles. You find them only by evening." }
+      ] },
+      { "label": "Stay with your own group", "outcome": { "text": "You stay near your family. The strange pod passes by, and yours goes on its own course." } }
+    ]
+  },
+  "cd_baitball": {
+    "text": "Underwater is a ball-shaped school of sardines, dense as a stone sphere. The whole pod has set about herding it, circling in a spiral. Gannets dive on it from above, sharks move in from below, and you have to make sure you grab your share.",
+    "choices": [
+      { "label": "Dive into the very center of the school", "outcomes": [
+        { "text": "You burst into the silver ball and snatch fish left and right. Gannets strike the water like shells, but you do not care: there is food everywhere." },
+        { "text": "A shark streaks past, and you barely dodge it. It leaves a scratch on your side." }
+      ] },
+      { "label": "Hunt along the edge of the school", "outcome": { "text": "You pick up stragglers at the edge of the ball. It is not as filling, but it is safer." } }
+    ]
+  },
+  "cd_tuna_net": {
+    "text": "A big ship circles your pod and pays out a long net. The pod is swimming over tuna, as always, and you are caught in the ring. It tightens, and you hear the pod calling to one another in panic.",
+    "choices": [
+      { "label": "Dive under the net before the ring closes", "outcomes": [
+        { "text": "You go deep and break out past the edge of the net. The others follow. A few do not make it." },
+        { "text": "The net closes faster than you expected. You tangle in the strands.", "die": "Tangled in a tuna net" }
+      ] },
+      { "label": "Leap out of the water and clear the float line", "outcomes": [
+        { "text": "You soar over the floats and land beyond the net. The other dolphins see it and repeat your leap. You saved many." },
+        { "text": "Your tail catches on a rope, and you fall into the thick of the strands.", "die": "Tangled in a tuna net" }
+      ] }
+    ]
+  },
+  "cd_race": {
+    "text": "A sailing yacht moves alongside, light and fast. But you are faster: you speed up and race beside it, leaping over the waves. The people on the yacht squeal with delight, and you only go faster.",
+    "choices": [
+      { "label": "Outrun the yacht and show your class", "outcome": { "text": "You make a circle around the mast and pull ahead. The people watch you go, mouths wide open. You are pleased with yourself all day." } },
+      { "label": "Swim alongside, unhurried", "outcome": { "text": "You swim by the hull, and people reach out their hands. It is good to be the public's favorite, as long as the public is not dangerous." } }
+    ]
+  },
+  "cd_med_empty": {
+    "text": "You swim through the Mediterranean as you have all your life, and suddenly you notice that there is almost no one around. There used to be pods of a hundred here, and now there are barely ten. There is little fish and many boats.",
+    "choices": [
+      { "label": "Look for the others by their whistles", "outcomes": [
+        { "text": "You call and call until a small group answers somewhere far away. You join them, and for the first time in many months you feel at home." },
+        { "text": "No one answers. You swim on, and around you there is only blue emptiness." }
+      ] },
+      { "label": "Go out to the ocean, where there are still many of your own", "outcome": { "text": "You head west, through the strait, into the open Atlantic. There it is noisy and bustling, and you soon forget the empty sea." } }
+    ]
+  },
+  "cd_leaping": {
+    "text": "You soar over the water not because you must, but simply because you can. Your body arcs in the air, and for a moment you see the whole pod: hundreds of backs, hundreds of tails, thousands of drops of spray.",
+    "choices": [
+      { "label": "Leap and do a spin", "outcomes": [
+        { "text": "You take off, flip over your head and dive without a splash. The others whistle in chorus with delight." },
+        { "text": "The spin does not work out, and you slap down on your belly. Everyone laughs, and so do you." }
+      ] },
+      { "label": "Keep swimming and stay focused", "outcome": { "text": "You go with the pod and do not leap. Sometimes it is enough just to be part of the stream." } }
+    ]
+  },
+  "cd_shark": {
+    "text": "A shark comes up from the depths, dark and fast. It aims for the weak and the stragglers, but the pod is dense and you are right in the middle. It circles, not daring to attack.",
+    "choices": [
+      { "label": "Stay in the center of the pod", "outcomes": [
+        { "text": "The pod makes noise and slaps its tails. The shark circles for a few minutes and leaves with nothing. You breathe as if after a race." },
+        { "text": "The shark breaks through to the edge of the pod and seizes one of the weak. You get away, but the guilt remains." }
+      ] },
+      { "label": "Go out to meet it and drive the shark off", "outcomes": [
+        { "text": "You slam the shark's flank with your nose like a battering ram. It backs off, shamed. The pod welcomes you with a joyful din." },
+        { "text": "The shark turns out to be angrier than you thought, and you take a bite." },
+        { "text": "The shark is first. It ends quickly.", "die": "Shark attack" }
+      ] }
+    ]
+  },
+  "cd_mix_species": {
+    "text": "A pod of striped dolphins swims alongside. They are like you, but speak a little differently. These two pods often join for a day or two to hunt together. Today they invite you.",
+    "choices": [
+      { "label": "Join up for the hunt", "outcomes": [
+        { "text": "Together you herd a school twice as effectively. By evening everyone is full and content, and you part, trading whistles." },
+        { "text": "The strangers' habits throw you off, and the hunt does not go well." }
+      ] },
+      { "label": "Hunt separately", "outcome": { "text": "You politely decline the offer and go your own way. Every pod has its own habits." } }
+    ]
+  }
+}

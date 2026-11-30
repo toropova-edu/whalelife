@@ -1,0 +1,372 @@
+{
+  "humpback": {
+    "name": "Humpback whale",
+    "regions": {
+      "n_pacific": {
+        "name": "North Pacific",
+        "desc": "Cold Alaskan waters in summer, warm Hawaiian waters in winter."
+      },
+      "n_atlantic": {
+        "name": "North Atlantic",
+        "desc": "Feeding grounds off Greenland and Iceland, the Caribbean in winter."
+      },
+      "southern": {
+        "name": "Southern Ocean and Australia",
+        "desc": "Antarctic krill in summer, warm bays of Australia and Africa in winter."
+      }
+    }
+  },
+  "orca": {
+    "name": "Killer whale",
+    "regions": {
+      "pnw": {
+        "name": "Pacific Northwest",
+        "desc": "Channels between the islands of Canada and the US, where salmon swim up the rivers."
+      },
+      "norway": {
+        "name": "Norway and Iceland",
+        "desc": "Fjords where herring gather in winter, and the dark polar night."
+      },
+      "antarctic": {
+        "name": "Antarctica",
+        "desc": "Ice, penguins and seals, cold to the very bottom."
+      },
+      "iberia": {
+        "name": "Gibraltar and Iberia",
+        "desc": "A narrow strait between the Atlantic and the Mediterranean, where tuna run."
+      },
+      "patagonia": {
+        "name": "Patagonia",
+        "desc": "The coast of Argentina with its sea lion colonies."
+      }
+    }
+  },
+  "blue_whale": {
+    "name": "Blue whale",
+    "regions": {
+      "california": {
+        "name": "California",
+        "desc": "A current brings krill to the coast, but the busiest ports are right there too."
+      },
+      "antarctic": {
+        "name": "Antarctica",
+        "desc": "Icy waters around Antarctica, where krill is thickest."
+      },
+      "chile": {
+        "name": "Chile",
+        "desc": "The bays around Chiloé Island: calm water and dense krill."
+      },
+      "indian": {
+        "name": "Indian Ocean",
+        "desc": "Warm waters off Sri Lanka and the Maldives, where whales do not migrate."
+      }
+    }
+  },
+  "sperm_whale": {
+    "name": "Sperm whale",
+    "regions": {
+      "caribbean": {
+        "name": "Caribbean Sea",
+        "desc": "Warm water, deep canyons and families with codas of their own."
+      },
+      "pacific": {
+        "name": "Pacific Ocean",
+        "desc": "Endless open water and the slopes of seamounts."
+      },
+      "atlantic": {
+        "name": "Azores and North Atlantic",
+        "desc": "Seamounts around volcanic islands."
+      },
+      "med": {
+        "name": "Mediterranean Sea",
+        "desc": "A small isolated population: busy shipping lanes and little room."
+      }
+    }
+  },
+  "bottlenose": {
+    "name": "Bottlenose dolphin",
+    "regions": {
+      "florida": {
+        "name": "Florida and the Gulf of Mexico",
+        "desc": "Warm bays, mangroves and fishing boats."
+      },
+      "brazil": {
+        "name": "Brazil, Laguna",
+        "desc": "A narrow channel where dolphins and fishers catch fish together."
+      },
+      "scotland": {
+        "name": "Scotland",
+        "desc": "Cold sea and the largest bottlenose dolphins in the world."
+      },
+      "med": {
+        "name": "Mediterranean Sea",
+        "desc": "A warm, crowded sea full of ships."
+      }
+    }
+  },
+  "fin_whale": {
+    "name": "Fin whale",
+    "regions": {
+      "n_atlantic": {
+        "name": "Iceland and Greenland",
+        "desc": "Cold feeding grounds off icy shores."
+      },
+      "antarctic": {
+        "name": "Antarctica",
+        "desc": "Icy waters thick with krill."
+      },
+      "california": {
+        "name": "California",
+        "desc": "A current full of food, and busy shipping lanes."
+      },
+      "med": {
+        "name": "Mediterranean Sea",
+        "desc": "A warm sea with a separate small population."
+      }
+    }
+  },
+  "gray_whale": {
+    "name": "Gray whale",
+    "regions": {
+      "eastern": {
+        "name": "Eastern Pacific",
+        "desc": "The lagoons of Baja California in winter and the Chukchi Sea in summer."
+      },
+      "western": {
+        "name": "Sea of Okhotsk and Sakhalin",
+        "desc": "A tiny western population off the coast of Sakhalin."
+      }
+    }
+  },
+  "bowhead": {
+    "name": "Bowhead whale",
+    "regions": {
+      "bering": {
+        "name": "Bering and Chukchi Seas",
+        "desc": "A cold sea with drifting ice and dense copepods."
+      },
+      "baffin": {
+        "name": "Baffin Bay and Greenland",
+        "desc": "Rocky fjords and icebergs."
+      },
+      "okhotsk": {
+        "name": "Sea of Okhotsk",
+        "desc": "A small population among the ice off the coast of Siberia."
+      },
+      "svalbard": {
+        "name": "Svalbard",
+        "desc": "Almost empty waters: there were once thousands of whales here."
+      }
+    }
+  },
+  "right_whale": {
+    "name": "North Atlantic right whale",
+    "regions": {
+      "nw_atlantic": {
+        "name": "Western Atlantic",
+        "desc": "The Gulf of Maine in summer and the coast of Georgia in winter."
+      }
+    }
+  },
+  "rices_whale": {
+    "name": "Rice’s whale",
+    "regions": {
+      "gulf": {
+        "name": "Gulf of Mexico",
+        "desc": "Warm water above the edge of a deep canyon, where fewer than a hundred whales remain."
+      }
+    }
+  },
+  "pygmy_sperm": {
+    "name": "Pygmy sperm whale",
+    "regions": {
+      "atlantic": {
+        "name": "Atlantic",
+        "desc": "Warm waters far from shore."
+      },
+      "pacific": {
+        "name": "Pacific Ocean",
+        "desc": "The slopes of volcanic islands."
+      }
+    }
+  },
+  "cuviers_beaked": {
+    "name": "Cuvier’s beaked whale",
+    "regions": {
+      "med": {
+        "name": "Mediterranean Sea",
+        "desc": "Deep trenches off Greece, where military exercises take place."
+      },
+      "canary": {
+        "name": "Canary Islands and the Bahamas",
+        "desc": "Undersea canyons near volcanic islands."
+      },
+      "pacific": {
+        "name": "Pacific Ocean",
+        "desc": "Boundless depth off Hawaii and California."
+      }
+    }
+  },
+  "pilot_whale": {
+    "name": "Long-finned pilot whale",
+    "regions": {
+      "faroe": {
+        "name": "North Atlantic and the Faroe Islands",
+        "desc": "Cold bays between the islands."
+      },
+      "southern": {
+        "name": "New Zealand and Australia",
+        "desc": "Long shallow beaches of the Southern Hemisphere."
+      }
+    }
+  },
+  "rissos": {
+    "name": "Risso’s dolphin",
+    "regions": {
+      "california": {
+        "name": "California",
+        "desc": "A warm current and the slope of the shelf."
+      },
+      "med": {
+        "name": "Mediterranean Sea",
+        "desc": "Deep trenches and plenty of ships."
+      },
+      "atlantic": {
+        "name": "Azores and the Bay of Biscay",
+        "desc": "Open Atlantic by the seamounts."
+      },
+      "japan": {
+        "name": "Japan",
+        "desc": "The warm Kuroshio current along the islands."
+      }
+    }
+  },
+  "common_dolphin": {
+    "name": "Common dolphin",
+    "regions": {
+      "med": {
+        "name": "Mediterranean Sea",
+        "desc": "Huge pods once lived here; now there are fewer and fewer."
+      },
+      "california": {
+        "name": "California",
+        "desc": "Huge pods on a rich current."
+      },
+      "ireland": {
+        "name": "Ireland and the Bay of Biscay",
+        "desc": "An Atlantic full of herring and gannets."
+      },
+      "nz": {
+        "name": "New Zealand",
+        "desc": "Cold currents and islands."
+      }
+    }
+  },
+  "commersons": {
+    "name": "Commerson’s dolphin",
+    "regions": {
+      "patagonia": {
+        "name": "Patagonia",
+        "desc": "The surf and wind of South America."
+      },
+      "kerguelen": {
+        "name": "Kerguelen Islands",
+        "desc": "A distant cold archipelago almost without people."
+      }
+    }
+  },
+  "beluga": {
+    "name": "Beluga",
+    "regions": {
+      "arctic": {
+        "name": "Canadian Arctic",
+        "desc": "Arctic river mouths and drifting ice."
+      },
+      "white_sea": {
+        "name": "White Sea",
+        "desc": "Quiet bays by the Solovetsky Islands."
+      },
+      "bristol": {
+        "name": "Bristol Bay, Alaska",
+        "desc": "Shallow bays where salmon run."
+      },
+      "st_lawrence": {
+        "name": "St. Lawrence River",
+        "desc": "A polluted estuary: about nine hundred belugas remain."
+      },
+      "cook": {
+        "name": "Cook Inlet, Alaska",
+        "desc": "A small isolated population next to a city."
+      }
+    }
+  },
+  "narwhal": {
+    "name": "Narwhal",
+    "regions": {
+      "baffin": {
+        "name": "Baffin Bay",
+        "desc": "Fjords, ice fields and many kilometres of dark water."
+      },
+      "w_greenland": {
+        "name": "West Greenland",
+        "desc": "Narrow fjords where fishers live in kayaks."
+      },
+      "e_greenland": {
+        "name": "East Greenland",
+        "desc": "A harsh coast that almost no one reaches."
+      }
+    }
+  },
+  "harbour_porpoise": {
+    "name": "Harbour porpoise",
+    "regions": {
+      "north_sea": {
+        "name": "North Sea",
+        "desc": "A cold shallow sea full of fishing nets."
+      },
+      "baltic": {
+        "name": "Baltic Sea",
+        "desc": "A strange, almost fresh sea where only a few hundred porpoises remain."
+      },
+      "california": {
+        "name": "California",
+        "desc": "Coastal waters by big cities."
+      },
+      "maine": {
+        "name": "Gulf of Maine",
+        "desc": "A cold gulf with dense herring."
+      }
+    }
+  },
+  "vaquita": {
+    "name": "Vaquita",
+    "regions": {
+      "gulf_ca": {
+        "name": "Gulf of California",
+        "desc": "Shallow, warm, murky water at the very top of the gulf."
+      }
+    }
+  },
+  "boto": {
+    "name": "Boto",
+    "regions": {
+      "amazon": {
+        "name": "Amazon",
+        "desc": "A wide brown river and flooded forests."
+      },
+      "orinoco": {
+        "name": "Orinoco",
+        "desc": "A lowland river with a fast current."
+      }
+    }
+  },
+  "baiji": {
+    "name": "Baiji",
+    "regions": {
+      "yangtze": {
+        "name": "Yangtze",
+        "desc": "A muddy yellow river once crowded with junks and barges."
+      }
+    }
+  }
+}

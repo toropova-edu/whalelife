@@ -1,0 +1,86 @@
+{
+  "bn_name_whistle": {
+    "text": "Every dolphin has a name, and it is not a word but a melody. Your mother sings you the same short phrase many times. You understand that the phrase is about you.",
+    "choices": [
+      { "label": "Invent your own name", "outcome": { "text": "You try sounds until you find one that feels like yours. Your mother repeats it, and you understand: now this is your name." } },
+      { "label": "Take a name similar to your mother's", "outcome": { "text": "Your name sounds like hers, only with a different ending. You will always be recognized as her son or daughter, and you do not mind." } }
+    ]
+  },
+  "bn_sponging": {
+    "text": "Your mother carries a piece of sea sponge on her beak. When she roots in the seabed with it, she does not scrape her snout on sharp rocks and shells. Only your mother and a few other females in your part of the bay hunt this way.",
+    "choices": [
+      { "label": "Learn to carry a sponge", "outcomes": [
+        { "text": "You try, drop it, try again. By the end of the season the sponge sits on your beak as if made for it. You will teach this to your daughters." },
+        { "text": "The sponge will not stay on. You get angry and throw it away, and your mother sighs in her own way. You will have to try next time." }
+      ] },
+      { "label": "Hunt like everyone else, without a sponge", "outcome": { "text": "You do as other dolphins do: quickly and without frills. You simply do not have the patience for a sponge." } }
+    ]
+  },
+  "bn_alliance": {
+    "text": "Adult males keep in pairs and trios: together it is easier to hold a female and take her from others. Two peers swim up to you and wait for what you will say.",
+    "choices": [
+      { "label": "Form an alliance with the two friends", "outcome": { "text": "The three of you decide to stick together. Now you have those who will cover your back in a fight, and those for whom you yourself are ready to take a risk." } },
+      { "label": "Stay a loner", "outcome": { "text": "You politely decline and leave. Freedom is dearer, though riskier: no help, no protection." } }
+    ]
+  },
+  "bn_fishermen": {
+    "text": "Fishermen stand in the shallows with round nets in their hands. They are waiting: a school of mullet is coming along the shore, and dolphins know how to drive it straight into the nets. You know this dance, because your mother knew it.",
+    "choices": [
+      { "label": "Drive the fish toward the fishermen", "outcomes": [
+        { "text": "At your signal the fishermen cast their nets, and the fish scatter. You take advantage of the confusion and eat your fill. The people nod to you like a colleague." },
+        { "text": "Something goes wrong: a boat nearby starts its engine, and you bolt away, deafened by the noise." }
+      ] },
+      { "label": "Hunt on your own, away from people", "outcome": { "text": "You skip the dance. The fishermen wave after you. You eat less, but remain independent." } }
+    ]
+  },
+  "bn_mud_ring": {
+    "text": "In a shallow bay you notice a school of fish. A dolphin you know swims fast in a circle, whipping up a cloud of silt with its tail. The fish, trying to escape, leap right to you.",
+    "choices": [
+      { "label": "Help, and take a place at the edge of the ring", "outcome": { "text": "You take a place beside it and catch the fish that leap over the silt. It is teamwork: neither could manage alone." } },
+      { "label": "Leave the hunt and look for another place", "outcome": { "text": "You go off to the side, and the hunt goes on without you. You want your own spot, not someone else's tricks." } }
+    ]
+  },
+  "bn_bow_wave": {
+    "text": "A large ship is passing right above you, and in front of its bow lies a perfect wave you can ride without moving your tail. The dolphins do not even look at it: they simply line up and ride.",
+    "choices": [
+      { "label": "Join in and ride", "outcomes": [
+        { "text": "You lie on the wave and glide, as if on the palm of an enormous hand. People at the bow lean over the side and roar with laughter. You break away on a last burst and dive, content." },
+        { "text": "You risk getting too close: the propeller grazes your tail. The wound is shallow, but a scar remains." }
+      ] },
+      { "label": "Skip it as a boring pastime", "outcome": { "text": "You keep aside and watch the others ride. You do not like depending on someone else's engine." } }
+    ]
+  },
+  "bn_morbillivirus": {
+    "text": "Something strange is happening to your kin. Some dolphins strand on the beach, others weaken before your eyes, with sores on their skin and hoarse breathing. It is a virus, and it moves quickly through the groups.",
+    "choices": [
+      { "label": "Go far away from the sick", "outcomes": [
+        { "text": "You head out to the open sea, and the disease does not catch up with you. When you return, many familiar voices can no longer be heard." },
+        { "text": "You leave, but you are already infected. The first few days everything seems fine, and then your strength runs out.", "die": "A virus epidemic" }
+      ] },
+      { "label": "Stay with the sick and help", "outcomes": [
+        { "text": "You hold your kin up at the surface, and several of them survive. You yourself do not fall ill." },
+        { "text": "The disease catches you too. You lie beside those you could not help.", "die": "A virus epidemic" }
+      ] }
+    ]
+  },
+  "bn_captors": {
+    "text": "Two boats move in concert, a big net winding between them. You hear the people laughing and the voices of your kin on the far side of the net. Someone is calling for help.",
+    "choices": [
+      { "label": "Dive under the net and flee", "outcomes": [
+        { "text": "You go deep before the net has closed. Your heart pounds so hard you can hear it in the water. The voices stay behind, and you do not look back." },
+        { "text": "The net closes faster than you thought. You are hauled out of the water and taken to a pool, and your life in the ocean is over.", "die": "Taken into captivity" }
+      ] },
+      { "label": "Swim up to the net and call the others", "outcomes": [
+        { "text": "You cry out loudly, and several captives hear you. In the confusion two break through under the lower edge of the net. You are lucky enough to escape along with them." },
+        { "text": "They spot you, and the net tightens around you. You never see the ocean again.", "die": "Taken into captivity" }
+      ] }
+    ]
+  },
+  "bn_elder_pod": {
+    "text": "Young dolphins come to you for advice. You are old now, but you remember the best hunting places and the safe routes. They wait for you to tell them.",
+    "choices": [
+      { "label": "Show them the old places and teach them tricks", "outcome": { "text": "You lead them along familiar paths and show them everything you once learned yourself. The young ones laugh and learn. You feel warm." } },
+      { "label": "Stay alone by the familiar shore", "outcome": { "text": "You politely decline and stay in the shallows. The young ones leave disappointed. Old age is a time for yourself." } }
+    ]
+  }
+}

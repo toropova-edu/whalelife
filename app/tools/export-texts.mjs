@@ -35,6 +35,9 @@ function conditions(ev) {
   if (w.minAge != null || w.maxAge != null) parts.push(`возраст: ${w.minAge ?? 0}–${w.maxAge ?? '∞'}`);
   if (w.regions) parts.push(`регионы: ${w.regions.join(', ')}`);
   if (w.notRegions) parts.push(`кроме регионов: ${w.notRegions.join(', ')}`);
+  if (w.ocean) parts.push(`океан: ${w.ocean.join('/')}`);
+  if (w.bonds) parts.push('близкие: ' + [...(w.bonds.require ?? []).map((r) => `есть ${r}`), ...(w.bonds.forbid ?? []).map((r) => `нет ${r}`)].join(', '));
+  if (w.since) parts.push('прошлое: ' + w.since.map((s) => `${s.flag ?? s.event} ${s.min ?? 0}+ лет назад`).join(', '));
   if (w.years) parts.push(`годы: ${w.years.min ?? '…'}–${w.years.max ?? '…'}`);
   if (w.tags) parts.push('теги: ' + Object.entries(w.tags).map(([k, v]) => `${{ any: 'любой из', all: 'все', none: 'без' }[k]} ${v.join('/')}`).join('; '));
   if (w.flags?.require) parts.push(`нужно: ${w.flags.require.join(', ')}`);
@@ -53,6 +56,7 @@ function effects(fx = {}) {
   for (const f of fx.setFlags ?? []) p.push(FLAG_NOTES[f] ? `«${FLAG_NOTES[f]}»` : `флаг ${f}`);
   if (fx.advance) p.push(`проходит ${fx.advance} г.`);
   for (const s of fx.schedule ?? []) p.push(`позже: ${s.event}`);
+  for (const b of [].concat(fx.bond ?? [])) p.push(b.add ? `появился близкий: ${b.add}` : `потерян близкий: ${b.lose}`);
   if (fx.die) p.push(`**конец жизни: ${fx.die.label}**`);
   return p.join('; ');
 }

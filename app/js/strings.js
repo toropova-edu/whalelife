@@ -1,6 +1,18 @@
 // Все тексты интерфейса. Тексты событий лежат в data/events/*.json.
 
 export const STR = {
+  // служебное
+  langCode: 'ru',
+  langSwitch: 'English', // название языка, на который переключает кнопка
+  yearMark: (y) => `${y} г.`,
+  choicesLabel: 'Варианты',
+  notesLabel: 'Что изменилось',
+  meterAria: (m, v) => `${STR.meters[m]}: ${v} из 10`,
+  historyTail: (when, sex, years, offspring, cause) => `${when}, ${sex}, ${years}, потомков: ${offspring}. ${cause}`,
+  cardPlaceholder: 'КАРТОЧКА ИТОГА',
+  artMissing: 'Слоты арта:',
+  bootError: (msg) => `Ошибка запуска: ${msg}`,
+
   gameTitle: 'Life of the Whale',
   tagline: 'Проживите жизнь кита от первого вдоха до последнего',
   livesLived: (n) => `Прожито жизней: ${n}`,
@@ -12,6 +24,10 @@ export const STR = {
   resume: 'Продолжить жизнь',
   resumeInfo: (name, years) => `${name}, ${years}`,
   resumeConfirm: 'Начать новую жизнь? Текущая будет потеряна.',
+
+  voice: 'Голос',
+  voiceBirthHint: 'Нажмите S, чтобы услышать голос этого вида',
+  voiceHint: 'Послушать голос этого вида (клавиша S)',
 
   artToggleShow: 'Смотреть арт без интерфейса',
   artToggleHide: 'Вернуть интерфейс',
@@ -27,6 +43,12 @@ export const STR = {
     experience: 'Знание мест, повадок и опасностей. Опыт помогает избегать гибели.',
   },
   vitalsLabel: 'Состояние',
+  familyLabel: 'Рядом',
+  roles: { mother: 'мать', friend: 'друг', mate: 'спутник', rival: 'соперник', calf: 'детёныш' },
+
+  achievementsTitle: 'Достижения',
+  achievementsCount: (n, total) => `Получено: ${n} из ${total}`,
+  newAchievements: (n) => (n === 1 ? 'Новое достижение' : `Новые достижения: ${n}`),
   meterChange: (m, d) => `${STR.meters[m]} ${d > 0 ? '+' : '−'}${Math.abs(d)}`,
 
   // Где и когда
@@ -125,5 +147,18 @@ export const STR = {
     matriarch: 'Вы стали вожаком',
     hope_for_the_species: 'Для вида появилась надежда',
     passed_on_knowledge: 'Вы передали знания',
+    song_recorded: 'Вашу песню записали',
   },
 };
+
+/** Тексты на других языках: словарь с теми же ключами. Подменяет значения прямо в STR (импорты остаются рабочими). */
+const DICTS = { ru: null };
+const RU = { ...STR };
+export function registerLang(code, dict) { DICTS[code] = dict; }
+export function setLang(code) {
+  const dict = DICTS[code];
+  for (const k of Object.keys(STR)) delete STR[k];
+  Object.assign(STR, RU, dict ?? {});
+  STR.langCode = dict ? code : 'ru';
+  document.documentElement.lang = STR.langCode;
+}

@@ -20,6 +20,11 @@ const species = Object.fromEntries(speciesList.map((s) => [s.id, s]));
 const eras = read(manifest.eras);
 const meters = read(manifest.meters);
 const patches = read(manifest.patches);
+const names = manifest.names ? read(manifest.names) : null;
+const ocean = manifest.ocean ? read(manifest.ocean) : null;
+const epitaphs = manifest.epitaphs ? read(manifest.epitaphs) : [];
+const achievements = manifest.achievements ? read(manifest.achievements) : [];
+engine.setTextHelpers({ names: names?.names, roleWords: names?.roleWords });
 const events = {};
 for (const f of manifest.events) for (const ev of read(f)) {
   if (events[ev.id]) console.log('DUP id', ev.id);
@@ -28,7 +33,7 @@ for (const f of manifest.events) for (const ev of read(f)) {
 applyPatches(events, patches);
 deriveMeterEffects(events, meters);
 validate(species, events, eras);
-const content = { species, events, eras };
+const content = { species, events, eras, names, ocean, epitaphs, achievements };
 
 // ---- статическая проверка ----
 const problems = [];
@@ -36,6 +41,7 @@ const setFlags = new Set();
 for (const ev of Object.values(events)) for (const ch of ev.choices) for (const o of ch.outcomes ?? [ch.outcome]) {
   if (!o) { problems.push(`${ev.id}: пустой исход у «${ch.label}»`); continue; }
   for (const f of o.effects?.setFlags ?? []) setFlags.add(f);
+  for (const b of [].concat(o.effects?.bond ?? [])) { if (b.add) setFlags.add(`had_${b.add}`); if (b.lose) setFlags.add(`lost_${b.lose}`); }
 }
 const regionsBySpecies = Object.fromEntries(speciesList.map((s) => [s.id, new Set(s.regions.map((r) => r.id))]));
 for (const ev of Object.values(events)) {
@@ -52,7 +58,7 @@ for (const ev of Object.values(events)) {
     for (const f of ch.when?.flags?.require ?? []) if (!setFlags.has(f)) problems.push(`${ev.id}: флаг выбора ${f} не ставится`);
     for (const o of ch.outcomes ?? [ch.outcome]) {
       if (!o?.text) problems.push(`${ev.id}: исход без текста`);
-      for (const k of Object.keys(o?.effects ?? {})) if (!['setFlags', 'clearFlags', 'stats', 'advance', 'schedule', 'die'].includes(k)) problems.push(`${ev.id}: неизвестный эффект ${k}`);
+      for (const k of Object.keys(o?.effects ?? {})) if (!['setFlags', 'clearFlags', 'stats', 'advance', 'schedule', 'die', 'bond'].includes(k)) problems.push(`${ev.id}: неизвестный эффект ${k}`);
       for (const s of o?.effects?.schedule ?? []) if (!events[s.event]) problems.push(`${ev.id}: schedule -> ${s.event}`);
       if (o?.effects?.die && !o.effects.die.label) problems.push(`${ev.id}: смерть без label`);
     }

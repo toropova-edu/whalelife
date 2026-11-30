@@ -1,0 +1,273 @@
+{
+  "hp_birth": {
+    "text": "You are born in cold grey water off a northern shore, at the start of summer. You are tiny, dark and round as a bun, and you live very fast. Your mother stays close: you need to eat almost constantly, or you will freeze.",
+    "choices": [
+      {
+        "label": "Stay pressed against your mother and drink her milk",
+        "outcome": {
+          "text": "You nestle against her side and drink as often as you can. The world seems big and cold, but the milk is hot and delicious."
+        }
+      },
+      {
+        "label": "Try to catch little fish",
+        "outcomes": [
+          {
+            "text": "You chase fry and catch a few. The taste is new and very good. Your mother clicks approvingly."
+          },
+          {
+            "text": "The fry are faster than you, and you come back hungry. You will have to practice more."
+          }
+        ]
+      }
+    ]
+  },
+  "hp_always_hungry": {
+    "text": "You are small, and the water is cold. Your body burns everything you eat like a bonfire, and you cannot stop: go hungry for a couple of days and you start to weaken. The whole day goes into chasing fish.",
+    "choices": [
+      {
+        "label": "Hunt all day without stopping",
+        "outcomes": [
+          {
+            "text": "You chase small fish until you have had your fill. The evening passes in a well-fed doze."
+          },
+          {
+            "text": "The fish slip away from you, and the day ends in hunger. Tomorrow will be better."
+          }
+        ]
+      },
+      {
+        "label": "Look for another place with more fish",
+        "outcomes": [
+          {
+            "text": "You follow the coast and find a good spot. There is plenty of fish here, and you eat your fill."
+          },
+          {
+            "text": "The search drags on, and you spend your strength for nothing. The evening is a hungry one."
+          }
+        ]
+      }
+    ]
+  },
+  "hp_gillnet": {
+    "text": "Thin threads stretch along the shore, almost invisible. These are gillnets: they are set for the night and hauled in the morning along with the catch. Fish get tangled in them, and so do you, because you cannot hear them.",
+    "choices": [
+      {
+        "label": "Go farther from shore, where there are no nets",
+        "outcomes": [
+          {
+            "text": "You swim farther out to sea, and the nets stay behind. There are fewer fish, but you are in one piece."
+          },
+          {
+            "text": "Far out at sea you still run into a discarded scrap of net. You barely tear free, leaving a patch of skin behind."
+          }
+        ]
+      },
+      {
+        "label": "Hunt near the nets: fish gather there",
+        "outcomes": [
+          {
+            "text": "You snatch fish next to the net and carefully back away. Today you are lucky."
+          },
+          {
+            "text": "A thread catches on your flipper, and you cannot break free. It is over quickly.",
+            "die": "Entangled in a gillnet"
+          }
+        ]
+      }
+    ]
+  },
+  "hp_pingers": {
+    "text": "Small sound devices are attached to the nets. They squeak, thin and unpleasant, but noticeable. People invented them so that you would hear the nets and keep away. You do not like the squeak, but it seems to work.",
+    "choices": [
+      {
+        "label": "Keep away from the squeak",
+        "outcome": {
+          "text": "You steer clear of the sound, and the nets stay off to the side. It is unpleasant, but safe."
+        }
+      },
+      {
+        "label": "Ignore the squeak: you will get used to it",
+        "outcomes": [
+          {
+            "text": "You get used to the sound and hunt near the nets. They do not touch you, because you hear them."
+          },
+          {
+            "text": "A device has failed, and the net is silent. You get tangled.",
+            "die": "Entangled in a gillnet"
+          }
+        ]
+      }
+    ]
+  },
+  "hp_baltic": {
+    "text": "You swim into a strange, almost fresh sea, where the water is cold and murky and the shores are low. Your distant relatives live here, but only a few hundred are left. You feel that the air here is different, as if everything has stopped.",
+    "choices": [
+      {
+        "label": "Stay in the Baltic and look for your own kind",
+        "outcomes": [
+          {
+            "text": "You find a small group that is silent, as if afraid to speak. You join them, and together you try to survive."
+          },
+          {
+            "text": "You swim for weeks and meet no one. It is too empty here."
+          }
+        ]
+      },
+      {
+        "label": "Return to the North Sea",
+        "outcome": {
+          "text": "You do not linger in the strange, brackish sea. The North Sea water is warm by comparison, and you quickly return to your usual life."
+        }
+      }
+    ]
+  },
+  "hp_wind_farm": {
+    "text": "Huge wind turbines are being built at sea. They are driven into the bottom on piles, and every blow is heard underwater for many kilometers, like a cannon shot. You hear it every day, and your head hums.",
+    "choices": [
+      {
+        "label": "Move elsewhere until the construction is over",
+        "outcome": {
+          "text": "You swim for several days and find quiet water. The feeding is worse, but your ears are safe."
+        }
+      },
+      {
+        "label": "Stay: there is plenty of fish here",
+        "outcomes": [
+          {
+            "text": "The noise does not stop, but you get used to it. After a couple of months the construction ends, and fish gather around the piles."
+          },
+          {
+            "text": "You notice that you hear worse. The world has grown a little duller."
+          }
+        ]
+      }
+    ]
+  },
+  "hp_cold_winter": {
+    "text": "The winter is harsh. The water near the shore has almost frozen, and the small fish have gone deep. You lose weight every day, because the fire inside you demands food, and there is none.",
+    "choices": [
+      {
+        "label": "Head south, where it is warmer",
+        "outcomes": [
+          {
+            "text": "You swim for several weeks and find warm water. There is still fish here, and you quickly recover."
+          },
+          {
+            "text": "The road is too hard. You make it, but very weak."
+          }
+        ]
+      },
+      {
+        "label": "Stay and look for fish in the deep",
+        "outcomes": [
+          {
+            "text": "You find a few shoals in the deep and barely make it to spring."
+          },
+          {
+            "text": "There is no fish. You grow weak and do not wake up.",
+            "die": "Starved in winter"
+          }
+        ]
+      }
+    ]
+  },
+  "hp_boats_shy": {
+    "text": "A boat approaches, and you hear it long before it is near. You are shy and wary: the moment the motor hums, you dive and vanish. Many people do not even know you live here.",
+    "choices": [
+      {
+        "label": "Dive and get away from the boat",
+        "outcome": {
+          "text": "You slip quietly into the depths and do not show yourself until the noise fades. The people never learn you were nearby."
+        }
+      },
+      {
+        "label": "Pop up and see who is there",
+        "outcomes": [
+          {
+            "text": "You surface a few meters from the side. The people freeze, pointing. Then you dive, and they go on looking at the water for a long time."
+          },
+          {
+            "text": "The boat comes too close. The propeller clips your tail."
+          }
+        ]
+      }
+    ]
+  },
+  "hp_seals": {
+    "text": "A grey seal surfaces right next to you and looks at you without expression. Seals sometimes attack porpoises like you, not for food, but just because they can. You know this.",
+    "choices": [
+      {
+        "label": "Swim away fast",
+        "outcomes": [
+          {
+            "text": "You race off, faster than any seal. It watches you go and loses interest."
+          },
+          {
+            "text": "The seal turns out to be faster. It bites you painfully before you tear free."
+          }
+        ]
+      },
+      {
+        "label": "Hold your ground and show no fear",
+        "outcomes": [
+          {
+            "text": "The seal looks you over and leaves without attacking. You breathe as if you had come up from an abyss."
+          },
+          {
+            "text": "The seal decides otherwise. It all happens very fast.",
+            "die": "Grey seal attack"
+          }
+        ]
+      }
+    ]
+  },
+  "hp_annual_calf": {
+    "text": "Your kind lives fast. Female porpoises can give birth every year, and many do: one nursing hardly ends before a new pregnancy begins. Today you feel it is time.",
+    "choices": [
+      {
+        "label": "Find a male and have a calf this year",
+        "outcomes": [
+          {
+            "text": "There are enough males around, and you quickly find a suitable one. A year later you are carrying a calf."
+          },
+          {
+            "text": "You spend several weeks searching, but nothing comes of it. You will have to wait for the next season."
+          }
+        ]
+      },
+      {
+        "label": "Skip a year and build up your strength",
+        "outcome": {
+          "text": "You rest and eat until your body recovers. Next season you will have better chances."
+        }
+      }
+    ]
+  },
+  "hp_sperm_race": {
+    "text": "Female porpoises mate with many males in a season, and you know it. That is why you have such enormous testes: the winner is not the strongest, but the one who contributes more. The competition is not fought with fists, but inside.",
+    "choices": [
+      {
+        "label": "Pursue a female persistently",
+        "outcomes": [
+          {
+            "text": "You do not let up for several days, and in the end she accepts you. A year later you have an offspring."
+          },
+          {
+            "text": "You run out of strength, and the female leaves with another. The season is wasted."
+          }
+        ]
+      },
+      {
+        "label": "Do not chase one; look for many",
+        "outcomes": [
+          {
+            "text": "You court several females in a row. One of them accepts you, and a year later you have an offspring."
+          },
+          {
+            "text": "You spend your time on talk, but none of them agrees. You will have to try another time."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "sail": {
+    "name": "Age of Sail Whaling",
+    "desc": "Ships run under sail and harpoons are thrown by hand from whaleboats. There are still many whales, but the hunt has already begun."
+  },
+  "steam": {
+    "name": "Age of Steam Whaling",
+    "desc": "Steam ships with harpoon guns catch up with even the fastest whales. The ocean already hears the hum of engines."
+  },
+  "factory": {
+    "name": "Age of Factory Ships",
+    "desc": "Huge fleets take whales by the thousand. Oil, nylon nets and the noise of motors come into the water."
+  },
+  "modern": {
+    "name": "Present Day",
+    "desc": "Whaling has almost stopped, but the ocean is full of ships, nets, noise and plastic, and the ice is melting."
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "fam_meet_friend": {
+    "text": "A fellow whale of your age keeps close. Not family, just someone met along the way. It surfaces where you surface, dives when you dive, and clearly wants you to notice.",
+    "choices": [
+      {
+        "label": "Swim alongside",
+        "outcome": {
+          "text": "Season after season you begin to recognize each other by voice. You give him the nickname {friend}, and it sticks."
+        }
+      },
+      {
+        "label": "Stay with your own",
+        "outcome": {
+          "text": "You stay in your usual company. The stranger swims parallel for a while, then falls behind."
+        }
+      }
+    ]
+  },
+  "fam_friend_returns": {
+    "text": "After several years apart, {friend} surfaces beside you again, your old acquaintance. The voice is a little different and there are more scars, but the way of swimming is the same.",
+    "choices": [
+      {
+        "label": "Swim to meet him and stay for a season",
+        "outcomes": [
+          {
+            "text": "You feed side by side. He remembers places you have forgotten, and you remember what he has lost."
+          },
+          {
+            "text": "You meet, but he is in a hurry, and the conversation does not flow. You part, promising to find each other."
+          }
+        ]
+      },
+      {
+        "label": "Answer briefly and go about your business",
+        "outcome": {
+          "text": "You part ways. It will be a long time before you hear his voice again."
+        }
+      }
+    ]
+  },
+  "fam_friend_gone": {
+    "text": "This season {friend} has not returned. You wait, you call, you go around the places where you used to meet. In answer there is only an echo and strange voices.",
+    "choices": [
+      {
+        "label": "Wait one more season",
+        "outcome": {
+          "text": "He never comes. You grow used to the silence, but every time you pass a familiar bank, you listen."
+        }
+      },
+      {
+        "label": "Go on without him",
+        "outcome": {
+          "text": "You do not wait. It is easier than it seems, and harder than you admit to yourself."
+        }
+      }
+    ]
+  },
+  "fam_lost_place": {
+    "text": "You pass the place where you last heard {friend}. The water is the same, the current is the same. Only there is one fewer of you in it now.",
+    "choices": [
+      {
+        "label": "Linger and call",
+        "outcome": {
+          "text": "The echo comes back as a stranger's. You will wait a little longer and then go on, and your heart will grow a little lighter."
+        }
+      },
+      {
+        "label": "Swim past without stopping",
+        "outcome": {
+          "text": "You go faster than you need to. The place stays behind you, but not out of your head."
+        }
+      }
+    ]
+  },
+  "fam_mother_old": {
+    "text": "Your mother, {mother}, still keeps not far away. She swims more slowly than before and often falls behind. Whether she remembers teaching you your first dive, you do not know, but she listens when you call.",
+    "choices": [
+      {
+        "label": "Stay with her for a season",
+        "outcome": {
+          "text": "You feed nearby and match her pace. She says nothing, but does not leave your side by even a meter."
+        }
+      },
+      {
+        "label": "Go about your own business",
+        "outcome": {
+          "text": "You go your own way. She stays where you left her, and over time her voice is heard less and less often."
+        }
+      }
+    ]
+  },
+  "fam_net_memory": {
+    "text": "A thin thread stretches through the water, almost invisible. You freeze. That was {ago:entangled} ago, but your skin remembers every fold of that gear.",
+    "choices": [
+      {
+        "label": "Go around the thread in a wide arc",
+        "outcome": {
+          "text": "You keep your distance and lead the others away. It cost you an extra loop, but no new scars."
+        }
+      },
+      {
+        "label": "Swim closer and examine it",
+        "outcomes": [
+          {
+            "text": "You find the end of the thread and go around it from the other side. Now you know how it is put together."
+          },
+          {
+            "text": "The thread catches on your flipper, but you tear free. Experience reminds you in time."
+          }
+        ]
+      }
+    ]
+  },
+  "fam_boat_memory": {
+    "text": "A boat is coming toward you, and you hear its motor from far off. The same sound as the one that pulled you out that was {ago:rescued_by_humans} ago. You do not know whether help awaits you again or something else.",
+    "choices": [
+      {
+        "label": "Let it come closer",
+        "outcomes": [
+          {
+            "text": "They are just researchers. They take a picture of your tail and leave. Now a little more is known about you."
+          },
+          {
+            "text": "The boat comes too close, and you lose part of the day getting away."
+          }
+        ]
+      },
+      {
+        "label": "Go into the deep",
+        "outcome": {
+          "text": "You take no chances. The sound of the motor fades, and you are left in doubt."
+        }
+      }
+    ]
+  },
+  "fam_friend_debt": {
+    "text": "You are growing weak: this season has been hard, and your strength is running out. Suddenly the very whale you helped out of trouble {ago:saved_a_friend} ago appears beside you. It says nothing, but swims alongside and shows you where the fish are.",
+    "choices": [
+      {
+        "label": "Accept the help",
+        "outcome": {
+          "text": "You follow it to a rich bank and feed to your heart's content. Kindness sometimes comes back."
+        }
+      }
+    ]
+  },
+  "fam_attack_echo": {
+    "text": "Dark fins on the horizon. You do not know whose they are, but your body remembers {ago:survived_attack} ago before your mind does. Your heart beats faster.",
+    "choices": [
+      {
+        "label": "Do not wait: go deep and quiet",
+        "outcome": {
+          "text": "You leave before they notice you. Experience has worked."
+        }
+      },
+      {
+        "label": "Hold your place and wait for them to pass",
+        "outcomes": [
+          {
+            "text": "It was only dolphins. You breathe out and laugh at yourself."
+          },
+          {
+            "text": "They notice you after all. You get away, but spend a lot of strength."
+          }
+        ]
+      }
+    ]
+  },
+  "fam_old_grounds": {
+    "text": "You remember the place you found {ago:found_new_grounds} ago: rich, quiet, unknown to anyone. You could go there again. Or you could check whether anyone else has found it.",
+    "choices": [
+      {
+        "label": "Return to that place",
+        "outcomes": [
+          {
+            "text": "There is as much food as before. You feed and are in no hurry."
+          },
+          {
+            "text": "The place is empty. The food must have moved. You have to search anew."
+          }
+        ]
+      },
+      {
+        "label": "Look for another place",
+        "outcome": {
+          "text": "You go farther and find yet another good place. The map in your head grows."
+        }
+      }
+    ]
+  },
+  "fam_mate_bond": {
+    "text": "The same whale meets you at the same banks year after year. You have grown used to its voice, and it seems it has grown used to yours.",
+    "choices": [
+      {
+        "label": "Stay together",
+        "outcome": {
+          "text": "You begin to keep close not only in season. You call him {mate}, and the nickname becomes part of your voice."
+        }
+      },
+      {
+        "label": "Keep your habits",
+        "outcome": {
+          "text": "You part politely, as before. This is your choice, and it has its price too."
+        }
+      }
+    ]
+  },
+  "fam_mate_gone": {
+    "text": "At the agreed bank no one is waiting for you. {mate} has not come this season, nor the next. You listen to the water. There is no answer.",
+    "choices": [
+      {
+        "label": "Search along familiar places",
+        "outcome": {
+          "text": "You go through the places where you used to be together. There are no traces. But at the last bank you hear someone's voice, a stranger's, and stay to listen."
+        }
+      },
+      {
+        "label": "Stay at the usual bank",
+        "outcome": {
+          "text": "You wait and wait. Time passes, and you realize you are no longer waiting for him, but for the habit."
+        }
+      }
+    ]
+  },
+  "fam_calf_name": {
+    "text": "Your calf already has a character: one likes to surface right by a boat, another does everything twice as slowly. You begin to call it in your own way, and it answers.",
+    "choices": [
+      {
+        "label": "Take it under your wing for one more season",
+        "outcome": {
+          "text": "You teach it what you know yourself. The nickname {calf} now sounds in every conversation of yours."
+        }
+      },
+      {
+        "label": "Let it learn on its own",
+        "outcome": {
+          "text": "You keep your distance. It manages, though with bumps, and grows independent faster than you thought."
+        }
+      }
+    ]
+  },
+  "fam_calf_grown": {
+    "text": "You hear a familiar voice from afar. It is {calf}, already grown and strong. It swims its own path, but notices you and turns around.",
+    "choices": [
+      {
+        "label": "Swim together for a few days",
+        "outcomes": [
+          {
+            "text": "You swim side by side, and you both understand that a grown whale swims beside you. It knows places you never knew."
+          },
+          {
+            "text": "It is busy with its own affairs and soon leaves. You watch it go and take it as a good sign."
+          }
+        ]
+      },
+      {
+        "label": "Wave your tail and go on",
+        "outcome": {
+          "text": "You do not impose yourself. It dives, and you go on, feeling a strange warmth."
+        }
+      }
+    ]
+  },
+  "fam_rival": {
+    "text": "The same whale turns up again and again wherever you are: at the best bank, at the best current, at the best shoal. Each time you look at each other and pretend not to notice.",
+    "choices": [
+      {
+        "label": "Give way and leave",
+        "outcome": {
+          "text": "You find another place, a more modest one. The rival, whom you privately call {rival}, watches you go."
+        }
+      },
+      {
+        "label": "Stay and do not give way",
+        "outcomes": [
+          {
+            "text": "You stand your ground. The rival, that same {rival}, leaves first. You feed with the air of a winner."
+          },
+          {
+            "text": "It ends in a fight. You part with scrapes and dislike each other even more."
+          }
+        ]
+      }
+    ]
+  },
+  "fam_rival_echo": {
+    "text": "{rival} surfaces at a familiar bank. Years have passed, and you have both grown older and calmer. It looks at you and does not move.",
+    "choices": [
+      {
+        "label": "Share the bank",
+        "outcome": {
+          "text": "You feed side by side, not looking at each other. It is almost friendship, only without conversation."
+        }
+      },
+      {
+        "label": "Leave without waiting",
+        "outcome": {
+          "text": "You leave. The old grudge lost its meaning long ago, but your flippers do not obey."
+        }
+      }
+    ]
+  }
+}

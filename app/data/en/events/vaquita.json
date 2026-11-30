@@ -1,0 +1,102 @@
+{
+  "vq_birth": {
+    "text": "You are born in murky, warm water at the very top of the Gulf of California. You are small even for a porpoise: barely over a meter. Your mother stays so close that your sides keep touching. There are very few of you, and she knows that every day counts.",
+    "choices": [
+      { "label": "Never leave your mother's side", "outcome": { "text": "You press against her flank and breathe in time with her. The dark rings around your eyes make you look serious, but really you are just frightened and happy." } },
+      { "label": "Try your first clicks", "outcomes": [
+        { "text": "Your clicks are high and thin, almost inaudible to others. But your mother answers, and you understand: you are heard." },
+        { "text": "You click too loudly, and your mother quickly leads you away from the shore. Loud sounds are dangerous here." }
+      ] }
+    ]
+  },
+  "vq_totoaba_net": {
+    "text": "At night, boats with no lights appear in the gulf. They set long nets to catch the big totoaba fish: somewhere far away, people pay unimaginable sums for its swim bladder. You swim where the fish are, and you cannot see where the nets hang.",
+    "choices": [
+      { "label": "Stay in the shallows, away from the big boats", "outcomes": [
+        { "text": "You follow the shore, where nets are not set. There is less food, but it is calmer." },
+        { "text": "Right in the shallows you blunder into a discarded piece of net. You tear free with difficulty, leaving deep furrows in your skin." }
+      ] },
+      { "label": "Follow the fish into deep water", "outcomes": [
+        { "text": "You find a good school and eat your fill before the night boats return. You are lucky." },
+        { "text": "You do not hear the nets: they simply hang in the water like a wall. Your echolocation is too weak to pick out the thin threads.", "die": "Caught in a totoaba gillnet" }
+      ] }
+    ]
+  },
+  "vq_ghost_net": {
+    "text": "A piece of abandoned net lies on the bottom. It was lost long ago, but it keeps on catching. Crabs, fish and even someone's bird are already stuck in its mesh. A school of small fish swims nearby.",
+    "choices": [
+      { "label": "Swim up and hunt by the net", "outcomes": [
+        { "text": "You snatch a fish and swiftly swim away. The net stays behind, and you are unharmed." },
+        { "text": "A thread catches on your fin. You jerk, but the net holds.", "die": "Tangled in an abandoned net" }
+      ] },
+      { "label": "Go around it", "outcome": { "text": "You swing around the net in a wide arc. Good caution, for someone of whom there are so few in the world." } }
+    ]
+  },
+  "vq_navy_patrol": {
+    "text": "A gray boat approaches. People in uniform lower themselves from it and haul long nets out of the water, one after another. They are not hunting you: they are removing what stands in your way.",
+    "choices": [
+      { "label": "Swim closer and watch", "outcome": { "text": "You circle the boat while the uniformed people pull in the net. Fishermen on a neighboring boat shout but do not interfere. You will remember this part of the gulf as safe." } },
+      { "label": "Keep your distance", "outcome": { "text": "You watch from afar. Something tells you these people are on your side, but the habit of caution is stronger." } }
+    ]
+  },
+  "vq_survey": {
+    "text": "You hear the noise of a boat moving very slowly. Long cables hang from its side into the water. The people aboard are silent and listening: they are looking for creatures like you.",
+    "choices": [
+      { "label": "Click louder so they can hear you", "outcome": { "text": "Your voice is barely audible, but the boat turns and heads toward you. A minute later you see people with binoculars above the water and hear them shouting in excitement. You have been counted." } },
+      { "label": "Stay quiet and hide", "outcome": { "text": "You slip into the depths and make no sound. The boat moves on without noticing you." } }
+    ]
+  },
+  "vq_distant_call_f": {
+    "text": "You hear a distant, high click, like your own but belonging to someone else. There are so few of you in this gulf that every meeting feels like a miracle. You head toward the sound.",
+    "choices": [
+      { "label": "Go toward the sound as fast as you can", "outcomes": [
+        { "text": "After a few hours you meet a male. You hardly know each other, but here there is no room to be choosy. A year later you are carrying a calf." },
+        { "text": "The sound turns out to be the echo of a passing boat. You waste the whole day." }
+      ] },
+      { "label": "Call back and wait", "outcomes": [
+        { "text": "You click in reply, and the male swims to you himself. A year later you are carrying a calf." },
+        { "text": "No answer comes. You wait until evening, then leave." }
+      ] }
+    ]
+  },
+  "vq_distant_call_m": {
+    "text": "You hear the high, thin click of a female. There are so few of you in this gulf that every meeting feels like a miracle. You head toward the sound, your heart beating in time with the clicks.",
+    "choices": [
+      { "label": "Go toward the sound as fast as you can", "outcomes": [
+        { "text": "You find her at the very edge of the shallows. She does not mind company, and a year later you have a calf." },
+        { "text": "The sound comes from a boat, not from a female. You lose time and strength." }
+      ] },
+      { "label": "Call back and wait", "outcomes": [
+        { "text": "You click, and the female finds you herself. A year later you have a calf." },
+        { "text": "There is no answer. You wait until it is clear that you will have to try again next time." }
+      ] }
+    ]
+  },
+  "vq_ban": {
+    "text": "Something is changing. The gulf has grown quieter at night: fewer boats, fewer nets, fewer blows on the water. People on shore are quarreling over some ban, but in your world things are growing calmer.",
+    "choices": [
+      { "label": "Go out into deep water, where it used to be dangerous", "outcomes": [
+        { "text": "You go where good schools used to gather, and unexpectedly find them untouched. You quickly put on weight." },
+        { "text": "You go too far and discover one forgotten net. Luckily, you manage to dodge it." }
+      ] },
+      { "label": "Stay in the shallows, habit is stronger", "outcome": { "text": "You do not trust the change and keep to the shore. A little caution never hurt." } }
+    ]
+  },
+  "vq_hope": {
+    "text": "Your calf swims beside you, a dark ring around its eye, small flippers. A scientists' boat passes nearby, and you hear them calling to one another in excitement. One of them is crying, but it is from joy.",
+    "choices": [
+      { "label": "Swim up to the boat with your calf", "outcome": { "text": "You surface a few meters from the boat, and your calf surfaces with you. Aboard, people shout and laugh. You do not know that you have just given the world hope." } },
+      { "label": "Lead your calf away from the boats", "outcome": { "text": "You take it to a quiet part of the gulf. Whatever happens in the world, your family needs to be safe." } }
+    ]
+  },
+  "vq_dolphins": {
+    "text": "A pod of bottlenose dolphins passes by: huge compared to you, noisy and cheerful. They play in the wake and toss bits of seaweed to one another. You watch from behind a rock.",
+    "choices": [
+      { "label": "Swim up and join the game", "outcomes": [
+        { "text": "The dolphins accept you without a question. You race around with them all day, and part content in the evening." },
+        { "text": "A dolphin shoves you too hard with its side, and you get a bruise. The fun ends in tears." }
+      ] },
+      { "label": "Watch and stay out of it", "outcome": { "text": "You stay behind the rock, listening to the laughter of other voices. Sometimes it is enough just to know that somewhere there is fun." } }
+    ]
+  }
+}

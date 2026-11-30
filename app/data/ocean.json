@@ -1,0 +1,17 @@
+{
+  "_note": "Состояние океана меняется каждый год (одно и то же для года внутри жизни). В современную эпоху тёплые годы чаще: морские тепловые волны с 1980-х заметно участились. hungerMult умножает вес исходов голодной смерти, strengthShift тихо двигает силы.",
+  "hungerCauses": ["starvation", "red_tide"],
+  "states": [
+    { "id": "normal", "name": "Обычный год", "hint": "" },
+    { "id": "warm", "name": "Тёплый год", "hint": "Вода теплее обычной, корма меньше. Голод опаснее.", "hungerMult": 1.5, "strengthShift": -1, "shiftChance": 0.3 },
+    { "id": "cold", "name": "Холодный год", "hint": "Вода холоднее обычной, лёд держится дольше.", "hungerMult": 1.1 },
+    { "id": "rich", "name": "Богатый год", "hint": "Течения принесли много корма. Голод отступает.", "hungerMult": 0.6, "strengthShift": 1, "shiftChance": 0.35 }
+  ],
+  "byEra": {
+    "sail":    { "normal": 0.70, "warm": 0.10, "cold": 0.10, "rich": 0.10 },
+    "steam":   { "normal": 0.66, "warm": 0.12, "cold": 0.12, "rich": 0.10 },
+    "factory": { "normal": 0.60, "warm": 0.18, "cold": 0.10, "rich": 0.12 },
+    "modern":  { "normal": 0.42, "warm": 0.30, "cold": 0.10, "rich": 0.18 },
+    "default": { "normal": 1 }
+  }
+}

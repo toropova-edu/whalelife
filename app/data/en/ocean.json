@@ -1,0 +1,18 @@
+{
+  "normal": {
+    "name": "An ordinary year",
+    "hint": ""
+  },
+  "warm": {
+    "name": "A warm year",
+    "hint": "The water is warmer than usual and there is less food. Hunger is more dangerous."
+  },
+  "cold": {
+    "name": "A cold year",
+    "hint": "The water is colder than usual and the ice lasts longer."
+  },
+  "rich": {
+    "name": "A rich year",
+    "hint": "Currents have brought plenty of food. Hunger retreats."
+  }
+}

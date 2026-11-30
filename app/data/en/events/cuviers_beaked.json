@@ -1,0 +1,99 @@
+{
+  "cb_birth": {
+    "text": "You are born in dark water above the deep ocean. Your mother hunts at a depth of a kilometer, and you will have to learn the same. Around you is a tight little group: six or seven creatures who hardly make a sound. You grow used to living in silence.",
+    "choices": [
+      { "label": "Stay near your mother at the surface", "outcome": { "text": "You lie beside her and breathe quietly. While she dives, your aunt keeps watch over you. Time flows very slowly." } },
+      { "label": "Try diving to short depths on your own", "outcomes": [
+        { "text": "You descend a few dozen meters and hold your breath. The world darkens, and you hear your first clicks. You return dizzy, but delighted." },
+        { "text": "You go deeper than you meant to and get frightened. Your mother surfaces after you and gently nudges you upward." }
+      ] }
+    ]
+  },
+  "cb_record_dive": {
+    "text": "You can do what no other mammal can: dive nearly three kilometers and stay down for more than two hours. Your heart slows, blood withdraws from everything unnecessary, and you go into the blackness. Today you feel you can do more than usual.",
+    "choices": [
+      { "label": "Go deeper and longer than ever before", "outcomes": [
+        { "text": "You go lower and lower, until the clicks return from a depth where a giant squid lives. You take it and come back after more than two hours. It is your best dive." },
+        { "text": "You go too far. On the way back your vision blurs, and you barely reach air." },
+        { "text": "Your body cannot take it. The dark water closes over you, and you do not rise.", "die": "A dive too deep and too long" }
+      ] },
+      { "label": "Dive as usual", "outcome": { "text": "You go down a kilometer or so, find squid and return on time. Records can wait." } }
+    ]
+  },
+  "cb_silent_ascent": {
+    "text": "You are returning from the depths. Down there you clicked at full voice, catching squid, but here it is dangerous: killer whales listen for where hunters sing. You will have to rise slowly and in silence, without a single sound.",
+    "choices": [
+      { "label": "Rise along a long slant without a sound", "outcomes": [
+        { "text": "You go up along a long arc, and the whole group swims silently beside you. At the surface you breathe until the orcas are far away." },
+        { "text": "The orcas do hear your breathing. They leave without attacking, but you are on edge all the next day." }
+      ] },
+      { "label": "Rise quickly, straight up", "outcomes": [
+        { "text": "You burst to the surface and at once spot the orcas' fins. You have to dive back down fast." },
+        { "text": "The quick ascent brings pain in your joints. You lie at the surface for a long time, recovering." }
+      ] }
+    ]
+  },
+  "cb_sonar_canary": {
+    "text": "It begins with a soft hum somewhere at the edge of hearing. Then it turns into a piercing wail that numbs your bones. Ships are testing sonar, and you are in the very center of the sound.",
+    "choices": [
+      { "label": "Rise to the surface quickly", "outcomes": [
+        { "text": "You tear out of the zone of sound and breathe as if you had swum out of hell. Gradually the sound fades, but your hearing is slow to return." },
+        { "text": "You rise too fast, and your body fails. You lose your bearings and drift ashore, too weak to return.", "die": "Stranded after sonar exposure" }
+      ] },
+      { "label": "Go deep and wait it out", "outcomes": [
+        { "text": "You freeze in the darkness. The sound presses down like a heavy hand, but you endure. After a few hours it fades, and you quietly move on." },
+        { "text": "The sound does not stop for days. You lose your orientation and surface nowhere near where you meant to go." }
+      ] }
+    ]
+  },
+  "cb_male_scars": {
+    "text": "Another male is nearby. Each of you has two small teeth on the jaw, and with them you settle matters. Each of you has long white stripes on the back from past meetings. He challenges you to a showdown.",
+    "choices": [
+      { "label": "Accept the challenge", "outcomes": [
+        { "text": "You close like two sharp blades and leave new white stripes on each other's backs. Whoever stays standing wins. It is you: the females notice the scars and swim closer. A year later you have a calf." },
+        { "text": "The rival is stronger. You retreat with new scars and no female." }
+      ] },
+      { "label": "Walk away without a fight", "outcome": { "text": "You turn and leave, yielding to the rival without a fight. You have fewer scars than you might have had." } }
+    ]
+  },
+  "cb_orca_hunt": {
+    "text": "The orcas come fast and silent. They know you are weaker and have trouble escaping a chase at the surface. The group is surrounded: you have no dorsal fin to cling to and no big pod to defend you.",
+    "choices": [
+      { "label": "Dive as deep as you can", "outcomes": [
+        { "text": "You go a kilometer down, and the orcas do not dare follow. You return two hours later, when they are long gone." },
+        { "text": "The orcas wait at the surface. You come up weakened, and they are already waiting.", "die": "Killer whale attack" }
+      ] },
+      { "label": "Scatter in different directions", "outcomes": [
+        { "text": "The group flies apart like spray, and the orcas choose another victim. You are unharmed, but you have lost someone of your own." },
+        { "text": "The orcas come straight for you.", "die": "Killer whale attack" }
+      ] }
+    ]
+  },
+  "cb_satellite_tag": {
+    "text": "A small boat approaches very quietly. A man at the bow holds a long pole with something shiny on the end. They want to tag you, to learn how you live: where you go, how deep you dive, how long you spend without air.",
+    "choices": [
+      { "label": "Let them attach the tag", "outcome": { "text": "A short click at the base of your fin, and that is all. You will dive nearly three kilometers and stay down three and a half hours. The whole world will see this number, and you will become a record-holder without knowing it." } },
+      { "label": "Dive without waiting", "outcome": { "text": "You go into the depths before the pole touches your skin. The boat is left at the surface. They will keep trying to catch you, but not today." } }
+    ]
+  },
+  "cb_giant_squid": {
+    "text": "At two kilometers' depth, in absolute darkness, you hear a returning echo: a huge body with long tentacles. A giant squid. You have long wanted to get hold of one.",
+    "choices": [
+      { "label": "Attack, sucking it in with a powerful gulp", "outcomes": [
+        { "text": "You latch on like a pump, and the squid vanishes into your mouth. Your belly is set for a week. Round sucker scars remain on your skin." },
+        { "text": "The squid proves too slippery and escapes, leaving a cloud of ink. You return with nothing." }
+      ] },
+      { "label": "Find a smaller squid", "outcome": { "text": "You leave the giant in peace and catch the smaller ones. It is enough for you." } }
+    ]
+  },
+  "cb_old_dive": {
+    "text": "You are old now, but you can still hold your breath longer than almost any living creature. You remember every dive: the deepest, the longest, the scariest. It is all inside you, like a dark library.",
+    "choices": [
+      { "label": "Descend once more to where it was deepest", "outcomes": [
+        { "text": "You go down as slowly and surely as ever. At the bottom it is just as cold and quiet. You rise, and your heart is at peace." },
+        { "text": "Your strength is not enough. You turn back halfway, but you do not grieve: your time as a diver is over." }
+      ] },
+      { "label": "Rest at the surface and remember", "outcome": { "text": "You lie on the water, listening to the hum of the waves. The deep waits below, but you no longer need to go there." } }
+    ]
+  }
+}

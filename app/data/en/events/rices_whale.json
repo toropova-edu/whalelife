@@ -1,0 +1,108 @@
+{
+  "rc_birth": {
+    "text": "You are born in the warm water of the Gulf of Mexico, above the edge of a deep canyon. Here, in one small corner of the ocean, lives your whole tribe, fewer than a hundred whales on Earth. Your mother moves unhurriedly, as if she knows there is no need to rush: you have no other home.",
+    "choices": [
+      { "label": "Stay beside your mother at the canyon's edge", "outcome": { "text": "You press against her flank and listen to her voice: a long, low moan with a soft descent at the end. This is how your people sound, and you memorize it." } },
+      { "label": "Carefully peer into the dark depths of the canyon", "outcomes": [
+        { "text": "You sink a few dozen meters, and the water around you thickens to black. Somewhere below, the lights of deep-sea fish flicker. You rise, trembling with delight." },
+        { "text": "You grow frightened and dash back to your mother. She patiently listens to your panic." }
+      ] }
+    ]
+  },
+  "rc_night_dive": {
+    "text": "At night you go down hundreds of meters, to the very bottom above the canyon's edge. Other baleen whales feed at the surface, but you hunt below, for fish that hide in the dark by day. It is a strange and rare way of living for your kind.",
+    "choices": [
+      { "label": "Follow the bottom and catch fish from below", "outcomes": [
+        { "text": "You rise through a school, and the fish flash around you in a silver cloud. The hunt is excellent." },
+        { "text": "The school sinks away before you get close. You spend your strength in vain." }
+      ] },
+      { "label": "Stay closer to the surface", "outcome": { "text": "You feed in the upper layer, like most whales. There are fewer fish here, but you do not have to dive so deep." } }
+    ]
+  },
+  "rc_long_moan": {
+    "text": "You let out a long, low moan that your kin can hear for many miles. It has a recognizable drop in pitch at the end, and you know that others will understand: this is your voice. But today there are no replies.",
+    "choices": [
+      { "label": "Call once more, louder", "outcomes": [
+        { "text": "A few minutes later a faint answer comes from far away. You go toward the sound and by evening meet one of your own. The two of you swim side by side in silence." },
+        { "text": "No one answers. The ocean stays huge and empty, and you return to your business." }
+      ] },
+      { "label": "Stay silent and listen", "outcome": { "text": "You listen to the water: the noise of distant ships, the splash of fish, the far-off moan of whales of another species. None of yours among them. But you hear that the world goes on living." } }
+    ]
+  },
+  "rc_oil_slick": {
+    "text": "The water ahead shimmers with a rainbow film. A heavy smell hangs over the surface, and the birds on the waves do not move. There is no one else in your tiny home, and this oil is spreading through exactly your water.",
+    "choices": [
+      { "label": "Go deep until the slick disperses", "outcomes": [
+        { "text": "You dive and stay below until your air runs out. You surface away from the slick and manage to breathe relatively clean air." },
+        { "text": "The oil reaches you all the same: your lungs burn, and breathing will never be easy again." }
+      ] },
+      { "label": "Cross the slick and keep heading south", "outcomes": [
+        { "text": "You cross the rainbow water holding your breath. You come out the other side coughing, but alive." },
+        { "text": "The fumes knock you down. You lose consciousness, and the water closes over you.", "die": "Oil spill" }
+      ] }
+    ]
+  },
+  "rc_tanker": {
+    "text": "A tanker heads straight through your canyon, huge and silent as a cliff. Its drone swells too fast, and you realize you are right in its path. There are so few of you that one mistake now could change the future of the whole species.",
+    "choices": [
+      { "label": "Dive and go deep", "outcomes": [
+        { "text": "You descend, and the gigantic hull passes overhead. The water trembles, but you stay unharmed." },
+        { "text": "The propeller catches you. The wound is deep, and that night you lie a long time listening to the blood roar in your ears." }
+      ] },
+      { "label": "Turn aside at the surface", "outcomes": [
+        { "text": "You manage to veer away, and the tanker passes close. Its wave tosses you like a chip of wood." },
+        { "text": "You are too late. The blow is such that you do not remember what comes next.", "die": "Ship strike" }
+      ] }
+    ]
+  },
+  "rc_airguns": {
+    "text": "Every few seconds the ocean shudders from a dull blow. A ship zigzags, firing air guns at the seabed: it is looking for oil. Every shot is audible for many miles, and your moan drowns in the din.",
+    "choices": [
+      { "label": "Move well away from the ship", "outcome": { "text": "You swim for several days until the blows die away in the distance. The feeding is worse, but your hearing stays as it was." } },
+      { "label": "Stay and wait it out", "outcomes": [
+        { "text": "The noise goes on for weeks, but you get used to it. After a month the ship leaves, and quiet returns." },
+        { "text": "After the ship leaves, you notice that you hear worse. The world has grown a little duller." }
+      ] }
+    ]
+  },
+  "rc_hurricane": {
+    "text": "The sky darkens within hours. The pressure drops so far that your ears ring, and the waves turn into walls. A hurricane is heading straight for the gulf, and there is nowhere to hide: shallows wait on every side.",
+    "choices": [
+      { "label": "Dive to the canyon and wait it out", "outcomes": [
+        { "text": "You descend and doze while the storm rages above. A day later all is calm, and you return to the surface." },
+        { "text": "The storm has disoriented you. You surface in unfamiliar waters and search a long time for the way home." }
+      ] },
+      { "label": "Head for the coast: it is calmer there", "outcomes": [
+        { "text": "You find a lee and wait for the hurricane to pass. It is hard, but you live." },
+        { "text": "The waves throw you onto a shoal, and the water drains away. After that you remember only silence.", "die": "Stranded by a hurricane" }
+      ] }
+    ]
+  },
+  "rc_count": {
+    "text": "You swim through the canyon, listening, and suddenly realize that you have not heard a single familiar voice in a long time. You recall how many of you are left: about fifty. That many people fit in one train car, and you are a whole people.",
+    "choices": [
+      { "label": "Call out, hoping for an answer", "outcomes": [
+        { "text": "You call until you are hoarse, and an hour later a distant voice answers. You swim toward it and find a small group. You spend the spring together." },
+        { "text": "No one answers. The ocean stays huge and empty." }
+      ] },
+      { "label": "Keep going in silence", "outcome": { "text": "You swim on, trying not to think about it. But the number sticks in your head and surfaces at night." } }
+    ]
+  },
+  "rc_survey": {
+    "text": "A small vessel moves across the water, quiet and slow. Microphones hang from its side into the sea, and the people on deck listen to you sing. They have been looking for you for many years, to find out how many of you are left.",
+    "choices": [
+      { "label": "Rise to the surface and show yourself", "outcome": { "text": "You surface beside the vessel and take a few breaths. Someone aboard cries out with joy, and the cameras click like hail. Now you are in the catalog." } },
+      { "label": "Stay deep and keep quiet", "outcome": { "text": "You give nothing away. The vessel cruises for several days, listening, and leaves with nothing. You are still thought to be a ghost." } }
+    ]
+  },
+  "rc_everglades": {
+    "text": "You venture far from your familiar canyon, into the shallows off the coast of Florida, where you have never been. Mangroves stretch above the water, and a din of birdsong rings all around. But the bottom is too close, and you are too big.",
+    "choices": [
+      { "label": "Turn around and go back to the deep", "outcome": { "text": "You carefully turn, almost scraping your belly on the bottom. A few hours later you are back in familiar waters. The coastal thickets stay in your memory." } },
+      { "label": "Explore the mangroves further", "outcomes": [
+        { "text": "You find a narrow passage into the thickets and see what none of your kind has seen: a quiet world full of birds and fish. You return to the deep with a new feeling." },
+        { "text": "The ebb tide leaves you stranded. You try to break free, but your strength runs out.", "die": "Stranded off the coast of Florida" }
+      ] }
+    ]
+  }
+}

@@ -1,8 +1,9 @@
 // Экраны. Каждый экран: фон-слот + разметка. Оформление в css/app.css («полевой атлас»).
 // Здесь только структура, доступность (фокус, клавиши) и небольшие подсказки: что изменилось после выбора.
 
-import { slot, has } from './assets.js';
+import { slot, has, noteWanted } from './assets.js';
 import { STR } from './strings.js';
+import * as sound from './sound.js';
 import { yearOf } from './engine.js';
 
 const $app = document.getElementById('app');
@@ -41,11 +42,22 @@ function vitals(life) {
       const v = life.stats[m];
       return el('div', { class: `vital vital--${m}`, title: STR.meterHints[m] },
         el('span', { class: 'vital__label' }, STR.meters[m]),
-        el('span', { class: 'vital__bar', role: 'img', 'aria-label': `${STR.meters[m]}: ${v} из 10` },
+        el('span', { class: 'vital__bar', role: 'img', 'aria-label': STR.meterAria(m, v) },
           Array.from({ length: 10 }, (_, i) => el('i', { class: i < v ? 'is-on' : '' })),
         ),
       );
     }),
+  );
+}
+
+// Близкие рядом: мать, друзья, спутники (живые)
+const ROLE_ORDER = ['mother', 'mate', 'friend', 'calf', 'rival'];
+function family(life) {
+  const alive = (life.family ?? []).filter((f) => f.alive).sort((a, b) => ROLE_ORDER.indexOf(a.role) - ROLE_ORDER.indexOf(b.role));
+  if (!alive.length) return null;
+  return el('p', { class: 'family', 'aria-label': STR.familyLabel },
+    el('span', { class: 'family__label' }, STR.familyLabel),
+    alive.map((f) => el('span', { class: 'family__chip' }, `${STR.roles[f.role] ?? f.role} ${f.name}`)),
   );
 }
 
@@ -78,6 +90,10 @@ document.addEventListener('keydown', (e) => {
   if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
   const screen = $stage.firstElementChild;
   if (!screen || $app.classList.contains('is-art-only')) return;
+  if (e.code === 'KeyS') {
+    if (sound.toggle()) e.preventDefault();
+    return;
+  }
   if (/^[1-9]$/.test(e.key)) {
     const box = screen.querySelector('.choices');
     if (box?.classList.contains('is-pending')) return;
@@ -91,7 +107,11 @@ document.addEventListener('keydown', (e) => {
 
 // ---- Фон: плавная смена слотов ----
 let currentBgId = null;
-function setBackground(id) {
+/** id или список id по убыванию важности: берётся первый, для которого нарисован арт; иначе последний (болванка). */
+function setBackground(ids) {
+  const list = [].concat(ids);
+  noteWanted(list);
+  const id = list.find((x) => has(x)) ?? list[list.length - 1];
   if (id === currentBgId) return;
   currentBgId = id;
   const layer = el('div', { class: 'bg-layer' }, slot(id, { kind: 'bg', label: 'ФОН' }));
@@ -119,7 +139,7 @@ const STAGE_ORDER = ['calf', 'juvenile', 'adult', 'elder'];
 
 export function setHud(life) {
   $app.classList.toggle('has-hud', Boolean(life));
-  if (!life) { $hud.hidden = true; return; }
+  if (!life) { $hud.hidden = true; sound.setSpecies(null); return; }
   $hud.hidden = false;
   const now = STAGE_ORDER.indexOf(life.stage);
   const portrait = slot(`species/${life.species.id}/portrait`, { kind: 'thumb', label: '' });
@@ -136,11 +156,24 @@ export function setHud(life) {
       ),
     ),
     el('span', { class: 'hud__age' }, STR.age(life.age)),
+    voiceButton(life.species),
   );
 }
 
+// Кнопка «Голос»: звук включается только по нажатию (кнопка или клавиша S)
+function voiceButton(species) {
+  sound.setSpecies(species.id);
+  if (!sound.hasVoice(species.id)) return null;
+  const btn = el('button', { type: 'button', class: 'hud__voice', 'aria-label': STR.voiceHint, title: STR.voiceHint, onclick: () => sound.toggle() },
+    STR.voice, el('span', { class: 'hud__key', 'aria-hidden': 'true' }, 'S'));
+  const sync = (on) => { btn.classList.toggle('is-on', on); btn.setAttribute('aria-pressed', String(on)); };
+  sync(sound.isPlaying());
+  sound.onChange(sync);
+  return btn;
+}
+
 // ---- Заставка ----
-export function titleScreen({ livesLived, resume, onBegin, onChoose, onHistory, onResume }) {
+export function titleScreen({ livesLived, resume, onBegin, onChoose, onHistory, onResume, onAchievements, achievementsCount, onLang }) {
   const actions = resume
     ? [
         button(STR.resume, { primary: true, onclick: onResume, hint: STR.keyHint }),
@@ -152,6 +185,7 @@ export function titleScreen({ livesLived, resume, onBegin, onChoose, onHistory, 
         button(STR.chooseOwn, { onclick: onChoose }),
       ];
   if (livesLived) actions.push(button(STR.myLives, { quiet: true, onclick: onHistory }));
+  if (livesLived) actions.push(button(`${STR.achievementsTitle} · ${achievementsCount}`, { quiet: true, onclick: onAchievements }));
 
   show(
     el('section', { class: 'title-screen', 'data-screen': 'title' },
@@ -163,6 +197,7 @@ export function titleScreen({ livesLived, resume, onBegin, onChoose, onHistory, 
         resume ? el('p', { class: 'title-screen__resume' }, STR.resumeInfo(resume.name, STR.years(resume.age))) : null,
         el('div', { class: 'actions actions--stack' }, actions),
         livesLived ? el('p', { class: 'title-screen__count' }, STR.livesLived(livesLived)) : null,
+        el('button', { type: 'button', class: 'lang-switch', lang: STR.langCode === 'ru' ? 'en' : 'ru', onclick: onLang }, STR.langSwitch),
       ),
     ),
     { bg: 'bg/title', screenId: 'title' },
@@ -171,6 +206,7 @@ export function titleScreen({ livesLived, resume, onBegin, onChoose, onHistory, 
 
 // ---- Рождение ----
 export function birthScreen({ species, sex, region, era, birthYear, onStart }) {
+  sound.setSpecies(species.id);
   show(
     el('section', { class: 'panel birth', 'data-screen': 'birth' },
       eyebrow(STR.eyebrowBirth),
@@ -181,6 +217,7 @@ export function birthScreen({ species, sex, region, era, birthYear, onStart }) {
       el('h2', { class: 'birth__name' }, species.name),
       el('p', { class: 'latin' }, species.latin),
       el('p', { class: 'birth__sex' }, slot(`ui/${sex}`, { kind: 'icon' }), STR.sex[sex]),
+      sound.hasVoice(species.id) ? el('p', { class: 'birth__voice' }, STR.voiceBirthHint) : null,
       el('div', { class: 'birth__where' },
         el('p', { class: 'birth__place' }, STR.born(region?.name, birthYear)),
         era ? el('p', { class: 'birth__era' }, era.name) : null,
@@ -189,14 +226,26 @@ export function birthScreen({ species, sex, region, era, birthYear, onStart }) {
       rule(),
       el('div', { class: 'actions' }, button(STR.startLife, { primary: true, onclick: onStart, hint: STR.keyHint })),
     ),
-    { bg: 'bg/birth', screenId: 'birth' },
+    { bg: [region ? `bg/region/${region.id}` : null, era ? `bg/era/${era.id}` : null, 'bg/birth'].filter(Boolean), screenId: 'birth' },
   );
 }
 
+// ---- Фон события: свой фон события, потом фон региона или эпохи, потом фон этапа жизни ----
+export function backgroundFor(life, event) {
+  const eraId = life.eraId ?? null;
+  const chain = [];
+  if (event.art) chain.push(event.art);
+  chain.push(`bg/event/${event.id}`);
+  if (event.when?.regions && life.regionId) chain.push(`bg/region/${life.regionId}`);
+  if (event.when?.years && eraId) chain.push(`bg/era/${eraId}`);
+  chain.push(`bg/stage/${life.stage}`);
+  return chain;
+}
+
 // ---- Событие ----
-export function eventScreen({ life, event, choices, onChoose }) {
+export function eventScreen({ life, event, choices, onChoose, ocean }) {
   setHud(life);
-  const box = el('div', { class: 'choices is-pending', role: 'group', 'aria-label': 'Варианты' },
+  const box = el('div', { class: 'choices is-pending', role: 'group', 'aria-label': STR.choicesLabel },
     choices.map((c, i) =>
       el('button', { type: 'button', class: 'choice', onclick: () => onChoose(c.index) },
         el('span', { class: 'choice__key', 'aria-hidden': 'true' }, String(i + 1)),
@@ -208,13 +257,14 @@ export function eventScreen({ life, event, choices, onChoose }) {
 
   show(
     el('section', { class: 'panel', 'data-screen': 'event', 'data-event': event.id },
-      eyebrow(`${event.title ?? STR.eyebrowEvent} · ${yearOf(life)} г.`),
+      eyebrow(`${event.title ?? STR.eyebrowEvent} · ${STR.yearMark(yearOf(life))}${ocean?.name && ocean.id !== 'normal' ? ' · ' + ocean.name : ''}`),
       vitals(life),
+      family(life),
       el('p', { class: 'lead' }, event.text),
       rule(),
       box,
     ),
-    { bg: event.art ?? `bg/stage/${life.stage}`, screenId: 'event' },
+    { bg: backgroundFor(life, event), screenId: 'event' },
   );
 }
 
@@ -223,22 +273,22 @@ export function outcomeScreen({ life, event, choiceLabel, outcome, years, notes 
   setHud(life);
   show(
     el('section', { class: 'panel', 'data-screen': 'outcome', 'data-event': event.id },
-      eyebrow(years ? `${STR.eyebrowOutcome} · ${STR.passed(STR.years(years))} · ${yearOf(life)} г.` : STR.eyebrowOutcome),
+      eyebrow(years ? `${STR.eyebrowOutcome} · ${STR.passed(STR.years(years))} · ${STR.yearMark(yearOf(life))}` : STR.eyebrowOutcome),
       choiceLabel ? el('p', { class: 'quote' }, STR.youChose(choiceLabel)) : null,
       el('p', { class: 'lead' }, outcome.text),
       notes.length
-        ? el('ul', { class: 'notes', 'aria-label': 'Что изменилось' }, notes.map((n) => el('li', { class: `note${n.plus ? ' note--plus' : ''}${n.minus ? ' note--minus' : ''}` }, n.text)))
+        ? el('ul', { class: 'notes', 'aria-label': STR.notesLabel }, notes.map((n) => el('li', { class: `note${n.plus ? ' note--plus' : ''}${n.minus ? ' note--minus' : ''}` }, n.text)))
         : null,
       vitals(life),
       rule(),
       el('div', { class: 'actions' }, button(STR.next, { primary: true, onclick: onNext, hint: STR.keyHint })),
     ),
-    { bg: outcome.art ?? event.art ?? `bg/stage/${life.stage}`, screenId: 'outcome' },
+    { bg: outcome.art ?? backgroundFor(life, event), screenId: 'outcome' },
   );
 }
 
 // ---- Итог ----
-export function summaryScreen({ life, summary, onNewLife, onSaveImage, cardImage }) {
+export function summaryScreen({ life, summary, onNewLife, onSaveImage, cardImage, epitaph, fresh = [], onAchievements }) {
   setHud(null);
   const L = STR.summaryLines;
   const cause = summary.causeLabel ?? STR.causes[summary.cause] ?? summary.cause;
@@ -279,7 +329,7 @@ export function summaryScreen({ life, summary, onNewLife, onSaveImage, cardImage
   });
 
   // Слот карточки сначала показывает пустую рамку, затем готовую карточку (ту же, что сохранится в файл).
-  const cardSlot = slot(`summary/card/${life.species.id}`, { kind: 'card', label: 'КАРТОЧКА ИТОГА' });
+  const cardSlot = slot(`summary/card/${life.species.id}`, { kind: 'card', label: STR.cardPlaceholder });
   cardImage?.then(({ url }) => {
     cardSlot.classList.remove('slot--ph');
     cardSlot.replaceChildren(el('img', { src: url, alt: `${life.species.name}, ${STR.sex[life.sex]}, ${STR.years(summary.years)}` }));
@@ -289,6 +339,13 @@ export function summaryScreen({ life, summary, onNewLife, onSaveImage, cardImage
     el('section', { class: 'panel summary', 'data-screen': 'summary' },
       eyebrow(STR.eyebrowSummary),
       cardSlot,
+      epitaph ? el('p', { class: 'epitaph' }, epitaph) : null,
+      fresh.length
+        ? el('div', { class: 'fresh' },
+            el('p', { class: 'fresh__title' }, STR.newAchievements(fresh.length)),
+            el('ul', { class: 'fresh__list' }, fresh.map((a) => el('li', { class: 'fresh__item' }, slot(`achievement/${a.id}`, { kind: 'badge', label: '' }), el('span', {}, el('b', {}, a.name), ` · ${a.desc}`)))),
+          )
+        : null,
       el('dl', { class: 'ledger' },
         rows.map(([k, v]) => el('div', {}, el('dt', {}, k), el('dd', {}, v))),
       ),
@@ -384,7 +441,7 @@ export function historyScreen({ lives, species, onBack, onClear }) {
               const sp = species[l.speciesId];
               const cause = l.causeLabel ?? STR.causes[l.cause] ?? l.cause;
               const when = l.birthYear ? ` (${l.regionName ? l.regionName + ', ' : ''}${STR.lifeYears(l.birthYear, l.birthYear + l.years)})` : '';
-              return el('li', {}, el('b', {}, sp?.name ?? l.speciesId), `${when}, ${STR.sex[l.sex]}, ${STR.years(l.years)}, потомков: ${l.offspring}. ${STR.lifeCause(cause)}`);
+              return el('li', {}, el('b', {}, sp?.name ?? l.speciesId), STR.historyTail(when, STR.sex[l.sex], STR.years(l.years), l.offspring, STR.lifeCause(cause)));
             }),
           )
         : el('p', { class: 'lead' }, STR.noLives),
@@ -438,5 +495,32 @@ export function chooseEraScreen({ eras, onPick, onRandom, onBack }) {
       el('div', { class: 'actions' }, button(STR.anyEra, { onclick: onRandom }), button(STR.back, { quiet: true, onclick: onBack })),
     ),
     { bg: 'bg/birth', screenId: 'choose-era' },
+  );
+}
+
+// ---- Достижения ----
+export function achievementsScreen({ list, have, onBack }) {
+  const got = list.filter((a) => have[a.id]).length;
+  show(
+    el('section', { class: 'panel', 'data-screen': 'achievements' },
+      eyebrow(STR.eyebrowAtlas),
+      el('h2', { class: 'heading' }, STR.achievementsTitle),
+      el('p', { class: 'lead' }, STR.achievementsCount(got, list.length)),
+      el('ul', { class: 'achievements' },
+        list.map((a) => {
+          const on = Boolean(have[a.id]);
+          return el('li', { class: `achievement${on ? ' is-on' : ''}`, 'data-achievement': a.id },
+            slot(`achievement/${a.id}`, { kind: 'badge', label: '' }),
+            el('span', { class: 'achievement__text' },
+              el('b', { class: 'achievement__name' }, on ? a.name : STR.unknownSpecies),
+              el('span', { class: 'achievement__desc' }, a.desc),
+            ),
+          );
+        }),
+      ),
+      rule(),
+      el('div', { class: 'actions' }, button(STR.back, { primary: true, onclick: onBack })),
+    ),
+    { bg: 'bg/summary', screenId: 'achievements' },
   );
 }

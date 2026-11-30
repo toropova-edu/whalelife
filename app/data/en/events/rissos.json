@@ -1,0 +1,94 @@
+{
+  "rd_birth": {
+    "text": "You are born in warm open sea, in a pod moving along the slope of a deep seabed. Your skin is smooth and dark gray: that will not last long. Everyone older than you is streaked with white scars, and you do not yet know why.",
+    "choices": [
+      { "label": "Stay near your mother", "outcome": { "text": "You swim by her flipper and listen to the pod talking in whistles and clicks. Your mother is silent, but her smooth flank is reliable." } },
+      { "label": "Study the adult males", "outcomes": [
+        { "text": "You look at the white stripes on their backs and guess: they left them on each other. Someday you will have some too." },
+        { "text": "One of the males notices your curiosity and snorts in annoyance. You dash straight back to your mother." }
+      ] }
+    ]
+  },
+  "rd_scars": {
+    "text": "The adults play rough. They bite one another, shove and scrape with their teeth, and they invite you into the game too. Every scratch turns white in time, and in time your side will look just like theirs.",
+    "choices": [
+      { "label": "Join the game", "outcomes": [
+        { "text": "You bite back, collect a few scratches and laugh. By evening you have your first white stripes on your side, and you are proud of them like medals." },
+        { "text": "You are bitten too hard and run off, pressing against your mother. The wound takes a long time to heal." }
+      ] },
+      { "label": "Watch from the side", "outcome": { "text": "You stay near your mother and watch the adults roughhouse. Your skin stays smooth for a long time yet." } }
+    ]
+  },
+  "rd_squid_night": {
+    "text": "At night squid rise to the surface, and you go hunting. Other dolphins whistle and click all around, and the whole pod circles over the school like a swarm. You love these nights: dark, noisy and filling.",
+    "choices": [
+      { "label": "Hunt in the common crush", "outcomes": [
+        { "text": "You seize squid after squid, noticing nothing around you. By dawn you can barely swim from fullness." },
+        { "text": "In the crush you take a tail to the nose. Worse still, you have no luck: you will go hungry until the next night." }
+      ] },
+      { "label": "Move aside and hunt alone", "outcome": { "text": "You find a quiet corner and eat in peace. It is not as filling, but there are no brawls." } }
+    ]
+  },
+  "rd_squid_duel": {
+    "text": "A big squid does not give up without a fight. It wraps its tentacles around you, digs in with its suckers and tries to reach your eye with its beak. You taste victory, but also pain.",
+    "choices": [
+      { "label": "Surge upward and pin it against the surface", "outcomes": [
+        { "text": "In the air the squid weakens, and you finish it off in a few bites. Round white marks remain on your skin: one more scar for your collection." },
+        { "text": "The squid wrenches free and escapes, leaving deep scratches by your eye. You nearly lost your sight." }
+      ] },
+      { "label": "Let go and look for easier prey", "outcome": { "text": "You unclench your teeth and leave. The squid vanishes into the dark, overtaking itself with joy." } }
+    ]
+  },
+  "rd_whiter": {
+    "text": "You suddenly notice that your skin has grown lighter. With each year there are more scars, and now you are almost white, like moonlight. The young look at you with respect, because only the most experienced live to wear such coloring.",
+    "choices": [
+      { "label": "Proudly show the young your scars", "outcome": { "text": "You swim up and show every mark, telling who left it. The young listen, hardly breathing." } },
+      { "label": "Just keep going", "outcome": { "text": "You move among the pod like a pale shadow. Your scars speak for you better than any words." } }
+    ]
+  },
+  "rd_bow_ride": {
+    "text": "A big ship passes over the pod, and a wave builds in front of its bow. Dolphins love this fun: riding along without moving a tail, as if on a giant's palm.",
+    "choices": [
+      { "label": "Join in and ride", "outcomes": [
+        { "text": "You lie on the wave and glide like a feather. The people at the bow shout and wave their arms." },
+        { "text": "You risk it too close: the propeller grazes your tail. The wound is shallow, but a scar remains." }
+      ] },
+      { "label": "Skip this amusement", "outcome": { "text": "You stay off to the side. The ship passes by, and you think your own thoughts." } }
+    ]
+  },
+  "rd_group_sleep": {
+    "text": "By day the whole pod rests. The dolphins swim slowly in tight rows, pressed side to side, and doze in turns. One half of the brain sleeps while the other watches the water.",
+    "choices": [
+      { "label": "Join the sleeping pod", "outcome": { "text": "You take a place between two elders and close one eye. The water rocks you, and sleep comes softly, like a warm blanket." } },
+      { "label": "Stand watch", "outcome": { "text": "You circle the sleeping pod, listening to the water. When someone wakes, you are thanked with a silent whistle." } }
+    ]
+  },
+  "rd_trawl": {
+    "text": "A big ship drags a net behind it, and you hear fish dart anxiously along its edges. Gulls already wheel around the net. Familiar prey is right there: squid tangled in the mesh.",
+    "choices": [
+      { "label": "Seize the chance and help yourself", "outcomes": [
+        { "text": "You snatch squid straight from the net and quickly leave. It was easy prey." },
+        { "text": "The net catches on your flipper. You free yourself with difficulty, leaving a patch of skin on the strands." },
+        { "text": "You get too carried away and do not notice the net closing. Your strength runs out.", "die": "Tangled in a trawl" }
+      ] },
+      { "label": "Stay out of it and look for prey elsewhere", "outcome": { "text": "You pass the net, ignoring the gulls. You do not like to eat at someone else's table." } }
+    ]
+  },
+  "rd_pilot_friends": {
+    "text": "A pod of pilot whales swims alongside: huge, black, dignified. You meet often, and peace has long been established between you. Today they invite you to travel together.",
+    "choices": [
+      { "label": "Go with the pilot whales for a few days", "outcome": { "text": "You swim among them, small and pale, like a moon among clouds. The hunting goes smoothly, and you get your share with no effort." } },
+      { "label": "Stay with your own pod", "outcome": { "text": "You politely decline. The pilot whales go on, and you return to your own, content with what you have." } }
+    ]
+  },
+  "rd_jaw_fight": {
+    "text": "A rival stands before you, streaked with white stripes. You have known each other by your scars for a long time. A female watches from a safe distance. Here it is not only honor that is decided, but the future.",
+    "choices": [
+      { "label": "Take him on", "outcomes": [
+        { "text": "You bite and shove until the rival backs off. The female swims up and accepts you. A year later you have a calf." },
+        { "text": "The rival proves stronger. You leave with new scars and no female." }
+      ] },
+      { "label": "Yield and wait for another chance", "outcome": { "text": "You turn and leave. You have fewer scars than you might have, but no female either." } }
+    ]
+  }
+}

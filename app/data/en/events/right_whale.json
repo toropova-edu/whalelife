@@ -1,0 +1,92 @@
+{
+  "rw_calving_ground": {
+    "text": "You are born in winter off the coast of Georgia, in warm water over a sandy bottom. Your mother holds you near the surface, and before you know it you are nudging her with your nose for the first time, asking for milk. There are very few of you in the world, and she knows it better than you do.",
+    "choices": [
+      { "label": "Lie at the surface beside your mother", "outcome": { "text": "You doze while the water rocks you. The whole world is here: warm sea, your mother and the quiet. You do not yet know that quiet is rare here." } },
+      { "label": "Try swimming on your own", "outcomes": [
+        { "text": "You make a few circles around your mother, and she waits patiently. You quickly learn to steer yourself." },
+        { "text": "You swim too far, and your mother has to catch up. She is displeased, but she wraps a flipper around you." }
+      ] }
+    ]
+  },
+  "rw_callosities": {
+    "text": "White, rough bumps are growing on your head, crusted with whale lice. Every whale's pattern is its own, like a fingerprint. Scientists in a small boat are already photographing you from above.",
+    "choices": [
+      { "label": "Swim up to the scientists' boat", "outcome": { "text": "You circle beside the hull while the people click their cameras. A few weeks later an entry appears in the catalog: you are given a number and, it seems, a name." } },
+      { "label": "Dive and slip away", "outcome": { "text": "You quietly slip into the depths. The scientists do not get the shot they need, and you stay nameless, as before." } }
+    ]
+  },
+  "rw_ropes": {
+    "text": "Lines stretch along the coast. They run from the surface to the bottom, linked in a chain, and each end leads to a lobster trap. You are big and slow and you stay near the surface: exactly the kind that gets tangled.",
+    "choices": [
+      { "label": "Head farther out to sea, away from the traps", "outcomes": [
+        { "text": "You swing out in a wide arc, leaving the lines behind. There is less food here, but you breathe easier." },
+        { "text": "Even in open water you brush a rope. It wraps around your jaw, and you have to tear yourself free." }
+      ] },
+      { "label": "Follow the coast, where there is more food", "outcomes": [
+        { "text": "You glide carefully between the lines, barely touching them. You are lucky: the food here is excellent." },
+        { "text": "A line catches on your flipper and drags you down. You thrash to break loose." }
+      ] }
+    ]
+  },
+  "rw_ship_lane": {
+    "text": "You move along right at the surface, feeding. Through the water comes a steady drone that grows louder and louder. You are so intent on the copepods that you will hear it too late: some of the busiest shipping lanes pass through these waters.",
+    "choices": [
+      { "label": "Dive the moment you hear the drone", "outcomes": [
+        { "text": "You drop into the depths and the ship passes overhead, leaving a foamy wake. You surface and go on feeding." },
+        { "text": "You manage to dive, but the propeller still grazes your back. A long pink scar is left on your skin." }
+      ] },
+      { "label": "Keep feeding, the ship will go around", "outcomes": [
+        { "text": "The ship does go around you, but only because the captain spotted you from the bridge. You are unharmed, never knowing how close you came to the end." },
+        { "text": "The ship cannot turn in time. The blow is so hard that you do not remember what comes next.", "die": "Ship strike" }
+      ] }
+    ]
+  },
+  "rw_skim": {
+    "text": "You move with your mouth open, slowly, right at the surface. Thousands of tiny crustaceans, calanus, fat as butter, stream through your baleen. Those crustaceans are your whole life: without them you would not survive.",
+    "choices": [
+      { "label": "Feed in the Gulf of Maine", "outcomes": [
+        { "text": "The gulf is full of crustaceans. You grow fat and calmer. Everything here is familiar: the shore, the currents, the smells." },
+        { "text": "This year there are fewer calanus than usual, and you have to search. You come back much later than planned." }
+      ] },
+      { "label": "Go to the Gulf of St. Lawrence", "outcomes": [
+        { "text": "A new place, where no one sets lobster traps and the water is thick with crustaceans. You are lucky: you have found a new home." },
+        { "text": "There are nets here too: different ones, but no less dangerous. You barely get out of them." }
+      ] }
+    ]
+  },
+  "rw_speed_limit": {
+    "text": "Something is changing. Ships in these waters have started moving more slowly: you can hear it in the drone, which is now quieter and less frequent. People, it seems, care that your life depends on them.",
+    "choices": [
+      { "label": "Feed at the surface, as before", "outcome": { "text": "You take advantage of the quiet and eat right at the water's edge. A ship passes close, and this time you hear it in time." } },
+      { "label": "Stay cautious and keep to the depths", "outcome": { "text": "You do not trust the change. There is less food down deep, but you are safe." } }
+    ]
+  },
+  "rw_slow_calving": {
+    "text": "You have not given birth in many years. Females of your kind used to bear a calf every three years, and now six or seven often pass. Your body is worn out from nets, from feeding, from long journeys. But the season has come.",
+    "choices": [
+      { "label": "Head south, to the calving grounds", "outcomes": [
+        { "text": "You swim into warm water and find a male. A year later you are carrying a calf, and all your exhaustion vanishes." },
+        { "text": "You make it there, but your body is too weak. The season passes in vain, and you are left alone." }
+      ] },
+      { "label": "Stay in the north and put on fat", "outcome": { "text": "You feed for another year, and then another. The fat builds up, and next time you will have the strength." } }
+    ]
+  },
+  "rw_counting": {
+    "text": "You are swimming across the ocean when you suddenly notice how few others like you there are. You recall how many times this year you heard familiar voices, and you understand: there are perhaps only a few hundred of you on the whole planet.",
+    "choices": [
+      { "label": "Call out, hoping for an answer", "outcomes": [
+        { "text": "A voice answers from beyond the horizon. You follow it for several days and find a small group. You spend the spring together." },
+        { "text": "You call, but no one answers. The ocean stays empty and vast." }
+      ] },
+      { "label": "Keep going in silence", "outcome": { "text": "You swim on, trying not to think about it. But the number sticks in your head and surfaces at night." } }
+    ]
+  },
+  "rw_aerial": {
+    "text": "An airplane circles over the water: small, with a noisy engine. It goes around in a ring and then passes over you again. The people inside are looking for whales like you, to warn ships and fishermen.",
+    "choices": [
+      { "label": "Stay at the surface and let yourself be counted", "outcome": { "text": "You lie on the water until the plane flies off. A few days later ships change course to go around you. You do not know that you were seen, but it saves your life." } },
+      { "label": "Dive, unwilling to be watched", "outcome": { "text": "You slip into the depths and do not show yourself until the plane leaves. No one saw you, and no one will protect you." } }
+    ]
+  }
+}

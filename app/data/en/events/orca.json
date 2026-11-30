@@ -1,0 +1,157 @@
+{
+  "or_pod": {
+    "text": "A family surrounds you: your mother, your grandmother with the gray patch on her back, aunts, older brothers. Everyone keeps together and talks in short whistles. You are not alone here, and you never will be.",
+    "choices": [
+      { "label": "Stay close to your grandmother", "outcome": { "text": "Your grandmother moves unhurriedly but surely, and the whole group follows her. You quickly understand: she remembers every shoal, every current, every stroke of luck and every misfortune." } },
+      { "label": "Play with your cousins", "outcome": { "text": "You race around with your cousins, toss a piece of kelp back and forth, shove and laugh in your own way. The adults keep a patient eye on you." } }
+    ]
+  },
+  "or_ecotype": {
+    "text": "You begin to understand who you are. Your family speaks a language only they know and hunts the way their ancestors hunted. This matters more than it seems: everything you will eat and everything you will love depends on it.",
+    "choices": [
+      { "label": "Listen to your family", "outcomes": [
+        { "text": "Your kin eat fish, mostly Chinook salmon. They are loud and talkative, keep together in a pod and never leave one another. You are a Resident." },
+        { "text": "Your kin hunt seals, sea lions and other whales. They are silent: every sound is dangerous for them, because their prey can listen. You are one of those called Bigg's." },
+        { "text": "Your kin live far out in the open sea and catch sharks. Their teeth are worn down to the gums, but they do not complain. You are an Offshore." }
+      ] }
+    ]
+  },
+  "or_dialect": {
+    "text": "Every orca family speaks its own dialect, and so far you know only a few words. Your mother makes a long whistle and waits for you to repeat it.",
+    "choices": [
+      { "label": "Repeat it as exactly as you can", "outcome": { "text": "The sound comes out crooked, but your mother patiently repeats it again. By evening you speak cleanly. Now you will be recognized a mile away." } },
+      { "label": "Invent a word of your own", "outcomes": [
+        { "text": "Your word is funny and absurd, but your cousins repeat it. Within a week all the young ones are using it." },
+        { "text": "Your grandmother gives you a stern look, and you fall silent. You will have to earn your own words." }
+      ] }
+    ]
+  },
+  "or_salmon_run": {
+    "text": "Chinook salmon are heading for the river mouth. Your grandmother finds them first, and a short whistle runs through the group. The fish are big, fat and very fast. The hunt begins.",
+    "choices": [
+      { "label": "Share the catch with your mother and the little ones", "outcome": { "text": "You give the best pieces to those who are weaker. Your grandmother remembers. Next time it is you she will call first." } },
+      { "label": "Eat your fill while the fish last", "outcomes": [
+        { "text": "You eat as much as will fit and grow stronger. The family takes it calmly: everyone has their own lean years." },
+        { "text": "Your mother catches your eye, and you feel ashamed. From now on you do not forget to share." }
+      ] }
+    ]
+  },
+  "or_chinook_missing": {
+    "text": "The salmon have not come. The river is empty, the current clear, and an anxious hum runs through the group. Your grandmother silently watches the water. The family needs fish, and needs it now.",
+    "choices": [
+      { "label": "Go far south after the salmon", "outcomes": [
+        { "text": "Two weeks later you find another river where the fish are still running. The family is saved, and no one will forget that you showed the way." },
+        { "text": "The journey proves long and hard. You return thin, but alive. All that is left is to wait for a better year." }
+      ] },
+      { "label": "Wait at the familiar place", "outcomes": [
+        { "text": "After some weeks the fish do come, though fewer than usual. You live through a bad year." },
+        { "text": "The salmon never come. The hungry season drags on, and you grow weak along with the whole group.", "die": "Starvation: the salmon never came" }
+      ] }
+    ]
+  },
+  "or_hunt_seal": {
+    "text": "A seal lies on a rock by the water. It is asleep. The whole group freezes: every sound will give you away. You feel the family waiting, holding its breath.",
+    "choices": [
+      { "label": "Attack silently, all together", "outcomes": [
+        { "text": "You move underwater in perfect silence. A simultaneous rush, a splash, and the prey is in the jaws of your eldest aunt. You get your share." },
+        { "text": "The seal wakes at the last second and leaps onto the rock, where you cannot reach it. The group snorts in irritation and leaves." }
+      ] },
+      { "label": "Wait for the seal to enter the water itself", "outcomes": [
+        { "text": "You patiently circle the rock. The seal slides into the water, and you are already beside it. The hunt is shorter and more successful than you thought." },
+        { "text": "The seal is too cautious, and you waste the whole day." }
+      ] }
+    ]
+  },
+  "or_hunt_calf": {
+    "text": "A gray whale with a calf is moving along the shore. The group exchanges silent glances and forms a line without a word. The hunt will be long, and the calf will hardly survive it.",
+    "choices": [
+      { "label": "Join the hunt", "outcomes": [
+        { "text": "For several hours you press the mother and calf toward the shallows. At last the calf falls behind. The group feasts, and that evening you eat your fill." },
+        { "text": "The mother proves desperate. She lashes her tail, and you take a blow to the ribs. The hunt fails, and you leave bruised." }
+      ] },
+      { "label": "Stay at the edge and watch", "outcome": { "text": "You keep to the side. The hunt ends without you, but you do not fall behind the group, and you too get the leftovers." } }
+    ]
+  },
+  "or_wave_wash": {
+    "text": "A seal lies on an ice floe, thinking itself safe. The group lines up at some distance. On a signal everyone speeds up and dives at once, raising a wave that washes the prey into the water.",
+    "choices": [
+      { "label": "Take your place in the line and make the wave", "outcomes": [
+        { "text": "The wave comes out even and strong. The seal slides into the water, and you and your family share the prey. The hunt succeeds, and you know you have learned something real." },
+        { "text": "You lose the rhythm, and the wave comes out crooked. The seal clings to the floe and stays alive." }
+      ] },
+      { "label": "Stay on the sidelines", "outcome": { "text": "You watch the hunt from afar. The family manages without you, but your aunt shakes her head: it is time to learn." } }
+    ]
+  },
+  "or_shark_offshore": {
+    "text": "Far from shore you find a Pacific blue shark. Its hide is rough as sandpaper, and your teeth will wear down on every bite. But this fish's liver is rich in fat.",
+    "choices": [
+      { "label": "Attack and eat the liver", "outcomes": [
+        { "text": "You open the shark with one precise movement and eat the liver. The fat sustains you for weeks to come." },
+        { "text": "The shark's hide wears down your teeth, and one pair stays ground down for good. You can live with it, but chewing is hard." }
+      ] },
+      { "label": "Look for other food", "outcome": { "text": "You let the shark go and move on. There is little other prey in these waters, but you are not hungry yet." } }
+    ]
+  },
+  "or_mother_dies_f": {
+    "text": "Your mother no longer rises. She was weak for a long time, and these last weeks you hardly left her side. Now she quietly descends into the depths. You and the whole family remain.",
+    "choices": [
+      { "label": "Stay beside her until she is gone", "outcome": { "text": "You follow her with your gaze until the dark shape dissolves in the depths. The family is waiting, and you return to the group, older now." } },
+      { "label": "Lead the group onward as if nothing had happened", "outcome": { "text": "You take on what she used to do. The group follows you without argument. Only at night do you sometimes think you hear her voice." } }
+    ]
+  },
+  "or_mother_dies_m": {
+    "text": "Your mother no longer rises. You have swum beside her all your life, and now you do not know what to do without her. Male orcas rarely live long after such a loss.",
+    "choices": [
+      { "label": "Stay beside her until she is gone", "outcome": { "text": "You stay with her to the end, and when her body sinks to the bottom, you feel the world become strange." } },
+      { "label": "Keep closer to your sisters and aunts", "outcome": { "text": "Your sisters and aunts take you into their circle. You are not alone, but your familiar support is gone." } }
+    ]
+  },
+  "or_mother_loss_toll": {
+    "text": "The first year without your mother. You are weaker than usual, eat poorly and sleep badly. The world is noisy as if on purpose for you.",
+    "choices": [
+      { "label": "Spend more time with the group", "outcomes": [
+        { "text": "The family does not let you go, and gradually you come to yourself. The sorrow remains, but your body revives." },
+        { "text": "Something inside cannot bear it. You weaken and lose your strength before you can understand what is happening.", "die": "Did not survive the loss of your mother" }
+      ] },
+      { "label": "Go your own way", "outcomes": [
+        { "text": "You leave alone and come back all the same, for the family is even worse off without you. But now you know that you can manage on your own." },
+        { "text": "Without the group, hunting fails. You slowly grow weak.", "die": "Did not survive the loss of your mother" }
+      ] }
+    ]
+  },
+  "or_menopause": {
+    "text": "You notice that you no longer bear calves. That is how orcas are: females live for decades after their last offspring. You are no longer a mother but a grandmother. What will you have besides life?",
+    "choices": [
+      { "label": "Lead the group to the well-known places", "outcome": { "text": "You swim in front, and the family follows without argument. You remember where the fish were forty years ago, and you are always right." } },
+      { "label": "Help your daughter and grandchildren", "outcome": { "text": "You stay close to your daughter and her calves and give them the best pieces. The grandchildren grow stronger and bigger than they should." } }
+    ]
+  },
+  "or_carry_calf": {
+    "text": "You still cannot let go. You carry the body on your snout, on your back, push it ahead of you. The days go by. The family does not interfere, only swims alongside.",
+    "choices": [
+      { "label": "Carry it a few more days", "outcome": { "text": "You carry it for seventeen days and more than a thousand kilometers. The whole world watches. Then your strength gives out, and at last you let go. The family shares your journey as it shares your pain." } },
+      { "label": "Let go now", "outcome": { "text": "You quietly let go and watch it sink into the depths. The family gathers around you, and at last you breathe evenly." } }
+    ]
+  },
+  "or_sperm_circle": {
+    "text": "Ahead are sperm whales, females with calves. Noticing you, they turn into a circle: heads inward, tails outward, like the petals of a flower. Their tail flukes beat the water a few meters from you.",
+    "choices": [
+      { "label": "Attack the circle", "outcomes": [
+        { "text": "You break through to a calf and carry off your prey, but take a terrible blow from a tail. It takes several weeks to recover." },
+        { "text": "The circle holds. The tails strike so hard the air hums. You retreat empty-handed." },
+        { "text": "A sperm whale's tail strikes you in the head, and the world goes out.", "die": "A blow from a sperm whale's tail" }
+      ] },
+      { "label": "Back off and look for easier prey", "outcome": { "text": "You leave, and the circle slowly turns back. You remember the lesson: not everything that is slow is easy prey." } }
+    ]
+  },
+  "or_gibraltar": {
+    "text": "A sailing yacht's shadow lies above you. Its rudder turns in the water like a huge fin. Something about it intrigues you: swim up gently and give it a push. The group is waiting.",
+    "choices": [
+      { "label": "Swim up and push the rudder", "outcomes": [
+        { "text": "The rudder gives with a crunch, and the yacht swings around. People shout on deck, and you feel joy sweep through the whole group. A new game." },
+        { "text": "The yacht's propeller grazes you. The wound is small, but a scar remains." }
+      ] },
+      { "label": "Pass by", "outcome": { "text": "You let the yacht go, and it sails away without suspecting how close the game was. The others are displeased." } }
+    ]
+  }
+}

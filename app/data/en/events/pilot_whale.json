@@ -1,0 +1,95 @@
+{
+  "pw_birth": {
+    "text": "You are born into a large pod: forty heads or more. Everyone is noisy, whistling and jostling, and you instantly understand that you are part of something huge. Your mother stays near, and around you are a dozen more aunts, uncles and older cousins. You have a lot of nannies.",
+    "choices": [
+      { "label": "Stay right against your mother", "outcome": { "text": "You lie at her side, listening to the hubbub of the pod. In all that noise her voice sounds louder and warmer than any other." } },
+      { "label": "Run around and play with the other calves", "outcomes": [
+        { "text": "You race around the pod, dive under an aunt, leap over an uncle's back. The adults watch patiently, and in all that chaos you find a few friends for life." },
+        { "text": "You bump into the side of some old male, and he snorts in annoyance. Your mother quickly takes you back." }
+      ] }
+    ]
+  },
+  "pw_squid_night": {
+    "text": "At night squid rise, and you go down with the rest. The whole pod dives together, in one motion, like an enormous machine. You feel that you are part of a shared rhythm.",
+    "choices": [
+      { "label": "Dive with everyone else", "outcomes": [
+        { "text": "You go down side by side with your aunt and cousin. The clicks return, and you catch a squid together with the whole pod. It is good to be in a chorus." },
+        { "text": "You fall a little behind and end up with meager prey. The pod does not even notice." }
+      ] },
+      { "label": "Dive alone to a different depth", "outcomes": [
+        { "text": "You find squid the pod has missed. You come back with a big catch and a sense of your own cleverness." },
+        { "text": "Hunting alone goes sluggishly. You return late and empty-handed." }
+      ] }
+    ]
+  },
+  "pw_stranding": {
+    "text": "The whole pod suddenly turns toward shore. The leader goes ahead, and the rest follow as if on command. The water shallows, and you hear anxious whistles, but the leader keeps going. Something is wrong, but no one stops.",
+    "choices": [
+      { "label": "Follow the leader to the end", "outcomes": [
+        { "text": "The pod strands: hundreds of bodies on the sand. At sunset people run up with buckets and water and pour it over you for hours. By night the tide rises, and you and the others make it back to sea." },
+        { "text": "The waves retreat and your strength runs out. You lie on the sand and hear the pod around you go quiet.", "die": "Mass stranding" }
+      ] },
+      { "label": "Turn around and leave the shore, even if everyone else keeps going", "outcomes": [
+        { "text": "You turn and head into deep water. It is hard to hear the others continue on, but you stay alive." },
+        { "text": "Several relatives turn around with you. Together you get away, and that is enough." }
+      ] }
+    ]
+  },
+  "pw_grind": {
+    "text": "Boats advance in a half circle with noise and din. People beat the water with metal poles, and the sound drives you toward a narrow bay where it is shallow. You heard about this from the elders: they called it the grindadráp.",
+    "choices": [
+      { "label": "Dive and break through the chain of boats", "outcomes": [
+        { "text": "You go deep and find a gap between the boats. An hour later you break out into the open sea with a few relatives. The rest are left behind." },
+        { "text": "The boats close in too tightly. You are driven into the bay along with the whole pod.", "die": "Drive hunt" }
+      ] },
+      { "label": "Stay together with the pod", "outcomes": [
+        { "text": "The pod moves in a tight formation and manages to break through at the weakest point. You survive, but the losses are enormous." },
+        { "text": "The boats drive the pod into a shallow bay. At sunset the water turns red.", "die": "Drive hunt" }
+      ] }
+    ]
+  },
+  "pw_leader_dies": {
+    "text": "The leader, an old female who has led the pod all your life, no longer rises. She lies on her side at the surface, and the pod gathers around her, motionless. Everyone waits to see who will take over her role.",
+    "choices": [
+      { "label": "Take her place and lead the pod", "outcomes": [
+        { "text": "You swim forward, and the pod quietly follows. You do not know whether you will manage, but the decision is made." },
+        { "text": "The pod hesitates, and you lose a few days. But in the end everyone follows you." }
+      ] },
+      { "label": "Yield the place to another", "outcome": { "text": "You stay in the middle of the pod and watch as another swims forward. You are glad it is not you." } }
+    ]
+  },
+  "pw_helping": {
+    "text": "One of your relatives is growing weak. It cannot breathe on its own, and the pod surrounds it, offering shoulders to hold it up at the surface. It is hard work: you have to keep its head above the water for hours.",
+    "choices": [
+      { "label": "Join the support", "outcomes": [
+        { "text": "You offer your shoulder and hold on until your muscles cramp. By morning it revives and can swim again. You are tired, but content." },
+        { "text": "You hold on all night, but by dawn it goes still. The pod is silent." }
+      ] },
+      { "label": "Stay on the edge and guard against predators", "outcome": { "text": "You stay at the edge of the circle, watching the water. If anyone approaches, you will hear it first." } }
+    ]
+  },
+  "pw_orca_attack": {
+    "text": "Killer whales come fast and strike the edge of the pod. They aim for calves and the weak. You hear your mother calling you, and the pod closes into a ring: mothers with calves in the center, the strong around the edge.",
+    "choices": [
+      { "label": "Take a place on the edge of the ring", "outcomes": [
+        { "text": "You lash with your tail and shove until the orcas back off. The pod loses one, but the rest are unharmed." },
+        { "text": "The orcas break through the edge. You find yourself in the thick of the fight.", "die": "Killer whale attack" }
+      ] },
+      { "label": "Go to the center of the circle", "outcome": { "text": "You hide among the mothers and calves. Cries and blows reach you from outside, but you are unharmed. Later you learn whom the pod lost." } }
+    ]
+  },
+  "pw_dolphin_mix": {
+    "text": "A pod of bottlenose dolphins joins you and swims alongside. They are small and noisy, but very cheerful. You put up with them until one begins to nip your tail in jest.",
+    "choices": [
+      { "label": "Play with the dolphins", "outcome": { "text": "You race with them, and even the old leader forgets his seriousness for a minute. The dolphins leave in the evening, leaving behind a scent of joy." } },
+      { "label": "Ignore them", "outcome": { "text": "You hold your own course until the dolphins lose interest and go. You are dignified, as a pilot whale should be." } }
+    ]
+  },
+  "pw_old_leader_f": {
+    "text": "You are old now and no longer give birth, but the pod looks at you with respect. You remember every school of fish, every storm and every misfortune. The young come and quietly wait to hear what you will say.",
+    "choices": [
+      { "label": "Lead the pod to the best hunting grounds", "outcome": { "text": "You swim to the front, and the pod follows. You know where the water feeds best, and no one argues." } },
+      { "label": "Stay in the middle of the pod among your grandchildren", "outcome": { "text": "You lie in the middle of the pod, surrounded by children and grandchildren. It is the best reward for a long life." } }
+    ]
+  }
+}

@@ -21,7 +21,7 @@ export function load(content) {
     const species = raw && content.species[raw.speciesId];
     if (!raw?.life || !species) return null;
     const region = (species.regions ?? []).find((r) => r.id === raw.life.regionId) ?? null;
-    const life = { ...raw.life, species, tags: lifeTags(species, region) };
+    const life = { memory: {}, family: [], ocean: 'normal', ...raw.life, species, tags: lifeTags(species, region) };
     if (life.ended) return null;
     return { life, rngState: raw.rngState };
   } catch {

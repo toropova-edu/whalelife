@@ -1,0 +1,108 @@
+{
+  "bo_birth": {
+    "text": "You are born in the brown water of the Amazon, where the river is so wide that the far bank looks like a mirage. Your skin is gray at first, but with age it will turn pink. Your mother keeps you by the roots of a huge tree jutting out of the water.",
+    "choices": [
+      { "label": "Stay in the shade of the roots beside your mother", "outcome": { "text": "The roots form a quiet maze where you can hide from everything in the world. Your mother dozes while you explore every curve." } },
+      { "label": "Swim out into open water and look around", "outcomes": [
+        { "text": "You swim into the current, and the world suddenly becomes huge: banks, islands, the long shadows of clouds. Your mother catches you right at the edge of the main flow." },
+        { "text": "The current seizes you and carries you off, and your mother barely catches up. You will remember that the river is stronger than you." }
+      ] }
+    ]
+  },
+  "bo_flood": {
+    "text": "The rainy season comes. The river rises ten meters and floods the forest. Now you can swim between the trunks of giant trees, and the fish that were in the channel yesterday have spread out through the whole forest today.",
+    "choices": [
+      { "label": "Swim into the flooded forest", "outcomes": [
+        { "text": "You weave between the trunks, bending your neck the way no other dolphin can. There is so much fish here that you eat without giving chase. The forest rustles above you." },
+        { "text": "The water drops faster than you expected, and you barely escape the maze of roots. Your whole body is scratched." }
+      ] },
+      { "label": "Stay in the main channel", "outcome": { "text": "You keep to the river, where the water is deeper and the current familiar. There is less food, but you take no risks." } }
+    ]
+  },
+  "bo_encantado": {
+    "text": "You notice that the people on shore behave strangely around you. They point, whisper and do not come close to the water. The old folks say that at night boto turn into handsome men in white suits and hats and lead girls down to the bottom. To people you are not just a dolphin but an encantado.",
+    "choices": [
+      { "label": "Swim up to a boat and look at the people", "outcomes": [
+        { "text": "A fisherman stops rowing and stares at you with wide eyes. Then he carefully tosses you a fish. You take it, and he smiles. Whatever they think, it works in your favor." },
+        { "text": "A woman in a boat cries out and splashes water at you. You swim off, embarrassed." }
+      ] },
+      { "label": "Keep away from people", "outcome": { "text": "You retreat into a side channel and wait for the boats to pass. People made up a tale about you themselves, and you do not have to confirm it." } }
+    ]
+  },
+  "bo_piracatinga": {
+    "text": "A boat of fishermen moves quietly. In their hands there are no nets, but harpoons. They are catching piracatinga, a scavenger fish, and they use the meat of boto, your own kind, as bait. You hear someone calling for help at the next bend.",
+    "choices": [
+      { "label": "Go deep into a side channel", "outcomes": [
+        { "text": "You follow a shallow channel the boat cannot enter. After an hour the voices fall silent, and you are not sure you want to know what became of them." },
+        { "text": "The channel is shallower than you thought, and you get stuck. The fishermen come up too quickly.", "die": "Hunted for fishing bait" }
+      ] },
+      { "label": "Try to distract the fishermen", "outcomes": [
+        { "text": "You surface far from the hunt and slap your tail loudly. The fishermen are distracted, and your kin escape. You dive and get away yourself." },
+        { "text": "The boat turns toward you. The harpoon flies too fast.", "die": "Hunted for fishing bait" }
+      ] }
+    ]
+  },
+  "bo_mercury": {
+    "text": "Upriver, people are washing gold. The water there is muddy and gray, with a rainbow film on the surface. The fish from those parts are tasty, but afterward you feel sick: mercury builds up in your body over a lifetime.",
+    "choices": [
+      { "label": "Avoid the polluted tributaries", "outcome": { "text": "You go down the river, where the water is cleaner. There is less food, but you are not poisoned." } },
+      { "label": "Feed where there is more fish", "outcomes": [
+        { "text": "You eat without a thought. After a few months you notice that you tire faster and lose your bearings more easily." },
+        { "text": "The poison works fast: you weaken and stop rising to breathe.", "die": "Mercury poisoning" }
+      ] }
+    ]
+  },
+  "bo_dam": {
+    "text": "You swim up a tributary, as always, and suddenly there is a roar ahead. A huge concrete wall has blocked the river, and beyond it lies another world. Your kin on the far side will not come to you, and you cannot reach them.",
+    "choices": [
+      { "label": "Look for a way past along the wall", "outcomes": [
+        { "text": "You find a narrow channel around it and make your way to the other side. The voices there are strange, but they speak almost your language." },
+        { "text": "There is no way through. You turn back, and the road west stays closed to you forever." }
+      ] },
+      { "label": "Turn around and stay here", "outcome": { "text": "You stay in familiar waters. The dam is farther away than your thoughts." } }
+    ]
+  },
+  "bo_tourists": {
+    "text": "People with buckets of fish wait at a wooden pier. They call to you, whistle and hold out treats. Some boto here have long been fed and stay close, like dogs.",
+    "choices": [
+      { "label": "Take fish from their hands", "outcomes": [
+        { "text": "The fish is sweet and the people are kind. You come back the next day, and the day after. A whole week goes by like this." },
+        { "text": "You get too used to it: after a week you forget how to catch fish yourself. The habit is dangerous." }
+      ] },
+      { "label": "Stay away: fish tastes better when you catch it yourself", "outcome": { "text": "You keep your distance. Hunting is harder, but you decide for yourself what to eat." } }
+    ]
+  },
+  "bo_male_display": {
+    "text": "Male boto know how to show off. They grab branches, grass and lumps of clay in their mouths and carry them around for display, shaking their heads. Females watch from behind the roots, and it is clear that a great deal depends on it.",
+    "choices": [
+      { "label": "Bring the biggest branch", "outcomes": [
+        { "text": "You drag an enormous branch until a female takes notice of you. A year later you have a calf." },
+        { "text": "The branch is too heavy, and you drop it halfway. The females laugh." }
+      ] },
+      { "label": "Fight a rival by the roots", "outcomes": [
+        { "text": "You win and collect scars. Your pink skin is now streaked with red, and the females like it. A year later you have a calf." },
+        { "text": "The rival is stronger: you swim away wounded and without a female." }
+      ] }
+    ]
+  },
+  "bo_caiman": {
+    "text": "In the shallows a black caiman lies in ambush. Only its nostrils and eyes stick out of the water. It does not take its gaze off you. In the river next to it is a school of fish that you badly want.",
+    "choices": [
+      { "label": "Risk it and catch fish right by the caiman", "outcomes": [
+        { "text": "You snatch a fish while the caiman lazily turns its head. By the time it makes up its mind, you are far away." },
+        { "text": "The caiman is quicker than it looks. Its jaws clamp shut, and you tear free by a miracle, leaving a piece of your tail." }
+      ] },
+      { "label": "Find another spot", "outcome": { "text": "You turn and find another bend of the river. There is less fish there, but no caiman either." } }
+    ]
+  },
+  "bo_tucuxi": {
+    "text": "A group of tucuxi leap nearby: gray river dolphins, smaller than you. They are faster, nimbler and noisier. They want something: to play, to fight, or just to argue over whose place this is.",
+    "choices": [
+      { "label": "Take part in the game", "outcomes": [
+        { "text": "You race with them through the channels all day. By evening everyone is tired and parts content." },
+        { "text": "The game turns into a scuffle, and you get bitten in the side. The tucuxi do not apologize." }
+      ] },
+      { "label": "Leave without getting involved", "outcome": { "text": "You leave without entering the argument. The river is big, and there is room for everyone." } }
+    ]
+  }
+}

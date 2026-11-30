@@ -1,0 +1,301 @@
+{
+  "sh_first_breath": {
+    "text": "You are born tail first, in dark water, and the first thing you must do is breathe. Somewhere above is a pale patch of surface. Your mother nudges you from below, but how to swim is for you to decide.",
+    "choices": [
+      { "label": "Dash for the light on your own", "outcomes": [
+        { "text": "You burst through the surface, gulping air and spray. The first breath. Your mother surfaces beside you, and you understand that things will be easier from here." },
+        { "text": "You rush too much and miss the surface, bumping your nose on a wave. Coughing, you breathe all the same. Your mother waits patiently until you recover." }
+      ] },
+      { "label": "Wait for your mother to push you", "outcome": { "text": "Your mother gently slips beneath your flippers and lifts you to the top. You breathe in, not yet understanding what it is. The smell of air, light and salt stays with you for good." } }
+    ]
+  },
+  "sh_milk": {
+    "text": "Your mother's milk is thick and rich as cream. You drink many times an hour and grow so fast you do not even notice. Today everything around is very quiet, and you can settle however you like.",
+    "choices": [
+      { "label": "Drink often, in small amounts", "outcome": { "text": "You take your time, and your mother stays calm. Day after day you gain weight steadily, without jolts." } },
+      { "label": "Drink greedily while she lets you", "outcomes": [
+        { "text": "You stuff yourself to bursting and fall asleep against your mother's side. Within a month you have visibly grown." },
+        { "text": "You overeat and feel sick all evening. Your mother patiently rocks you on her side until it passes." }
+      ] }
+    ]
+  },
+  "sh_mother_lesson": {
+    "text": "Your mother shows you the ocean. Fish are caught here, a current runs there, and that way is best avoided. But something pulls you aside: a dark crevice from which strange sounds come.",
+    "choices": [
+      { "label": "Follow your mother", "outcome": { "text": "You stay close and memorize the route. One day you will swim it without her." } },
+      { "label": "Peek into the crevice", "outcomes": [
+        { "text": "Inside you find a school of tiny fish. They explode into silver as you approach. Your mother noticed you only because you were laughing. But you remember the place." },
+        { "text": "The crevice is cramped and dark. You get stuck for a minute, and your heart pounds wildly. Your mother pulls you out, snorting. You never want to go back." }
+      ] }
+    ]
+  },
+  "sh_predator_shadow": {
+    "text": "You notice a dark silhouette in the depths, slowly circling. Your mother has noticed it too and changes at once: her fins stiff, her breathing quick.",
+    "choices": [
+      { "label": "Press against your mother", "outcomes": [
+        { "text": "Your mother shields you with her body and surges forward with powerful strokes of her tail. The silhouette falls behind and vanishes. For a long time you do not leave her side." },
+        { "text": "The predator is too close. Your mother manages to drive it off, but you are left with a deep wound in your side. The scar will stay with you for life." }
+      ] },
+      { "label": "Swim away from the silhouette", "outcomes": [
+        { "text": "You race off, and your mother catches up, alarmed. The silhouette leaves, uninterested. You were lucky." },
+        { "text": "You have swum too far. The silhouette is faster. It was the last day of your life.", "die": "A predator in the first days of life" }
+      ] }
+    ]
+  },
+  "sh_storm": {
+    "text": "The sky darkens and the waves rise like walls. A storm is coming in from the sea, and soon the surface will be impossible to breathe at for foam and roar.",
+    "choices": [
+      { "label": "Go deeper and wait it out", "outcome": { "text": "Underwater the storm is barely felt. You doze, rising for a breath every few minutes. After a day the sea calms." } },
+      { "label": "Follow the edge of the storm toward shore", "outcomes": [
+        { "text": "The waves toss you about, but the water near the shore is calmer. You find fish stunned by the storm and eat your fill." },
+        { "text": "You are thrown onto the shallows and struggle free with your skin scraped raw on the rocks." }
+      ] }
+    ]
+  },
+  "sh_net": {
+    "text": "The water around you is strangely taut. An invisible lattice of thin threads stretches from the surface to the bottom. Fish are already tangled in it, and larger shoals move beyond the mesh.",
+    "choices": [
+      { "label": "Slip through while nobody is watching", "outcomes": [
+        { "text": "You slide between the threads and come out the other side with a full belly. The net stays behind you." },
+        { "text": "A thread catches on your flipper. You jerk, but only tangle yourself more." }
+      ] },
+      { "label": "Go around", "outcome": { "text": "You swing around the net in a wide arc. The fish are not yours, but you are unharmed." } }
+    ]
+  },
+  "sh_disentangle": {
+    "text": "The line cuts into your body with every movement. You are losing strength, though you still hold near the surface. All is quiet around you, and no one can help.",
+    "choices": [
+      { "label": "Strain with all your strength", "outcomes": [
+        { "text": "The line snaps with a crack. Deep red grooves are left in your skin, and they take a long time to heal." },
+        { "text": "You wear yourself out. The line does not give, and you slowly sink along with it.", "die": "Tangled in a fishing net" }
+      ] },
+      { "label": "Freeze and wait", "outcomes": [
+        { "text": "A small boat comes up to you. People fuss over the net, cutting it with knives, and suddenly you are free. You will not forget their hands for a long time." },
+        { "text": "No one comes. Your strength runs out, and you never get free.", "die": "Tangled in a fishing net" }
+      ] }
+    ]
+  },
+  "sh_ship_strike": {
+    "text": "You hear a low rumble: an enormous ship is coming straight at you along the route you took yesterday. The water trembles, and the sound grows faster than you are used to.",
+    "choices": [
+      { "label": "Dive straight down", "outcomes": [
+        { "text": "You drop into the depths, and a vast shadow passes overhead. The propeller chops the water above you. You come away unharmed." },
+        { "text": "You are not deep enough. The propeller grazes your back, leaving a long scar." }
+      ] },
+      { "label": "Veer aside", "outcomes": [
+        { "text": "You leave the ship's line, and it passes without noticing you. The wave it raises rocks you like a wood chip." },
+        { "text": "You are too slow. The blow comes out of nowhere, and you feel nothing more.", "die": "Collision with a ship" }
+      ] }
+    ]
+  },
+  "sh_noise": {
+    "text": "The ocean thunders. Somewhere far off a ship is firing compressed air at the seabed, and every few seconds the whole water column shudders. No songs or clicks can be heard around you any more.",
+    "choices": [
+      { "label": "Move away from the noise", "outcome": { "text": "You swim for several days until the din fades in the distance. The food here is poorer, but it is quieter." } },
+      { "label": "Stay: the feeding here is good", "outcomes": [
+        { "text": "The noise goes on for weeks, but you get used to it. You eat and live as you always have." },
+        { "text": "After a few days your hearing worsens. Now you hear your kin worse than before." }
+      ] }
+    ]
+  },
+  "sh_plastic": {
+    "text": "Something shiny and soft drifts in the water, just like a squid. But there is no scent, and the way it moves is strange.",
+    "choices": [
+      { "label": "Swallow it", "outcomes": [
+        { "text": "It is plastic. It scrapes your throat but goes down. You feel odd, but the day ends." },
+        { "text": "The plastic lodges inside. For a long time you eat nothing and grow weak. You never fully recover.", "die": "Plastic in the stomach" }
+      ] },
+      { "label": "Leave it alone", "outcome": { "text": "You swim around the strange thing. It drifts away, slowly turning in the current." } }
+    ]
+  },
+  "sh_sonar": {
+    "text": "The sound comes from nowhere and everywhere at once: piercing, crushing, like a blow to the head. It is like nothing you have ever heard. You want to flee.",
+    "choices": [
+      { "label": "Rise to the surface", "outcomes": [
+        { "text": "You rise too fast. Your body burns, bubbles pierce your joints, and you barely hold on at the surface. You will never dive the way you used to." },
+        { "text": "You break out of the zone of sound and breathe as if you had escaped from hell. Gradually the sound fades." },
+        { "text": "You throw yourself onto a shoal, disoriented. The surf drags you farther and farther from deep water.", "die": "Stranded after sonar" }
+      ] },
+      { "label": "Go deep and wait it out", "outcomes": [
+        { "text": "You hang motionless in the dark for hours. The sound gradually fades. You are unharmed, but for a long time you do not dare to rise." },
+        { "text": "The sound does not stop. You lose your bearings and come up in an entirely wrong place." }
+      ] }
+    ]
+  },
+  "sh_hungry_season": {
+    "text": "This year there is less food. The usual places are empty: almost no fish, the krill have gone deep, and the currents have changed course. You are growing thin.",
+    "choices": [
+      { "label": "Change area, move on", "outcomes": [
+        { "text": "You find a new place where fish are plentiful. You will have to remember it. You come back fat." },
+        { "text": "The journey wears you out. The new place is no better than the old one, and you come back thin." }
+      ] },
+      { "label": "Wait at the familiar place", "outcomes": [
+        { "text": "After a few months the fish return. You have survived a bad year." },
+        { "text": "The hungry season drags on. You weaken, and your strength gives out entirely.", "die": "Starvation" }
+      ] }
+    ]
+  },
+  "sh_red_tide": {
+    "text": "The water near the shore turns brown and smells of rot. Fish around you float up belly-first, and birds fall from the sky. A red tide: toxic algae.",
+    "choices": [
+      { "label": "Leave at once", "outcome": { "text": "You head out to the open sea, and the water gradually clears. Behind you lies a shore strewn with dead fish." } },
+      { "label": "Stay: there is plenty of fish, and you must eat", "outcomes": [
+        { "text": "The poisoned fish kill you within days. You sink not far from shore.", "die": "Poisoning by toxic algae" },
+        { "text": "You eat, and are badly sick for several days, but your body copes." }
+      ] }
+    ]
+  },
+  "sh_watchers": {
+    "text": "Dozens of people are watching you from the deck of a small ship. They wave, click their cameras and shout. One lowers a microphone on a cord.",
+    "choices": [
+      { "label": "Swim closer", "outcomes": [
+        { "text": "You circle the ship while the people squeal with delight. They photograph you and record you in a logbook under some strange name." },
+        { "text": "Coming too close, you brush the hull and strike the propeller painfully. A scar remains." }
+      ] },
+      { "label": "Dive deep", "outcome": { "text": "You dive and swim a long way underwater until the engine noise fades. What the people wanted from you remains unclear." } }
+    ]
+  },
+  "sh_neighbors": {
+    "text": "A strange group appears at the edge of your territory. They sing a different song and hold themselves warily. Some of them are your age.",
+    "choices": [
+      { "label": "Swim up and get acquainted", "outcomes": [
+        { "text": "You trade news in a language you half understand. By evening you are playing together. The strangers' songs stay in your head." },
+        { "text": "The strangers turn out to be aggressive. You swim away with a sore flipper, but alive." }
+      ] },
+      { "label": "Stay with your own", "outcome": { "text": "You stay with your relatives. The strangers pass by, and you never learn where they came from." } }
+    ]
+  },
+  "sh_old_friend": {
+    "text": "In the ocean you hear a familiar voice. It is someone you grew up with. You have not seen each other for many years, but you recognize them at once, as if you had parted yesterday.",
+    "choices": [
+      { "label": "Swim up and stay close for a few months", "outcome": { "text": "You travel together, share food and remember childhood. Parting is hard, but you know you will meet again." } },
+      { "label": "Exchange a few calls and part ways", "outcome": { "text": "You answer the call and each go your own way. It is enough to remember by." } }
+    ]
+  },
+  "sh_illness": {
+    "text": "You are growing weak. Sores cover your skin, your breathing is heavy, and even your usual food will not go down. Some infection has crept into your body.",
+    "choices": [
+      { "label": "Rest in calm water", "outcomes": [
+        { "text": "For several weeks you barely move. Gradually the sores close and your appetite returns." },
+        { "text": "The illness does not relent. You weaken day by day and never rise again.", "die": "Illness" }
+      ] },
+      { "label": "Keep hunting as usual", "outcomes": [
+        { "text": "You force yourself to eat, and the illness retreats out of sheer stubbornness." },
+        { "text": "You wear yourself out, and the illness takes you.", "die": "Illness" }
+      ] }
+    ]
+  },
+  "sh_stranded_relative": {
+    "text": "One of your kin lies in the shallows, exhausted. A wave rocks them, but they can no longer swim. You hear them calling.",
+    "choices": [
+      { "label": "Swim up and push them toward deep water", "outcomes": [
+        { "text": "You work your flippers for an hour, two. At last your kinsman's body slides into the depths and can swim again. They will not forget what you did." },
+        { "text": "A wave carries you both onto the shoal. You struggle free, but your kinsman is left lying there, and you hear them for the last time." },
+        { "text": "You stay beside them too long. The ebb draws the water away, and you are stuck next to them.", "die": "Stranded beside a relative" }
+      ] },
+      { "label": "Keep your distance", "outcome": { "text": "You watch from afar, and their voice dies away. Afterward you are silent for a long time." } }
+    ]
+  },
+  "sh_whale_fall_found": {
+    "text": "Enormous bones lie on the seabed. Vertebrae, ribs, a skull the size of a boat. Crabs and worms crawl around, and this whole dead giant feeds an entire world. You know whom it belonged to.",
+    "choices": [
+      { "label": "Stay by the bones for a few days", "outcome": { "text": "You circle above the skeleton, listening to the rustle of small creatures. Something in you grows calm. When you leave, you no longer fear your own end." } },
+      { "label": "Leave quickly", "outcome": { "text": "You dive past without looking back. Thoughts of what you saw return only at night." } }
+    ]
+  },
+  "sh_dolphins_ride": {
+    "text": "A pod of dolphins suddenly appears ahead and takes up position at your snout, leaping on the wave. They laugh in their chattering way and clearly want to play.",
+    "choices": [
+      { "label": "Join the game", "outcome": { "text": "You speed up and weave while the dolphins dart around you like a flock of birds. For a few hours you forget everything. They leave as suddenly as they came." } },
+      { "label": "Keep to your own course", "outcome": { "text": "You carry on, and the dolphins run beside you a little longer, then lose interest and go." } }
+    ]
+  },
+  "sh_quiet_night": {
+    "text": "The night is quiet. A huge moon glows over the water, and in its light you can see the faintest bands of cloud. You lie near the surface and simply breathe.",
+    "choices": [
+      { "label": "Lie and look up", "outcome": { "text": "You watch the moon go down over the horizon and suddenly realize that you feel good. Nothing is needed. This is simply life." } },
+      { "label": "Go deep to feed", "outcome": { "text": "At night the food rises toward the surface, and you eat until dawn, unhurried." } }
+    ]
+  },
+  "sh_oil": {
+    "text": "The water ahead shimmers with rainbows. A heavy smell hangs over the surface, and the birds on the waves do not move. Far over the horizon a platform is burning.",
+    "choices": [
+      { "label": "Cross the slick and go on", "outcomes": [
+        { "text": "Oil clogs your blowhole and stings your eyes. You get out, but your breathing will never be the same." },
+        { "text": "You inhale the fumes and lose consciousness. The water closes over you.", "die": "Oil spill" }
+      ] },
+      { "label": "Skirt the slick in a wide arc", "outcome": { "text": "You swim for several days to go around, smelling oil for miles. But you stay healthy." } }
+    ]
+  },
+  "sh_mating_f": {
+    "text": "The breeding season arrives. Males sing, compete and follow close behind you. The decision is yours.",
+    "choices": [
+      { "label": "Choose the most persistent", "outcomes": [
+        { "text": "You choose the one who will not fall behind. A few months later you realize you are carrying a calf." },
+        { "text": "The male turns out to be too pushy, and you have to drive him off. The season passes without result." }
+      ] },
+      { "label": "Take a look at the calm male", "outcomes": [
+        { "text": "The one who does not push himself forward turns out to be the better choice. A year later you feel new life within you." },
+        { "text": "You wait too long, and the other males leave. The season is lost." }
+      ] },
+      { "label": "Skip the season and put on weight", "outcome": { "text": "You feed instead of looking for a partner. Next time you will have more strength and better chances." } },
+      { "label": "Follow the male with fat reserves", "outcomes": [
+        { "text": "The fat you have stored helps you. The pregnancy goes smoothly, and you feel new life growing in you." },
+        { "text": "Something goes wrong, and the pregnancy does not hold. You grieve, but go on." }
+      ] }
+    ]
+  },
+  "sh_mating_m": {
+    "text": "The females gather in one place, and the air hums with voices. Rivals are nearby: stronger, younger, or simply louder. But there is a chance.",
+    "choices": [
+      { "label": "Fight for a female", "outcomes": [
+        { "text": "You clash with a rival, and the water boils with blows. You win and earn the right to her attention. A year later you have an offspring." },
+        { "text": "The rival is stronger. You retreat, losing several seasons to healing." }
+      ] },
+      { "label": "Sing and show yourself", "outcomes": [
+        { "text": "Your voice stands out among the others, and one of the females draws near. A year later you have an offspring." },
+        { "text": "You sing until you are hoarse, but the females are indifferent. You will have to try again next time." }
+      ] },
+      { "label": "Keep aside and wait for your chance", "outcomes": [
+        { "text": "While the others fight, you seize the moment and find yourself beside a female. A year later you have an offspring." },
+        { "text": "The moment never comes. You waste the season." },
+        { "text": "They notice you and drive you off. All that is left is to swim away, grumbling." }
+      ] }
+    ]
+  },
+  "sh_calf_year": {
+    "text": "The calf is born alive and well. It is blind to the world, presses against you and drinks milk almost without pause. For the whole first year you will be its protection.",
+    "choices": [
+      { "label": "Stay in the shallows, away from predators", "outcomes": [
+        { "text": "You follow the shoals, where deep-water predators cannot reach. The calf grows strong and curious. By the end of the year it is already asking to dive deeper." },
+        { "text": "The shallows fail you: the calf bangs against rocks and weakens. You stay beside it to the last." }
+      ] },
+      { "label": "Head for food-rich waters", "outcomes": [
+        { "text": "The road is hard, but there is food for both of you. By the end of the year the calf is much bigger than it should be." },
+        { "text": "On the way you meet a pack of predators. You defend the calf, but it cannot withstand the fright." }
+      ] }
+    ]
+  },
+  "sh_calf_lost": {
+    "text": "The calf is no longer breathing. It lies on your back or sinks quietly into the water. You cannot accept that it has all ended so quickly.",
+    "choices": [
+      { "label": "Stay beside the body and do not leave", "outcome": { "text": "You stay for several days, holding it near the surface. Gradually you understand that it is time to swim on. The sorrow does not go at once, and you remember this day." } },
+      { "label": "Let the body sink and go", "outcome": { "text": "You watch the small body sink into the depths. Then you go the other way. You do not look back again." } }
+    ]
+  },
+  "sh_elder_memory": {
+    "text": "You are old now. Your body is weaker and you dive more carefully, but your memory has grown vast. You remember every shore, every song, every name.",
+    "choices": [
+      { "label": "Pass on the way to the best places to the young", "outcome": { "text": "The young follow you, and you show the road your mother once showed you. The circle is closed." } },
+      { "label": "Remember everything you have seen", "outcome": { "text": "You lie near the surface and go over your life: the first breath, the first meetings, the first losses. Everything falls into its place." } },
+      { "label": "Carry on as usual", "outcome": { "text": "You go on with your business as if age did not matter. The ocean does not ask how old you are." } }
+    ]
+  },
+  "sh_last_journey": {
+    "text": "You feel that little strength is left. Something pulls you to return to the waters where you were born, though you have not been there for a long time.",
+    "choices": [
+      { "label": "Return to where you were born", "outcome": { "text": "You swim a long way and recognize the place at once: the same shore, the same taste of water. You close your eyes. Beyond that you remember nothing.", "die": "Returned to where you were born" } },
+      { "label": "Keep feeding while you have the strength", "outcome": { "text": "You stay in familiar waters and eat all you can. Several seasons still lie ahead." } }
+    ]
+  }
+}

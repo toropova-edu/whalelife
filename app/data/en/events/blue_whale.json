@@ -1,0 +1,91 @@
+{
+  "bw_calf_growth": {
+    "text": "Your mother's milk is so rich that you gain ninety kilograms a day. You were born seven meters long, and by the end of summer you will be three times that. But the milk will soon run out, and you will have to learn to eat on your own.",
+    "choices": [
+      { "label": "Drink as much as you can while the milk lasts", "outcome": { "text": "You drink from morning till night and grow so fast that your mother looks on in amazement. By autumn you are almost her size." } },
+      { "label": "Try krill right now", "outcomes": [
+        { "text": "You gulp down your first portion of krill and like the taste. Now you do not depend on your mother alone." },
+        { "text": "You fail to catch a swarm and desperately go back to your mother for milk. She waits patiently." }
+      ] }
+    ]
+  },
+  "bw_krill": {
+    "text": "Below, at two hundred meters, hangs a cloud: myriad tiny crustaceans glowing in the dark water. It is krill, and there is enough for several days of gorging. Four tons a day is what you need.",
+    "choices": [
+      { "label": "Dive and gulp with your mouth wide open", "outcomes": [
+        { "text": "You go down and rise through the cloud with your mouth flung open, taking in tons of water and krill. Your throat pleats swell like a sail. It is more than you can eat, and you rest near the surface, digesting." },
+        { "text": "The cloud sinks away as you approach. You spend your strength and get nothing." }
+      ] },
+      { "label": "Watch the swarm and wait for it to rise", "outcomes": [
+        { "text": "You wait patiently, and at night the krill rise to the surface. You eat without spending extra strength." },
+        { "text": "By evening the swarm disperses, and you are left with nothing." }
+      ] }
+    ]
+  },
+  "bw_lonely_voice": {
+    "text": "Your voice can be heard for hundreds of kilometers, and you call often. But there are almost no answers. Sometimes it seems you are alone in the whole ocean. All the others you have heard sang at their own frequencies, and you do not quite understand them.",
+    "choices": [
+      { "label": "Sing at the usual frequency, like everyone else", "outcome": { "text": "You tune your voice to the others and hear distant replies. You are no longer alone: you try to be like everyone, and it works." } },
+      { "label": "Sing at your own, strange frequency", "outcomes": [
+        { "text": "Your voice sounds higher than the others, and no one answers. You sing for years, and there is no reply. But someday someone will hear." },
+        { "text": "After several months one distant voice answers your call. You cannot see it, but you know it is there. That is enough." }
+      ] }
+    ]
+  },
+  "bw_ship_noise": {
+    "text": "The ocean has grown louder. You used to hear your kin from a thousand kilometers away, now barely from a hundred. Cargo ships drone on every frequency, and your words drown in the noise.",
+    "choices": [
+      { "label": "Go where it is quieter", "outcome": { "text": "You leave the shipping lanes for depths the ships rarely enter. The food here is poorer, but you can be heard." } },
+      { "label": "Sing louder to shout over it", "outcomes": [
+        { "text": "You cry out with all your might, and your voice tears from your chest. After a few months someone answers you, but you yourself grow weak." },
+        { "text": "Still no one hears you, and you lose months in fruitless singing." }
+      ] }
+    ]
+  },
+  "bw_orca_pod": {
+    "text": "Dark fins appear on the horizon. Orcas, many of them, heading straight for you. Your mother turns to meet them, and you are left alone near the surface.",
+    "choices": [
+      { "label": "Stay behind your mother", "outcomes": [
+        { "text": "Your mother crashes into the pod and throws back the nearest orca. The others do not dare approach such a giant. After an hour they leave." },
+        { "text": "The orcas are cunning: they cut you off from your mother. By the time she returns, nothing can be done for you.", "die": "Orca attack" }
+      ] },
+      { "label": "Go deep and hide", "outcomes": [
+        { "text": "You go down, where the light barely reaches. After several hours your mother finds you, and the two of you go on." },
+        { "text": "The orcas follow your scent. You do not get away in time.", "die": "Orca attack" }
+      ] }
+    ]
+  },
+  "bw_chiloe": {
+    "text": "A cold current brings you to the shores of Chile. Here are quiet bays and dense krill, an ideal place for a pregnant female. Chiloé Island, and you know it is worth coming here.",
+    "choices": [
+      { "label": "Stay by the island and wait for a male", "outcomes": [
+        { "text": "After a few weeks a male comes into the bay. He is not especially persistent, but you stay. A year later you are carrying a calf." },
+        { "text": "The season passes in solitude. You put on weight, but there are no males in sight." }
+      ] },
+      { "label": "Go on north", "outcome": { "text": "You do not linger at Chiloé and move on. The strait is left behind, but the bay will visit your dreams for a long time." } }
+    ]
+  },
+  "bw_fin_whale": {
+    "text": "You meet a fin whale, almost your size, with a white patch on the right side of its head. It sings at a frequency you feel in your bones. You have never met anyone like you, but this one is almost the same.",
+    "choices": [
+      { "label": "Swim beside it for a few days", "outcomes": [
+        { "text": "You travel together until it turns north. It leaves you a melody that you repeat for a long time." },
+        { "text": "You travel together longer than you should have. A year later you notice that you do not feel lonely. And then you understand why." }
+      ] },
+      { "label": "Leave without answering", "outcome": { "text": "You go on your way. It sings after you for a while, and then falls silent." } }
+    ]
+  },
+  "bw_krill_crash": {
+    "text": "There is no krill. The ocean's surface is warm, and the crustaceans have gone to a depth you cannot reach. You lose weight with every week. Something has changed, and you do not yet know what.",
+    "choices": [
+      { "label": "Go south, to icy water", "outcomes": [
+        { "text": "You travel for a month and find cold water where krill are thick as porridge. You are saved, and you will remember this place all your life." },
+        { "text": "The journey wears you out more than you expected, but you make it. By the end you no longer remember why you set out." }
+      ] },
+      { "label": "Wait for the water to cool", "outcomes": [
+        { "text": "After a few weeks the water cools, and the crustaceans return. You have survived a bad season." },
+        { "text": "You wait too long. You have no strength left even to leave.", "die": "Starvation: the krill disappeared" }
+      ] }
+    ]
+  }
+}

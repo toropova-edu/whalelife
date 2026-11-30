@@ -1,0 +1,139 @@
+{
+  "bo_varied_menu": {
+    "text": "The boto eats more than fifty kinds of fish, plus freshwater crabs and even turtles. The long snout is handy for probing the mud, and the flexible neck lets you look behind every branch. Today you have several ways to find lunch.",
+    "choices": [
+      {
+        "label": "Probe the mud near the bank with your snout",
+        "outcomes": [
+          {
+            "text": "There are plenty of crabs in the mud. You pull them out one by one and return with a full stomach."
+          },
+          {
+            "text": "The mud is full of snags, and you badly scratch your snout. You have to eat more carefully."
+          }
+        ]
+      },
+      {
+        "label": "Hunt fish among the branches of flooded trees",
+        "outcomes": [
+          {
+            "text": "You deftly weave around the trunks and catch small fish right in their hiding places."
+          },
+          {
+            "text": "You get stuck in the dense branches and barely work your way out."
+          }
+        ]
+      }
+    ]
+  },
+  "pw_stay_in_pod": {
+    "text": "Adult pilot whales stay in the family where they were born for their whole lives. With the years there are more and more relatives around you, and leaving the pod means losing almost everyone you know. But today the open water draws you.",
+    "choices": [
+      {
+        "label": "Stay in the pod",
+        "outcome": {
+          "text": "You return to your own, and they greet you with a soft whistle. You go nowhere and feel part of something big."
+        }
+      },
+      {
+        "label": "Swim off for a day or two and come back",
+        "outcomes": [
+          {
+            "text": "You find a shoal of squid the others did not know about, and lead the pod to it. You are welcomed with joy."
+          },
+          {
+            "text": "You return, and the pod is not where it was. For three days you search for it by its whistles until you find it."
+          }
+        ]
+      }
+    ]
+  },
+  "pw_late_calf": {
+    "text": "Many females of other species stop giving birth in old age. Pilot whales give birth almost to the end of their lives. You are already older than many in the pod, but you still feel that same warm restlessness.",
+    "choices": [
+      {
+        "label": "Allow yourself one more season",
+        "outcomes": [
+          {
+            "text": "A year later you are carrying a calf, and the whole pod gathers around you, as if you were its youngest."
+          },
+          {
+            "text": "The season passes in vain, but you do not regret it: the pod is beside you, and you simply live."
+          }
+        ]
+      },
+      {
+        "label": "Save your strength and help the others",
+        "outcome": {
+          "text": "You stay near the young females and help them stay afloat. The pod values you more and more."
+        }
+      }
+    ]
+  },
+  "sw_back_to_tropics": {
+    "text": "For years you have fed in cold waters far from your birthplace. At around thirty years old, males are drawn back to the tropics, where families live with females and calves. The way is long, and you feel it is time.",
+    "choices": [
+      {
+        "label": "Head south to the warm water",
+        "outcomes": [
+          {
+            "text": "You travel for months and arrive in warm waters. You hear familiar clicks and find a family ready to accept you. A year later they have a new calf."
+          },
+          {
+            "text": "You reach the warm water, but the families do not accept you. You have to leave with nothing."
+          }
+        ]
+      },
+      {
+        "label": "Stay on the cold feeding grounds",
+        "outcome": {
+          "text": "Here are squid, quiet and a familiar route. You stay, and in time you stop thinking about the tropics."
+        }
+      }
+    ]
+  },
+  "bn_calf_whistle": {
+    "text": "Every bottlenose dolphin has its own whistle, like a name. When you call your calf, you change it a little, making it higher than usual. The calf learned its whistle recently, and it does not always resemble yours.",
+    "choices": [
+      {
+        "label": "Call the calf by its whistle until it answers",
+        "outcome": {
+          "text": "It does not answer at once, but when it does, it is confident. You both know that in any crowd you will recognize each other by voice."
+        }
+      },
+      {
+        "label": "Let it play away from you",
+        "outcomes": [
+          {
+            "text": "The calf swims with other youngsters and learns the speech of the pod. From afar you hear its new whistle."
+          },
+          {
+            "text": "It wanders too far and gets lost. You find it only toward evening, both of you worn out."
+          }
+        ]
+      }
+    ]
+  },
+  "bn_shared_whistle": {
+    "text": "You meet a strange group of bottlenose dolphins. Besides personal whistles, dolphins have shared ones that many know. Researchers have found at least twenty types of them among the dolphins of Sarasota. The group notices you and goes quiet, waiting for you to speak first.",
+    "choices": [
+      {
+        "label": "Answer with a shared whistle",
+        "outcomes": [
+          {
+            "text": "They understand you and answer in kind. You swim beside them for several hours and part peacefully."
+          },
+          {
+            "text": "They turn away: it was the wrong whistle. You stay to one side."
+          }
+        ]
+      },
+      {
+        "label": "Give your name with your own whistle",
+        "outcome": {
+          "text": "They listen to your whistle for a long time, then swim closer. You will remember these dolphins, and they will remember you."
+        }
+      }
+    ]
+  }
+}

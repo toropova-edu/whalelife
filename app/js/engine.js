@@ -9,8 +9,51 @@
 // Шкалы (0–10): strength (силы), bonds (связи со стаей и сородичами), experience (опыт).
 // Они не просто показатель: от них зависят шансы исходов (см. outcomeWeight).
 
+import { createRng } from './rng.js';
+
 export const STAGES = ['calf', 'juvenile', 'adult', 'elder'];
 export const METERS = ['strength', 'bonds', 'experience'];
+
+// ---- Тексты, зависящие от языка и данных: имена, слова-замены, склонение лет ----
+// Настраивается из main.js после загрузки данных (так движок не знает про язык).
+let HELPERS = {
+  names: ['Луч', 'Шрам', 'Пена', 'Прилив', 'Эхо', 'Вихрь', 'Янтарь', 'Тень', 'Звон', 'Север'],
+  roleWords: { mother: 'мать', friend: 'знакомый', mate: 'спутник', rival: 'соперник', calf: 'детёныш' },
+  years: (n) => String(n),
+};
+export function setTextHelpers(h) { HELPERS = { ...HELPERS, ...h }; }
+
+// ---- Состояние океана: меняется по годам и зависит от эпохи ----
+let OCEAN = null; // { states: [...], byEra: { eraId: { stateId: вес } } }
+
+/** Состояние океана в данном году. Один и тот же год в одной жизни всегда даёт одно и то же. */
+export function oceanOf(life, content) {
+  const cfg = content.ocean;
+  if (!cfg) return 'normal';
+  const year = yearOf(life);
+  const era = content.eras.find((e) => year >= e.years[0] && year <= e.years[1]) ?? content.eras[content.eras.length - 1];
+  const weights = cfg.byEra[era.id] ?? cfg.byEra.default ?? {};
+  const rng = createRng((life.seed * 2654435761 + year * 40503) >>> 0);
+  const ids = cfg.states.map((s) => s.id);
+  return rng.weighted(ids, (id) => weights[id] ?? (id === 'normal' ? 1 : 0));
+}
+
+/** Подстановка в тексты: {mother} {friend} {mate} {rival} {calf} и {ago:флаг} (сколько лет назад). */
+export function fill(life, text) {
+  if (!text || !text.includes('{')) return text;
+  return text.replace(/\{(\w+)(?::(\w+))?\}/g, (m, key, arg) => {
+    if (key === 'ago') {
+      const at = life.memory?.[arg];
+      return at == null ? m : HELPERS.years(Math.max(1, life.age - at));
+    }
+    const list = (life.family ?? []).filter((f) => f.role === key);
+    const last = list[list.length - 1];
+    return last ? last.name : HELPERS.roleWords[key] ?? m;
+  });
+}
+
+/** Живые близкие: роли, которые сейчас рядом. */
+export const aliveRoles = (life) => new Set((life.family ?? []).filter((f) => f.alive).map((f) => f.role));
 
 const CALF_UNTIL = 2; // лет детства рядом с матерью
 const SPECIFIC_EVENT_CHANCE = 0.8; // шанс взять «настоящее» событие, а не проходной сезон
@@ -41,6 +84,7 @@ export function lifeTags(species, region) {
 export function createLife({ species, sex, region = null, birthYear = 2000 }, rng) {
   const [lo, hi] = species.lifespan[sex] ?? species.lifespan.any;
   const tags = lifeTags(species, region);
+  const mother = { role: 'mother', name: rng.pick(HELPERS.names), alive: true, since: 0 };
   return {
     species,
     sex,
@@ -53,6 +97,9 @@ export function createLife({ species, sex, region = null, birthYear = 2000 }, rn
     lifespan: rng.int(lo, hi),
     stage: 'calf',
     flags: {},
+    memory: {}, // флаг -> возраст, в котором он поставлен (чтобы прошлое напоминало о себе)
+    family: [mother], // близкие: { role, name, alive, since, lostAt }
+    ocean: 'normal',
     stats: { offspring: 0, strength: 6, bonds: tags.includes('solitary') ? 2 : 4, experience: 0 },
     queue: [], // [{event, due}]
     seen: {}, // id события -> сколько раз показано
@@ -115,6 +162,19 @@ function eligible(ev, life) {
   if (w.flags && !flagsOk(life, w.flags)) return false;
   if (w.stats && !statsOk(life, w.stats)) return false;
   if (w.tags && !tagsOk(life, w.tags)) return false;
+  if (w.ocean && !w.ocean.includes(life.ocean)) return false;
+  if (w.bonds) {
+    const alive = aliveRoles(life);
+    if ((w.bonds.require ?? []).some((r) => !alive.has(r))) return false;
+    if ((w.bonds.forbid ?? []).some((r) => alive.has(r))) return false;
+  }
+  // since: «через N лет после...» по флагу (memory) или по прошлому показу события (lastAge)
+  for (const s of w.since ?? []) {
+    const at = s.flag ? life.memory[s.flag] : life.lastAge[s.event];
+    if (at == null) return false;
+    const passed = life.age - at;
+    if ((s.min != null && passed < s.min) || (s.max != null && passed > s.max)) return false;
+  }
   return true;
 }
 
@@ -123,7 +183,12 @@ export function visibleChoices(life, ev) {
   return ev.choices
     .map((c, index) => ({ c, index }))
     .filter(({ c }) => (!c.when?.flags || flagsOk(life, c.when.flags)) && (!c.when?.stats || statsOk(life, c.when.stats)))
-    .map(({ c, index }) => ({ label: c.label, index }));
+    .map(({ c, index }) => ({ label: fill(life, c.label), index }));
+}
+
+/** Событие с подставленными именами и датами (исходное в content не меняется). */
+function render(life, ev) {
+  return { ...ev, text: fill(life, ev.text) };
 }
 
 // ---- Выбор события ----
@@ -131,12 +196,14 @@ export function visibleChoices(life, ev) {
 /** Следующее событие жизни: сначала запланированные, потом из пула. */
 export function nextEvent(life, content, rng) {
   life.stage = stageOf(life);
+  OCEAN = content.ocean ?? null;
+  life.ocean = oceanOf(life, content);
 
   const dueIdx = life.queue.findIndex((q) => q.due <= life.age);
   if (dueIdx >= 0) {
     const [q] = life.queue.splice(dueIdx, 1);
     const ev = content.events[q.event];
-    if (ev) return mark(life, ev);
+    if (ev) return render(life, mark(life, ev));
   }
 
   const pool = Object.values(content.events).filter((ev) => eligible(ev, life));
@@ -146,7 +213,7 @@ export function nextEvent(life, content, rng) {
   const preferSpecific = life.stage === 'calf' || rng.next() < SPECIFIC_EVENT_CHANCE || !filler.length;
   const from = specific.length && preferSpecific ? specific : filler;
   if (!from.length) throw new Error(`Нет подходящих событий (${life.species.id}, ${life.sex}, ${life.stage}, ${yearOf(life)}). Добавьте filler-событие.`);
-  return mark(life, rng.weighted(from, (ev) => weightOf(ev, life)));
+  return render(life, mark(life, rng.weighted(from, (ev) => weightOf(ev, life))));
 }
 
 // weight может расти от флагов (weightIf) и меняться по годам (yearWeights)
@@ -155,6 +222,7 @@ function weightOf(ev, life) {
   for (const m of ev.weightIf ?? []) if (life.flags[m.flag]) w *= m.mult;
   const y = yearOf(life);
   for (const r of ev.yearWeights ?? []) if (yearsOk(y, r)) w *= r.mult;
+  if (ev.oceanWeights?.[life.ocean]) w *= ev.oceanWeights[life.ocean];
   return w;
 }
 
@@ -180,7 +248,12 @@ export function dieMultiplier(life) {
 function outcomeWeight(life, o) {
   let w = o.weight ?? 1;
   const fx = o.effects ?? {};
-  if (fx.die && fx.die.cause !== 'peaceful') w *= dieMultiplier(life);
+  if (fx.die && fx.die.cause !== 'peaceful') {
+    w *= dieMultiplier(life);
+    // голодные причины зависят от года: в тёплые годы корма меньше, в богатые больше
+    const st = OCEAN?.states.find((s) => s.id === life.ocean);
+    if (st?.hungerMult && OCEAN.hungerCauses.includes(fx.die.cause)) w *= st.hungerMult;
+  }
   if ((fx.stats?.offspring ?? 0) > 0 || (fx.setFlags ?? []).includes('expecting')) w *= strengthRepro(life.stats.strength);
   return w;
 }
@@ -201,8 +274,30 @@ export function choose(life, ev, choiceIndex, rng) {
   const ageBefore = life.age;
   const metersBefore = Object.fromEntries(METERS.map((m) => [m, life.stats[m]]));
 
-  for (const f of fx.setFlags ?? []) life.flags[f] = true;
+  for (const f of fx.setFlags ?? []) {
+    if (!life.flags[f]) life.memory[f] = ageBefore; // запоминаем, когда это случилось
+    life.flags[f] = true;
+  }
   for (const f of fx.clearFlags ?? []) delete life.flags[f];
+  // близкие: bond: { add: 'friend' } | { lose: 'friend' } (можно списком)
+  for (const b of [].concat(fx.bond ?? [])) {
+    if (b.add) {
+      const used = new Set(life.family.map((f) => f.name));
+      const free = HELPERS.names.filter((n) => !used.has(n));
+      life.family.push({ role: b.add, name: rng.pick(free.length ? free : HELPERS.names), alive: true, since: ageBefore });
+      life.flags[`had_${b.add}`] = true;
+      life.memory[`had_${b.add}`] ??= ageBefore;
+    }
+    if (b.lose) {
+      const target = [...life.family].reverse().find((f) => f.role === b.lose && f.alive);
+      if (target) {
+        target.alive = false;
+        target.lostAt = ageBefore;
+        life.flags[`lost_${b.lose}`] = true;
+        life.memory[`lost_${b.lose}`] = ageBefore;
+      }
+    }
+  }
   for (const [k, v] of Object.entries(fx.stats ?? {})) {
     life.stats[k] = (life.stats[k] ?? 0) + v;
     if (METERS.includes(k)) life.stats[k] = clampMeter(life.stats[k]);
@@ -216,7 +311,11 @@ export function choose(life, ev, choiceIndex, rng) {
   const years = Math.max(1, Math.round((fx.advance ?? ev.advance ?? 1) * scale));
   life.age += years;
 
-  for (const s of fx.schedule ?? []) life.queue.push({ event: s.event, due: ageBefore + s.inYears });
+  // inYears: число или [от, до] (случайное время: эхо прошлого приходит неожиданно)
+  for (const s of fx.schedule ?? []) {
+    const delay = Array.isArray(s.inYears) ? rng.int(s.inYears[0], s.inYears[1]) : s.inYears;
+    life.queue.push({ event: s.event, due: ageBefore + delay });
+  }
 
   life.log.push({ age: ageBefore, event: ev.id, choice: choice.label, outcome: outcome.id ?? null });
 
@@ -225,7 +324,7 @@ export function choose(life, ev, choiceIndex, rng) {
 
   life.stage = stageOf(life);
   if (!life.ended) naturalDrift(life, ageBefore, rng);
-  return { ...outcome, delta };
+  return { ...outcome, text: fill(life, outcome.text), delta };
 }
 
 /** Естественный ход жизни: сытость тает, старость берёт своё, опыт копится с возрастом. Не показывается игроку. */
@@ -234,6 +333,9 @@ function naturalDrift(life, ageBefore, rng) {
   if (s.strength > 6 && rng.next() < 0.4) s.strength -= 1;
   else if (s.strength < 3 && rng.next() < 0.3) s.strength += 1;
   if (life.stage === 'elder' && rng.next() < 0.3) s.strength = Math.max(0, s.strength - 1);
+  // состояние океана тихо двигает силы: тёплый год голоднее, богатый сытнее
+  const st = OCEAN?.states.find((x) => x.id === life.ocean);
+  if (st?.strengthShift && rng.next() < (st.shiftChance ?? 0.3)) s.strength = clampMeter(s.strength + st.strengthShift);
   const decades = Math.floor(life.age / 10) - Math.floor(ageBefore / 10);
   if (decades > 0) s.experience = clampMeter(s.experience + decades);
 }
@@ -255,7 +357,10 @@ export function summarize(life) {
     cause: life.cause,
     causeLabel: life.causeLabel,
     seed: life.seed,
+    lifespan: life.lifespan,
+    tags: life.tags,
     flags: Object.keys(life.flags),
+    family: life.family.map((f) => ({ role: f.role, name: f.name, alive: f.alive })),
     regionId: life.regionId,
     regionName: life.regionName,
     birthYear: life.birthYear,

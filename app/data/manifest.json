@@ -3,6 +3,10 @@
   "eras": "data/eras.json",
   "meters": "data/meters.json",
   "patches": "data/event-patches.json",
+  "names": "data/names.json",
+  "ocean": "data/ocean.json",
+  "epitaphs": "data/epitaphs.json",
+  "achievements": "data/achievements.json",
   "events": [
     "data/events/common.json",
     "data/events/shared.json",
@@ -32,6 +36,10 @@
     "data/events/era-events.json",
     "data/events/more-situations.json",
     "data/events/more-situations-2.json",
-    "data/events/more-situations-3.json"
+    "data/events/more-situations-3.json",
+    "data/events/family-echoes.json",
+    "data/events/ocean.json",
+    "data/events/scientists.json",
+    "data/events/regions-2.json"
   ]
 }

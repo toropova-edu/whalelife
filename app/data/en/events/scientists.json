@@ -1,0 +1,148 @@
+{
+  "sci_watlington_song": {
+    "text": "You sing off Bermuda. Deep underwater, on a cable, hangs a sensitive microphone: a Navy engineer is listening for submarines, but hears you. The recording will lie with him for several years, then come out on a record that millions of people who have never seen a whale will hear.",
+    "choices": [
+      {
+        "label": "Keep singing as long as your breath lasts",
+        "outcome": {
+          "text": "Your voice carries far and stays on the tape. People will call the recording a song, though you are simply doing what all males of your kind do."
+        }
+      },
+      {
+        "label": "Fall silent and go off to feed",
+        "outcome": {
+          "text": "You do not sing. The microphone is left recording other voices, and you head for your food."
+        }
+      }
+    ]
+  },
+  "sci_listening_cables": {
+    "text": "On the seabed lie cables with hundreds of sensitive microphones. The military hung them to listen for foreign submarines. They hear submarines poorly, but they hear your voice for hundreds of kilometers. Later these recordings will be declassified, and researchers will learn from them where you go.",
+    "choices": [
+      {
+        "label": "Sing as usual",
+        "outcome": {
+          "text": "You sing low and long. Somewhere in a quiet room an operator logs you as an \"unidentified signal\" and files it in the archive."
+        }
+      },
+      {
+        "label": "Stay silent",
+        "outcome": {
+          "text": "You go on in silence. It changes nothing, but you are used to saving your voice."
+        }
+      }
+    ]
+  },
+  "sci_lone_voice": {
+    "text": "You hear a voice you do not know: high, lonely, at a frequency higher than your kin's. Scientists have been listening to it since 1989: it is the same one, year after year, and no one knows whose it is. Some think it is a lone whale, others that it is simply an unusual one.",
+    "choices": [
+      {
+        "label": "Answer it",
+        "outcomes": [
+          {
+            "text": "The voice does not answer. You try again, and again. Silence. But you feel that someone is listening after all."
+          },
+          {
+            "text": "The voice falls silent for a second, as if listening, then goes on with its song. You leave with a slight warmth."
+          }
+        ]
+      },
+      {
+        "label": "Go your own way",
+        "outcome": {
+          "text": "Everyone has their own route. You go on, and the strange voice stays behind."
+        }
+      }
+    ]
+  },
+  "sci_orca_census": {
+    "text": "The same boat comes every summer. Since 1976, researchers have been counting all of you by name, by the patches on your backs and the shapes of your fins. Back then they counted seventy-one. They know who is whose son, who has lost whom, and they record each one.",
+    "choices": [
+      {
+        "label": "Pass close to the boat",
+        "outcome": {
+          "text": "You pass so near that you can see the faces on board. One of them writes something in a notebook. You have been in his records for many years."
+        }
+      },
+      {
+        "label": "Keep your distance",
+        "outcome": {
+          "text": "You pass by without coming near. But the list will mark you all the same: they see you even from afar."
+        }
+      }
+    ]
+  },
+  "sci_dominica_codas": {
+    "text": "Off Dominica a small boat often hangs above you. Since 2005 people have been recording your families' clicks, and they know whose mother is whose and whose friend is whose. Your family speaks in a special rhythm, and they have already learned to tell it apart from the neighboring one.",
+    "choices": [
+      {
+        "label": "Answer with your family's coda",
+        "outcome": {
+          "text": "You give the rhythm you were taught in childhood. Neighboring families do not answer: they speak differently. But your own answer at once."
+        }
+      },
+      {
+        "label": "Dive and do not talk",
+        "outcome": {
+          "text": "You go to the depths, where there are no boats. It is quiet and dark there, as always."
+        }
+      }
+    ]
+  },
+  "sci_pachico": {
+    "text": "In San Ignacio Lagoon a small boat reaches out toward you. In it is a fisherman named Francisco, whom everyone calls Pachico. Fishermen used to call whales like you devils and stay away. But today it is calm.",
+    "choices": [
+      {
+        "label": "Swim up and rub against the side",
+        "outcome": {
+          "text": "The boat rocks, and the fisherman freezes and does not move. In a few years such meetings will become commonplace, and the lagoon will welcome a whole stream of people who come just to say hello to the whales."
+        }
+      },
+      {
+        "label": "Keep your distance",
+        "outcome": {
+          "text": "You stay in the shadows. The boat drifts nearby for a while, then leaves."
+        }
+      }
+    ]
+  },
+  "sci_right_catalog": {
+    "text": "An airplane passes low and slow over the water. The people inside photograph your head, because the pattern of callosities on it is unique in the world. Since 1980 they have kept a catalog by these patterns: every whale is recorded separately, and there are already more than two million photos.",
+    "choices": [
+      {
+        "label": "Swim calmly beneath the airplane",
+        "outcome": {
+          "text": "You go on without changing course. In a few months your photo will be in the catalog, next to your mother's."
+        }
+      },
+      {
+        "label": "Dive and wait it out",
+        "outcome": {
+          "text": "You go to the depths. The airplane makes a circle, does not find you and moves on, but you were noticed earlier anyway."
+        }
+      }
+    ]
+  },
+  "sci_disentangle": {
+    "text": "A boat with trained people is coming toward you. They approach carefully and take their time: they need to cut away the gear without harming you.",
+    "choices": [
+      {
+        "label": "Let them approach",
+        "outcomes": [
+          {
+            "text": "They cut away what trails behind you and back off. Rope marks remain on your body, but the gear no longer drags."
+          },
+          {
+            "text": "They remove part of the gear, but the coils on your body remain. You get a respite, but not freedom."
+          }
+        ]
+      },
+      {
+        "label": "Get away from the boat",
+        "outcome": {
+          "text": "You drag the gear on. The boat follows, but you are faster. You are free of them, but not of the rope."
+        }
+      }
+    ]
+  }
+}
