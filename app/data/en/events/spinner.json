@@ -1,0 +1,234 @@
+{
+  "sp_birth": {
+    "text": "You were born in warm water among other dolphins. Your mother swims fast, dozens of bodies flash beside you, and all are saying something. You can already twist in the water and you try it.",
+    "choices": [
+      {
+        "label": "Spin around your own axis",
+        "outcomes": [
+          {
+            "text": "You make one clumsy turn, then another. Your mother watches approvingly."
+          },
+          {
+            "text": "You tumble sideways into a neighbour. He does not mind."
+          }
+        ]
+      },
+      {
+        "label": "Stay behind your mother",
+        "outcome": {
+          "text": "You swim in her slipstream and hardly tire."
+        }
+      }
+    ]
+  },
+  "sp_spin": {
+    "text": "You leap from the water and spin around your long axis: up to four turns in one jump. You smack back with a splash heard for kilometres underwater. Others copy you.",
+    "choices": [
+      {
+        "label": "Keep leaping and spinning",
+        "outcomes": [
+          {
+            "text": "The pod leaps with you. You feel part of something large and joyful."
+          },
+          {
+            "text": "You land badly and knock the breath out of you. You must lie near the surface for a while."
+          }
+        ]
+      },
+      {
+        "label": "Skip it and save strength",
+        "outcome": {
+          "text": "You swim steadily. The day passes calmly."
+        }
+      }
+    ]
+  },
+  "sp_rest": {
+    "text": "By night you hunt in the open ocean, and by day you return to a quiet bay to rest. It is shallow and safe, and you swim slowly near the bottom, half asleep. You spend nearly all your rest in bays.",
+    "choices": [
+      {
+        "label": "Sleep in the bay until evening",
+        "outcomes": [
+          {
+            "text": "You have slept well and head out at dusk to hunt, fresh and fed."
+          },
+          {
+            "text": "Boats enter the bay and wake you. You doze in snatches."
+          }
+        ]
+      },
+      {
+        "label": "Go rest in a neighbouring bay",
+        "outcomes": [
+          {
+            "text": "The bay is empty and quiet. You rest properly."
+          },
+          {
+            "text": "People here too. You lose time on the trip."
+          }
+        ]
+      }
+    ]
+  },
+  "sp_night": {
+    "text": "At nightfall you head into the open ocean: by night prey rises from the depths toward the surface and nearer the shore. The pod hunts in step, and you feel the echo return from thousands of small fish.",
+    "choices": [
+      {
+        "label": "Hunt with the pod",
+        "outcomes": [
+          {
+            "text": "You circle the shoal with the others. By dawn your belly is full."
+          },
+          {
+            "text": "The shoal sinks and the pod scatters. You return to the bay still hungry."
+          }
+        ]
+      },
+      {
+        "label": "Hunt alone off to the side",
+        "outcome": {
+          "text": "You find a small shoal and eat in peace."
+        }
+      }
+    ]
+  },
+  "sp_tourists": {
+    "text": "Boats with tourists enter the bay, and people jump in to swim with you. They approach, surround, touch. And you are trying to sleep. Disturbed rest takes a toll on health, especially when it happens many times a day.",
+    "choices": [
+      {
+        "label": "Leave the bay for deeper water",
+        "outcome": {
+          "text": "You rest worse in the deep, but no one bothers you."
+        }
+      },
+      {
+        "label": "Stay and put up with it",
+        "outcomes": [
+          {
+            "text": "The people leave soon, and you fall asleep."
+          },
+          {
+            "text": "They return again and again. You are completely worn out."
+          }
+        ]
+      }
+    ]
+  },
+  "sp_tuna": {
+    "text": "A shoal of yellowfin tuna passes beneath you: you have always swum together. And above, on the surface, is a tuna boat. It knows tuna swim under dolphins and sets a purse seine around you both.",
+    "choices": [
+      {
+        "label": "Break through the edge of the net",
+        "outcomes": [
+          {
+            "text": "The net is not yet drawn tight. You leap over the floats and are gone."
+          },
+          {
+            "text": "The edge rises too fast. You tangle in the mesh.",
+            "die": "Died in a fishing purse seine"
+          }
+        ]
+      },
+      {
+        "label": "Stay with the pod and wait for the net to be opened",
+        "outcomes": [
+          {
+            "text": "The net is opened. You swim out, worn out but whole."
+          },
+          {
+            "text": "The net is hauled aboard. You do not come out of it.",
+            "die": "Died in a fishing purse seine"
+          }
+        ]
+      }
+    ]
+  },
+  "sp_female_calf": {
+    "text": "There are many males around, and you can choose. A calf in a big pod grows more securely, but you will have to feed it by day and by night.",
+    "choices": [
+      {
+        "label": "Decide to have a calf",
+        "outcomes": [
+          {
+            "text": "A year later your calf is born. The pod welcomes it noisily."
+          },
+          {
+            "text": "The season passes in vain, but you are fine."
+          }
+        ]
+      },
+      {
+        "label": "Wait and feed up",
+        "outcome": {
+          "text": "You gain weight and strength."
+        }
+      }
+    ]
+  },
+  "sp_female_rest": {
+    "text": "Your calf sleeps in the bay by day and by night follows you into the open ocean. It is still weak, and you decide: take it on the night hunt or leave it with the other females.",
+    "choices": [
+      {
+        "label": "Leave it with the females in the bay",
+        "outcomes": [
+          {
+            "text": "You hunt lightly and return well fed. The calf is fine."
+          },
+          {
+            "text": "On returning you notice unrest. One of the females stepped away."
+          }
+        ]
+      },
+      {
+        "label": "Take it with you",
+        "outcome": {
+          "text": "The calf learns to hunt in night water."
+        }
+      }
+    ]
+  },
+  "sp_male_spin": {
+    "text": "The pod rests, and you show the females what you can do: leap as high as possible and spin as long as possible. Every male does the same, and the bay boils.",
+    "choices": [
+      {
+        "label": "Leap higher than everyone",
+        "outcomes": [
+          {
+            "text": "Your leap is the best. A female swims over, and a year later you have offspring."
+          },
+          {
+            "text": "You land badly, and the whole bay laughs."
+          }
+        ]
+      },
+      {
+        "label": "Wait and watch how the others do it",
+        "outcome": {
+          "text": "You watch and remember. Next time will be better."
+        }
+      }
+    ]
+  },
+  "sp_male_pod": {
+    "text": "In your pod dolphins move as one: they leap together, dive together. You feel you could lead the pod in a new direction, but it is not for one alone. You need to be heard.",
+    "choices": [
+      {
+        "label": "Whistle and lead the pod on",
+        "outcomes": [
+          {
+            "text": "The pod follows you. You find a rich spot."
+          },
+          {
+            "text": "The pod does not listen and stays put. You return."
+          }
+        ]
+      },
+      {
+        "label": "Go with the others",
+        "outcome": {
+          "text": "You swim with the pod and do not stand out."
+        }
+      }
+    ]
+  }
+}

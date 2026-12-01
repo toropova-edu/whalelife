@@ -1,0 +1,207 @@
+{
+  "ht_birth": {
+    "text": "You were born in warm water close to shore, and you are very small: a little over a metre. Your mother keeps you in shallow bays with no deep-water predators, and the surf rocks you like a cradle.",
+    "choices": [
+      {
+        "label": "Play in the surf",
+        "outcomes": [
+          {
+            "text": "You ride a wave and pop up in the shallows. It is the best game in the world."
+          },
+          {
+            "text": "A wave tosses you on the sand, and your mother returns you to the water. Lesson learned."
+          }
+        ]
+      },
+      {
+        "label": "Do not leave your mother",
+        "outcome": {
+          "text": "You drink milk and doze in a quiet bay."
+        }
+      }
+    ]
+  },
+  "ht_banks": {
+    "text": "Off Banks Peninsula the water has grown calmer: since 1988 this is the world’s first sanctuary for Hector’s dolphins, with nets restricted. But you cannot see its boundaries, and the fish run beyond them.",
+    "choices": [
+      {
+        "label": "Stay in the sanctuary",
+        "outcomes": [
+          {
+            "text": "There is fish and few boats. You live peacefully."
+          },
+          {
+            "text": "There is little fish, and you have to go out."
+          }
+        ]
+      },
+      {
+        "label": "Chase fish beyond the sanctuary boundary",
+        "outcomes": [
+          {
+            "text": "There is more fish outside, and you return well fed."
+          },
+          {
+            "text": "A net stands there. A line snags your fin.",
+            "die": "Tangled in a net"
+          }
+        ]
+      }
+    ]
+  },
+  "ht_gillnet": {
+    "text": "Floats bob by the shore. Fishers set nets where the fish run, and you live in the same shallow waters, never going far from the coast. This is how many Hector’s dolphins die.",
+    "choices": [
+      {
+        "label": "Steer around the nets",
+        "outcome": {
+          "text": "You lose some fish but stay whole."
+        }
+      },
+      {
+        "label": "Feed by the nets",
+        "outcomes": [
+          {
+            "text": "There is a lot of fish by the nets and you deftly avoid the lines."
+          },
+          {
+            "text": "A line snags your fin. You cannot get free.",
+            "die": "Tangled in a net"
+          }
+        ]
+      }
+    ]
+  },
+  "ht_maui": {
+    "text": "You live on a narrow strip of shallows off the west coast. About fifty dolphins remain here, and each is known by its fin. You seldom see anyone but kin.",
+    "choices": [
+      {
+        "label": "Search the coast for other dolphins",
+        "outcomes": [
+          {
+            "text": "You meet a small group. You feed together for several days."
+          },
+          {
+            "text": "The coast is empty. You return, and the silence seems thicker."
+          }
+        ]
+      },
+      {
+        "label": "Stay in your familiar bay",
+        "outcome": {
+          "text": "You feed by the usual rocks. You are known here."
+        }
+      }
+    ]
+  },
+  "ht_small": {
+    "text": "You are the smallest of dolphins: no more than a metre and a half. That forces you to stay by the coast where there is refuge from orcas, and to spend a lot of strength keeping warm.",
+    "choices": [
+      {
+        "label": "Feed often and a little at a time",
+        "outcomes": [
+          {
+            "text": "You catch small fish several times a day. Your strength holds."
+          },
+          {
+            "text": "A cold wind undoes all your effort. You are chilled."
+          }
+        ]
+      },
+      {
+        "label": "Warm up in sunny shallows",
+        "outcome": {
+          "text": "You lie near the surface and warm up. The water is warm and the day passes calmly."
+        }
+      }
+    ]
+  },
+  "ht_female_calf": {
+    "text": "Hector’s dolphin females calve infrequently, and each calf needs years of care. If you decide to, it will cost you dearly, and the calf may not survive.",
+    "choices": [
+      {
+        "label": "Go ahead and have a calf",
+        "outcomes": [
+          {
+            "text": "A year later a calf is born. It costs you a lot, but it is healthy."
+          },
+          {
+            "text": "The season passes without result."
+          }
+        ]
+      },
+      {
+        "label": "Wait a year",
+        "outcome": {
+          "text": "You gain weight and grow stronger."
+        }
+      }
+    ]
+  },
+  "ht_female_bay": {
+    "text": "Your calf likes to play at the very edge where it is shallow, and you know that in such water fishing boats pass especially close. It does not understand why you dislike its game.",
+    "choices": [
+      {
+        "label": "Lead it to a quieter bay",
+        "outcome": {
+          "text": "The bay is quieter and the calf grows stronger. The boats stay behind."
+        }
+      },
+      {
+        "label": "Allow the game, but stay close",
+        "outcomes": [
+          {
+            "text": "You swim alongside. All goes well."
+          },
+          {
+            "text": "A boat passes too close. You pull the calf away, but it is frightened."
+          }
+        ]
+      }
+    ]
+  },
+  "ht_male_play": {
+    "text": "A small group has gathered in the bay and you see a female. Hector’s males spend a lot of time in the surf, and a leap on a wave crest is valued no less than strength.",
+    "choices": [
+      {
+        "label": "Catch the tallest wave and leap",
+        "outcomes": [
+          {
+            "text": "You launch from the water and land gracefully. The female stays near. A year later you have offspring."
+          },
+          {
+            "text": "The wave breaks before you take off. You tumble, and the group laughs."
+          }
+        ]
+      },
+      {
+        "label": "Feed and watch",
+        "outcome": {
+          "text": "You stand aside and learn from the others."
+        }
+      }
+    ]
+  },
+  "ht_male_coast": {
+    "text": "You keep to one stretch of coast. Hector’s males rarely wander far, and the stretch you know like the back of your fin needs guarding from newcomers.",
+    "choices": [
+      {
+        "label": "Drive off the stranger",
+        "outcomes": [
+          {
+            "text": "The stranger backs off and the stretch remains yours."
+          },
+          {
+            "text": "The stranger is persistent. You collide, and you get a scrape."
+          }
+        ]
+      },
+      {
+        "label": "Let him pass",
+        "outcome": {
+          "text": "He passes by. This time you are generous."
+        }
+      }
+    ]
+  }
+}

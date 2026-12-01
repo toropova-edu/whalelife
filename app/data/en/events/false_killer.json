@@ -1,0 +1,205 @@
+{
+  "fk_birth": {
+    "text": "You were born in open water. Kin swim beside you: your kind forms strong bonds, and the whole family guides you. You are born large and dark, like a small killer whale.",
+    "choices": [
+      {
+        "label": "Stay close to your mother and grandmothers",
+        "outcome": {
+          "text": "You feel the warmth of the pod, and it is enough."
+        }
+      },
+      {
+        "label": "Explore the water around",
+        "outcomes": [
+          {
+            "text": "You circle and find a fish nobody noticed."
+          },
+          {
+            "text": "You swim too far, and the pod calls you back."
+          }
+        ]
+      }
+    ]
+  },
+  "fk_share": {
+    "text": "You burst to the surface with a large fish in your teeth: a mahi-mahi, golden and bright. Your family is around you. You can eat it yourself or carry it to someone in the pod: this is what your kind does.",
+    "choices": [
+      {
+        "label": "Share the catch with the pod",
+        "outcomes": [
+          {
+            "text": "The fish is split into pieces. Everyone is fed, and you feel you belong."
+          },
+          {
+            "text": "There is only one fish, and the pod stays hungry."
+          }
+        ]
+      },
+      {
+        "label": "Eat it yourself",
+        "outcome": {
+          "text": "You fill up. The others look on."
+        }
+      }
+    ]
+  },
+  "fk_longline": {
+    "text": "Longlines stretch over the water: long lines with hundreds of hooks and fish on them. You know the fish on the hooks do not struggle, and you take them. But the hooks can catch you. For Hawaiian false killer whales this is among the main dangers.",
+    "choices": [
+      {
+        "label": "Take the fish carefully, avoiding hooks",
+        "outcomes": [
+          {
+            "text": "You eat well and leave unhurt."
+          },
+          {
+            "text": "A hook catches your lip. The line trails behind you."
+          }
+        ]
+      },
+      {
+        "label": "Steer around the longline",
+        "outcome": {
+          "text": "You lose easy prey but stay safe."
+        }
+      }
+    ]
+  },
+  "fk_insular": {
+    "text": "Your kin around Hawaiʻi form a small closed group: about a hundred and forty animals. You hardly meet other groups. Every year there are a few fewer of you, and you feel it.",
+    "choices": [
+      {
+        "label": "Gather the pod and keep together",
+        "outcomes": [
+          {
+            "text": "You feel that together you are stronger. The family swims closer."
+          },
+          {
+            "text": "Part of the pod does not answer. You wait and call."
+          }
+        ]
+      },
+      {
+        "label": "Look for other groups",
+        "outcome": {
+          "text": "Other groups remain far off. You return with nothing."
+        }
+      }
+    ]
+  },
+  "fk_elder": {
+    "text": "You are older than many in the pod. The oldest false killer whales live past sixty, and you remember places where fish ran fifty years ago. The young follow you.",
+    "choices": [
+      {
+        "label": "Lead the pod along the old route",
+        "outcomes": [
+          {
+            "text": "You lead the pod to a rich bank. Everyone eats well and is grateful to you."
+          },
+          {
+            "text": "The old place is empty. You go on, and the pod follows."
+          }
+        ]
+      },
+      {
+        "label": "Step back and rest, let the young lead",
+        "outcome": {
+          "text": "The young swim briskly. You trail behind and save strength."
+        }
+      }
+    ]
+  },
+  "fk_female_calf": {
+    "text": "Your family has many females, and all are ready to help. It is a good time to have a calf: the pod will feed and cover you. The decision is yours.",
+    "choices": [
+      {
+        "label": "Decide to have a calf",
+        "outcomes": [
+          {
+            "text": "A year later a calf is born. Grandmothers and aunts are already waiting."
+          },
+          {
+            "text": "The season passes in vain, but you are fine."
+          }
+        ]
+      },
+      {
+        "label": "Wait",
+        "outcome": {
+          "text": "You feed and build strength."
+        }
+      }
+    ]
+  },
+  "fk_female_teach": {
+    "text": "Your calf cannot yet catch fish. You can bring it prey or make it catch its own. Your family does it in different ways, and you choose how to teach.",
+    "choices": [
+      {
+        "label": "Bring it fish",
+        "outcome": {
+          "text": "The calf eats and bonds with you even more tightly."
+        }
+      },
+      {
+        "label": "Make it catch its own",
+        "outcomes": [
+          {
+            "text": "The calf is stubborn but catches a fish. You are pleased."
+          },
+          {
+            "text": "The calf cannot manage and stays hungry."
+          }
+        ]
+      }
+    ]
+  },
+  "fk_male_pod": {
+    "text": "False killer whale males more often stay with the family than leave. You swim beside your mother and aunts, and this is your strength. But to have offspring you must meet another family.",
+    "choices": [
+      {
+        "label": "Look for another family",
+        "outcomes": [
+          {
+            "text": "You meet another group. A female accepts you, and a year later you have offspring."
+          },
+          {
+            "text": "The strange family is cold. You return home."
+          }
+        ]
+      },
+      {
+        "label": "Stay with the family",
+        "outcome": {
+          "text": "You feed with your kin. It is calmer at home."
+        }
+      }
+    ]
+  },
+  "fk_male_hunt": {
+    "text": "You are large and strong, and you take prey easily: tuna, mahi-mahi, sometimes even a small dolphin. The pod watches where you go.",
+    "choices": [
+      {
+        "label": "Go after big fish in the deep",
+        "outcomes": [
+          {
+            "text": "You bring back the catch, and the pod eats with you."
+          },
+          {
+            "text": "The fish slip away. You return with empty jaws."
+          }
+        ]
+      },
+      {
+        "label": "Go to the boats for easy prey",
+        "outcomes": [
+          {
+            "text": "The fish are easy at the boats, and you eat your fill. But you have learned the smell of hooks."
+          },
+          {
+            "text": "A hook catches your lip. You tear free, but the scar remains."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "sr_birth": {
+    "text": "You were born in a warm shallow bay, in water where your mother can hold you right at the surface. The shore is close, the water calm, and birds are already circling above.",
+    "choices": [
+      {
+        "label": "Stay pressed to your mother’s side",
+        "outcome": {
+          "text": "You drink milk and doze by her fin. Your mother sways calmly, and it is the first thing you remember of the world."
+        }
+      },
+      {
+        "label": "Try swimming off on your own",
+        "outcomes": [
+          {
+            "text": "You swim a few circles around your mother and return feeling that the world is big but safe."
+          },
+          {
+            "text": "You drift too far, and your mother nudges you gently back. Lesson learned."
+          }
+        ]
+      }
+    ]
+  },
+  "sr_gulls_calf": {
+    "text": "Gulls land on your back as you surface. They peck at skin and blubber, and every breath becomes a struggle. The older the calf, the more wounds it has.",
+    "choices": [
+      {
+        "label": "Dive and surface as seldom as possible",
+        "outcomes": [
+          {
+            "text": "You breathe fast and dive deep. The wounds close, but you feed little and tire."
+          },
+          {
+            "text": "Your strength runs out faster than the wounds heal. You weaken and stay in the shallows.",
+            "die": "Died of wounds and exhaustion after gull attacks"
+          }
+        ]
+      },
+      {
+        "label": "Stay close to your mother and rest under her body",
+        "outcomes": [
+          {
+            "text": "Your mother covers you with her body and turns her back to the birds. You gain time and strength."
+          },
+          {
+            "text": "The gulls do not let up, but at least you are together. The scars stay for life."
+          }
+        ]
+      }
+    ]
+  },
+  "sr_mother_gulls": {
+    "text": "Gulls sit on the water waiting for you to lift your back above the surface. Your calf takes more attacks than you do, and the less it feeds, the worse off it is.",
+    "choices": [
+      {
+        "label": "Lead the calf into deeper water",
+        "outcomes": [
+          {
+            "text": "In deeper water the gulls fall behind. You spend strength, but the calf feeds more calmly."
+          },
+          {
+            "text": "The depth does not help: there are too many birds, and the calf weakens."
+          }
+        ]
+      },
+      {
+        "label": "Shield it with your body near the shore",
+        "outcome": {
+          "text": "You lie on your side and cover the calf. It hurts, but it breathes and feeds."
+        }
+      }
+    ]
+  },
+  "sr_bight_nursery": {
+    "text": "Under high cliffs stretch sandy beaches, and whales come in very close. There are few predators here, and you and your calf spend days barely moving.",
+    "choices": [
+      {
+        "label": "Stay in the sheltered place until the end of the season",
+        "outcome": {
+          "text": "The months pass in quiet. Your calf gains weight, and you eat almost nothing, but you feel at peace."
+        }
+      },
+      {
+        "label": "Leave early, before the water gets colder",
+        "outcome": {
+          "text": "You head south to the feeding grounds. The calf is still small, but the road is easier than expected."
+        }
+      }
+    ]
+  },
+  "sr_male_group": {
+    "text": "A group gathers in the bay: one female with many males around her. They shove, collide, tails and fins sticking out of the water. Everyone wants to be next to her.",
+    "choices": [
+      {
+        "label": "Shove your way into the middle",
+        "outcomes": [
+          {
+            "text": "You wedge between rivals and stay beside the female. A year later your calf swims next to her."
+          },
+          {
+            "text": "You are pushed out. You leave with scrapes on your sides, but whole."
+          }
+        ]
+      },
+      {
+        "label": "Hang back at the edge and wait for the others to tire",
+        "outcome": {
+          "text": "The males tire sooner than you thought. But the female has already left, and you are left with nothing, though still with strength."
+        }
+      }
+    ]
+  },
+  "sr_sail": {
+    "text": "The wind picks up, and you raise your tail above the water like a sail. The air carries you while the water glides smoothly beneath. Other tails rise around you, and it seems you are all sailing together to nowhere.",
+    "choices": [
+      {
+        "label": "Give your tail to the wind and rest",
+        "outcome": {
+          "text": "You drift until the wind dies. Strength returns and your breathing evens out."
+        }
+      },
+      {
+        "label": "Skip it and head for food",
+        "outcome": {
+          "text": "You feed away from the wind. The day passes without incident."
+        }
+      }
+    ]
+  },
+  "sr_whalers": {
+    "text": "You swim slowly, right at the surface. Hunters named your kind the right whale to hunt: you do not shy from boats, and after death you do not sink. Oars are already sounding over the waves.",
+    "choices": [
+      {
+        "label": "Head out to open sea",
+        "outcomes": [
+          {
+            "text": "You go farther from shore where boats do not chase whales. You breathe less often and endure the long trip."
+          },
+          {
+            "text": "They catch up with you even here. You remember nothing more.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Stay near shore with your calf",
+        "outcomes": [
+          {
+            "text": "You keep to the shallows and the boats pass by. But the calm is deceptive."
+          },
+          {
+            "text": "The harpoon strikes true. You manage to push your calf toward the water, and it is the last thing you do.",
+            "die": "Killed by whalers"
+          }
+        ]
+      }
+    ]
+  },
+  "sr_interval": {
+    "text": "You usually calve once every three years: nursing takes too much strength. Now you feel you could carry a calf, but your fat reserves may be a little low.",
+    "choices": [
+      {
+        "label": "Risk calving this season",
+        "outcomes": [
+          {
+            "text": "A year later you carry a calf. You have grown noticeably thinner."
+          },
+          {
+            "text": "The season passes with nothing to show, but you do not regret it: the feeding is good."
+          }
+        ]
+      },
+      {
+        "label": "Wait a year and build up strength",
+        "outcome": {
+          "text": "You feed all winter and gain weight. The next season will be easier."
+        }
+      }
+    ]
+  }
+}

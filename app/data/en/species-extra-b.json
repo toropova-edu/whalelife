@@ -1,0 +1,62 @@
+{
+  "ganges_dolphin": {
+    "name": "Ganges river dolphin",
+    "regions": {
+      "ganges": {
+        "name": "Ganges",
+        "desc": "A wide muddy river, dams and the noise of ships."
+      },
+      "brahmaputra": {
+        "name": "Brahmaputra",
+        "desc": "A fast river with sandbars and fishing villages."
+      }
+    }
+  },
+  "irrawaddy": {
+    "name": "Irrawaddy dolphin",
+    "regions": {
+      "ayeyarwady": {
+        "name": "Ayeyarwady, Myanmar",
+        "desc": "A muddy river where dolphins and fishers catch fish together."
+      },
+      "mekong": {
+        "name": "Mekong",
+        "desc": "Deep pools where dolphins gather in the low-water season."
+      },
+      "mahakam": {
+        "name": "Mahakam, Borneo",
+        "desc": "A tropical river among forest and small lakes."
+      }
+    }
+  },
+  "hectors": {
+    "name": "Hector’s dolphin",
+    "regions": {
+      "south_island": {
+        "name": "South Island, New Zealand",
+        "desc": "Shallow bays off Banks Peninsula, surf and fishing boats."
+      },
+      "north_island": {
+        "name": "North Island (Māui dolphin)",
+        "desc": "A narrow strip of shallows off the west coast: about fifty dolphins remain."
+      }
+    }
+  },
+  "northern_bottlenose": {
+    "name": "Northern bottlenose whale",
+    "regions": {
+      "gully": {
+        "name": "The Gully, Nova Scotia",
+        "desc": "A deep submarine canyon at the edge of the shelf."
+      },
+      "davis": {
+        "name": "Davis Strait and Labrador",
+        "desc": "Cold deep water by the ice."
+      },
+      "norway": {
+        "name": "Norwegian Sea and Faroes",
+        "desc": "Deep basins off fjords and islands."
+      }
+    }
+  }
+}

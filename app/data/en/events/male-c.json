@@ -1,0 +1,178 @@
+{
+  "bg_m_pod": {
+    "text": "In summer herds gather in the river mouth: females with calves in one place, males in another. You swim with the male group: you matured later than females, around eleven, and now you must show yourself.",
+    "choices": [
+      {
+        "label": "Stay in the male group and feed",
+        "outcome": {
+          "text": "You catch salmon with the others. The group becomes your family."
+        }
+      },
+      {
+        "label": "Go to the females’ herd",
+        "outcomes": [
+          {
+            "text": "A female accepts you. A year later you have offspring."
+          },
+          {
+            "text": "The females are unwelcoming and you go back."
+          }
+        ]
+      }
+    ]
+  },
+  "bg_m_late": {
+    "text": "You mature later than females, and must wait your time. White males are older and larger, and you are still grey and stand out to predators. You watch how the others do it.",
+    "choices": [
+      {
+        "label": "Stay near the older males",
+        "outcomes": [
+          {
+            "text": "The older ones let you near. You learn from them how to stay in murky water."
+          },
+          {
+            "text": "They drive you off and you are left alone."
+          }
+        ]
+      },
+      {
+        "label": "Feed apart",
+        "outcome": {
+          "text": "You feed quietly and build strength."
+        }
+      }
+    ]
+  },
+  "pw_m_outside": {
+    "text": "Pilot whale males stay in the pod where they were born but mate with females from others. In season you go in search of another pod. Your own stays behind, but you know you will return.",
+    "choices": [
+      {
+        "label": "Set out to find another pod",
+        "outcomes": [
+          {
+            "text": "You find another pod. A female accepts you. A year later you have offspring."
+          },
+          {
+            "text": "The strangers greet you coldly. You return home."
+          }
+        ]
+      },
+      {
+        "label": "Stay at home",
+        "outcome": {
+          "text": "You stay with kin. Peaceful, but no offspring."
+        }
+      }
+    ]
+  },
+  "pw_m_return": {
+    "text": "You return to your birth pod after a long search. Your mother and aunts greet you as if you had never left. This is your place, and you feel it.",
+    "choices": [
+      {
+        "label": "Stay in the pod for a long while",
+        "outcome": {
+          "text": "You feed with your kin and build strength."
+        }
+      },
+      {
+        "label": "Stay a day and leave",
+        "outcome": {
+          "text": "You spend a day with your kin and leave. The road calls."
+        }
+      }
+    ]
+  },
+  "hp_m_season": {
+    "text": "It is summer, the warmest time of year. Harbour porpoise males are smaller than females and so must be quicker and more persistent. You hear clicks from all sides and head for the loudest.",
+    "choices": [
+      {
+        "label": "Head for the loudest clicks",
+        "outcomes": [
+          {
+            "text": "You find a female, and a year later you have offspring."
+          },
+          {
+            "text": "The clicks turn out to be other males. You lose a lot of time."
+          }
+        ]
+      },
+      {
+        "label": "Feed and save strength",
+        "outcome": {
+          "text": "You eat your fill. Next summer will be better."
+        }
+      }
+    ]
+  },
+  "hp_m_small": {
+    "text": "You are smaller than females, and warmth leaves your body quickly. You must eat almost constantly and stay out of the coldest water. Today the water is colder than usual.",
+    "choices": [
+      {
+        "label": "Feed often and a little at a time",
+        "outcomes": [
+          {
+            "text": "You catch small fish and keep warm."
+          },
+          {
+            "text": "The fish go deeper and you are chilled."
+          }
+        ]
+      },
+      {
+        "label": "Move to a warmer bay",
+        "outcomes": [
+          {
+            "text": "The bay is warm and you thaw."
+          },
+          {
+            "text": "The bay has boats and nets. You return."
+          }
+        ]
+      }
+    ]
+  },
+  "cb_m_tusk": {
+    "text": "Two teeth jut from the tip of your lower jaw like small tusks. Females have none: they are your weapon and ornament. You recall how many scars other males have and realise more will soon be added.",
+    "choices": [
+      {
+        "label": "Show your teeth to a rival",
+        "outcomes": [
+          {
+            "text": "The rival yields without a fight. A female notices you."
+          },
+          {
+            "text": "The rival answers with a blow. You get a scar."
+          }
+        ]
+      },
+      {
+        "label": "Avoid fights",
+        "outcome": {
+          "text": "You go deep. There will be fewer scars, but also fewer offspring."
+        }
+      }
+    ]
+  },
+  "cb_m_fight": {
+    "text": "Two males meet in deep water and strike each other with their teeth. You hear it from afar and go to look: one of them is your acquaintance. He calls you for help.",
+    "choices": [
+      {
+        "label": "Stand up for your acquaintance",
+        "outcomes": [
+          {
+            "text": "Together you drive off the stranger. Your acquaintance is grateful."
+          },
+          {
+            "text": "The stranger is stronger than you both. You leave wounded."
+          }
+        ]
+      },
+      {
+        "label": "Stay out of it",
+        "outcome": {
+          "text": "The fight ends without you. Your acquaintance leaves alone."
+        }
+      }
+    ]
+  }
+}

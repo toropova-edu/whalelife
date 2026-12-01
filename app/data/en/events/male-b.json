@@ -1,0 +1,189 @@
+{
+  "rc_m_search": {
+    "text": "There are about fifty of you in the canyon, and fewer males still. You hear a distant drawn-out moan and swim toward it along the shelf edge. A hundred metres, two hundred, four hundred: the depth changes and the sound does not draw nearer.",
+    "choices": [
+      {
+        "label": "Follow the sound to the end",
+        "outcomes": [
+          {
+            "text": "You find a female. A year later you have offspring."
+          },
+          {
+            "text": "The sound dissolves and you are alone in the deep."
+          }
+        ]
+      },
+      {
+        "label": "Wait until the sound repeats",
+        "outcome": {
+          "text": "You feed and listen. After a few days the moan returns, nearer."
+        }
+      }
+    ]
+  },
+  "rc_m_lane": {
+    "text": "Shipping lanes cross the canyon. Tankers pass right over your edge, and you dive to avoid hearing them. But males must surface more often: food and females will not wait.",
+    "choices": [
+      {
+        "label": "Cross the lane fast without stopping",
+        "outcomes": [
+          {
+            "text": "You cross the lane and a tanker passes behind. Your heart pounds."
+          },
+          {
+            "text": "A tanker looms right before you. You do not make it.",
+            "die": "Collision with a ship"
+          }
+        ]
+      },
+      {
+        "label": "Wait for the lane to clear",
+        "outcomes": [
+          {
+            "text": "You wait several hours and the road empties."
+          },
+          {
+            "text": "Ships come one after another. You lose a day."
+          }
+        ]
+      }
+    ]
+  },
+  "pk_m_rare": {
+    "text": "Almost no one sees you: pygmy sperm whales spend their time far from shore and lie motionless for long stretches. You swim through warm water looking for a female, but the ocean is too big and sounds do not carry.",
+    "choices": [
+      {
+        "label": "Follow the warm current",
+        "outcomes": [
+          {
+            "text": "The current brings you to a female. A year later you have offspring."
+          },
+          {
+            "text": "The current washes you toward shoals. You barely return to depth."
+          }
+        ]
+      },
+      {
+        "label": "Lie still and wait",
+        "outcome": {
+          "text": "You lie near the surface like a log. Time passes."
+        }
+      }
+    ]
+  },
+  "pk_m_ink": {
+    "text": "You notice a strange shadow in the deep. It could be a female or a shark. You cannot see, and you are about to release a cloud of red-brown fluid, as your kin do when something is unclear.",
+    "choices": [
+      {
+        "label": "Release the cloud and swim away",
+        "outcomes": [
+          {
+            "text": "The cloud disperses and you are already far off. The shadow stays behind."
+          },
+          {
+            "text": "The shadow turns out to be a female. She leaves, offended."
+          }
+        ]
+      },
+      {
+        "label": "Wait and take a look",
+        "outcomes": [
+          {
+            "text": "It is a female. You swim beside her, and a year later you have offspring."
+          },
+          {
+            "text": "It is a shark. You barely get away in time."
+          }
+        ]
+      }
+    ]
+  },
+  "cd_m_pod": {
+    "text": "The pod holds hundreds of dolphins, and females swim among males without distinction. You want to be noticed: you accelerate, leap high, whistle louder than anyone.",
+    "choices": [
+      {
+        "label": "Whistle louder and leap higher",
+        "outcomes": [
+          {
+            "text": "You are heard, and a female swims over. A year later you have offspring."
+          },
+          {
+            "text": "In such a large pod you go unnoticed. You are winded."
+          }
+        ]
+      },
+      {
+        "label": "Go with the others and wait your turn",
+        "outcome": {
+          "text": "You feed and swim with the rest. There will be time."
+        }
+      }
+    ]
+  },
+  "cd_m_race": {
+    "text": "A sailing yacht passes close, and a few males are already racing alongside it. You are faster than many, and you know speed impresses the females.",
+    "choices": [
+      {
+        "label": "Overtake the yacht and all the males",
+        "outcomes": [
+          {
+            "text": "You race ahead and the whole pod watches. It is the best day of the season."
+          },
+          {
+            "text": "You tire halfway."
+          }
+        ]
+      },
+      {
+        "label": "Do not race",
+        "outcome": {
+          "text": "You swim calmly and feed."
+        }
+      }
+    ]
+  },
+  "cm_m_surf": {
+    "text": "You love the surf: waves, foam, whirlpools by the rocks. Commerson’s males often play right at the edge, and females like it. Today the wave is high, and other males are visible ahead.",
+    "choices": [
+      {
+        "label": "Catch the tallest wave",
+        "outcomes": [
+          {
+            "text": "You ride the crest and land gracefully. A female swims alongside, and a year later you have offspring."
+          },
+          {
+            "text": "The wave breaks and flings you against rocks. You are whole, but bruised."
+          }
+        ]
+      },
+      {
+        "label": "Watch from the shallows",
+        "outcome": {
+          "text": "You learn from those who do it better."
+        }
+      }
+    ]
+  },
+  "cm_m_rivals": {
+    "text": "By a rock you meet another male. He holds the same spot and will not yield. Commerson’s dolphins are small but stubborn, and the dispute may drag on all day.",
+    "choices": [
+      {
+        "label": "Push the rival aside",
+        "outcomes": [
+          {
+            "text": "The rival leaves and the spot is yours. A female notices you."
+          },
+          {
+            "text": "The rival is stronger. You retreat."
+          }
+        ]
+      },
+      {
+        "label": "Share the spot",
+        "outcome": {
+          "text": "You feed side by side and the feud fades."
+        }
+      }
+    ]
+  }
+}

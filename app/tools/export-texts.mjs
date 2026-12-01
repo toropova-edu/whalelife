@@ -15,7 +15,7 @@ function patched(ev) {
   const p = patches[ev.id];
   return p ? { ...ev, ...p, when: { ...ev.when, ...p.when } } : ev;
 }
-const species = Object.fromEntries(JSON.parse(readFileSync(root + manifest.species, 'utf8')).map((s) => [s.id, s]));
+const species = Object.fromEntries([manifest.species, ...(manifest.speciesExtra ?? [])].flatMap((f) => JSON.parse(readFileSync(root + f, 'utf8'))).map((s) => [s.id, s]));
 
 const STAGES = { calf: 'детство', juvenile: 'юность', adult: 'зрелость', elder: 'старость' };
 const SEX = { female: 'самка', male: 'самец' };

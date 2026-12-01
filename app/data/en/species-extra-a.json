@@ -1,0 +1,70 @@
+{
+  "southern_right": {
+    "name": "Southern right whale",
+    "regions": {
+      "patagonia": {
+        "name": "Península Valdés, Argentina",
+        "desc": "Sheltered gulfs where whales come to calve, with gulls overhead."
+      },
+      "sa_bight": {
+        "name": "Great Australian Bight",
+        "desc": "Sandy beaches under cliffs where mother and calf spend the first months."
+      },
+      "s_africa": {
+        "name": "South Africa",
+        "desc": "Rocky bays where people watch whales straight from the shore."
+      },
+      "antarctic": {
+        "name": "Subantarctic",
+        "desc": "Cold feeding waters off the southern islands."
+      }
+    }
+  },
+  "minke": {
+    "name": "Minke whale",
+    "regions": {
+      "antarctic": {
+        "name": "Antarctica: the ice edge",
+        "desc": "Ice, krill and narrow leads in the pack."
+      },
+      "n_atlantic": {
+        "name": "North Atlantic",
+        "desc": "Cold shelf waters, herring and boats near the coast."
+      },
+      "n_pacific": {
+        "name": "North Pacific",
+        "desc": "Currents along the islands and dense shoals of small fish."
+      }
+    }
+  },
+  "sei_whale": {
+    "name": "Sei whale",
+    "regions": {
+      "n_pacific": {
+        "name": "North Pacific",
+        "desc": "Open water where sei whales hunt for copepods."
+      },
+      "n_atlantic": {
+        "name": "North Atlantic",
+        "desc": "Cool currents and crustaceans along the shelf slope."
+      },
+      "antarctic": {
+        "name": "Southern Ocean",
+        "desc": "Krill in summer, warm water far to the north in winter."
+      }
+    }
+  },
+  "dalls_porpoise": {
+    "name": "Dall’s porpoise",
+    "regions": {
+      "n_pacific": {
+        "name": "Alaska and British Columbia",
+        "desc": "Cold straits and open water by the islands."
+      },
+      "japan": {
+        "name": "Japan and the Sea of Okhotsk",
+        "desc": "A cold current off Hokkaido and boats with harpoons."
+      }
+    }
+  }
+}

@@ -40,6 +40,26 @@
     "data/events/family-echoes.json",
     "data/events/ocean.json",
     "data/events/scientists.json",
-    "data/events/regions-2.json"
+    "data/events/regions-2.json",
+    "data/events/southern_right.json",
+    "data/events/minke.json",
+    "data/events/sei_whale.json",
+    "data/events/dalls_porpoise.json",
+    "data/events/male-a.json",
+    "data/events/ganges_dolphin.json",
+    "data/events/irrawaddy.json",
+    "data/events/hectors.json",
+    "data/events/northern_bottlenose.json",
+    "data/events/male-b.json",
+    "data/events/spinner.json",
+    "data/events/false_killer.json",
+    "data/events/dusky.json",
+    "data/events/bairds_beaked.json",
+    "data/events/male-c.json"
+  ],
+  "speciesExtra": [
+    "data/species-extra-a.json",
+    "data/species-extra-b.json",
+    "data/species-extra-c.json"
   ]
 }

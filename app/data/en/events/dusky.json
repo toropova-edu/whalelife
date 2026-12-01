@@ -1,0 +1,230 @@
+{
+  "dd_birth": {
+    "text": "You were born into a pod where dolphins constantly rise above the waves. Your mother swims fast but not too fast, so you can keep up. The sun shines brightly above the water and you reach upward.",
+    "choices": [
+      {
+        "label": "Leap after your mother",
+        "outcomes": [
+          {
+            "text": "You fly above the wave and fall with a smack. You like it."
+          },
+          {
+            "text": "You hit the water belly-first and dive, offended. Your mother laughs in dolphin fashion."
+          }
+        ]
+      },
+      {
+        "label": "Swim in your mother’s slipstream",
+        "outcome": {
+          "text": "You hardly tire and doze while swimming."
+        }
+      }
+    ]
+  },
+  "dd_night": {
+    "text": "By day you rest near the shore, and by night you head into the canyon: a layer of prey rises from the depths and the pod splits into small groups. You hunt in the dark, listening to echoes.",
+    "choices": [
+      {
+        "label": "Dive deeper for the dense layer",
+        "outcomes": [
+          {
+            "text": "The layer is dense and you eat without stopping. By dawn you are full."
+          },
+          {
+            "text": "The layer sinks below your depth. You return with no prey."
+          }
+        ]
+      },
+      {
+        "label": "Hunt near the surface",
+        "outcome": {
+          "text": "There is less fish near the surface, but it is enough for you."
+        }
+      }
+    ]
+  },
+  "dd_anchovy": {
+    "text": "By day anchovies run in the gulf. You and a few other dolphins herd the shoal to the surface and compress it into a ball, then take turns entering it. Before each entry you leap from the water, as if calling the others.",
+    "choices": [
+      {
+        "label": "Leap and call the others",
+        "outcomes": [
+          {
+            "text": "Several dolphins answer and join. The ball comes out tight, and there is food for all."
+          },
+          {
+            "text": "No one answers and the shoal slips away."
+          }
+        ]
+      },
+      {
+        "label": "Hunt alone at the edges",
+        "outcome": {
+          "text": "You pick up what lags behind. Not much, but quietly."
+        }
+      }
+    ]
+  },
+  "dd_acrobat": {
+    "text": "You build speed and soar above the wave, flip in the air and fall on your side. Dolphins around do the same. Leaps before and after hunting seem to help call others for help, or perhaps it is just because you can.",
+    "choices": [
+      {
+        "label": "Do somersaults and leaps",
+        "outcomes": [
+          {
+            "text": "Your leap is beautiful. The pod exults, and you feel you belong."
+          },
+          {
+            "text": "You land badly and lose your breath."
+          }
+        ]
+      },
+      {
+        "label": "Swim calmly and feed",
+        "outcome": {
+          "text": "You feed and save strength."
+        }
+      }
+    ]
+  },
+  "dd_orcas": {
+    "text": "Killer whales come from the deep: they enter your waters and hunt dolphins. The pod huddles close together and heads into the shallows. You hear splashes behind you.",
+    "choices": [
+      {
+        "label": "Go to the shallowest spot and press close to kin",
+        "outcomes": [
+          {
+            "text": "The orcas do not enter the shallows. The pod gets through the night."
+          },
+          {
+            "text": "An orca picks you. Your kin swim on.",
+            "die": "Killed by orcas"
+          }
+        ]
+      },
+      {
+        "label": "Race to open sea",
+        "outcomes": [
+          {
+            "text": "You leave at speed, but the pod scatters."
+          },
+          {
+            "text": "The orcas are faster. You do not make it.",
+            "die": "Killed by orcas"
+          }
+        ]
+      }
+    ]
+  },
+  "dd_peru_net": {
+    "text": "Boats with gillnets stand by the coast: anchovy are running and everyone wants to catch them. You follow the same fish and do not hear the lines: nets reflect sound poorly.",
+    "choices": [
+      {
+        "label": "Keep away from the boats",
+        "outcome": {
+          "text": "You lose some fish but stay whole."
+        }
+      },
+      {
+        "label": "Feed by the nets",
+        "outcomes": [
+          {
+            "text": "There is a lot of fish and you are careful. The catch is good."
+          },
+          {
+            "text": "A line slides over your snout and tightens.",
+            "die": "Tangled in a net"
+          }
+        ]
+      }
+    ]
+  },
+  "dd_female_calf": {
+    "text": "The pod has many males showing off in leaps. You can choose: stay with the best acrobat or wait until someone better comes.",
+    "choices": [
+      {
+        "label": "Accept the best acrobat",
+        "outcomes": [
+          {
+            "text": "A year later a calf is born. It also loves to leap."
+          },
+          {
+            "text": "The acrobat goes to another. The season passes in vain."
+          }
+        ]
+      },
+      {
+        "label": "Wait for another season",
+        "outcome": {
+          "text": "You feed and build strength."
+        }
+      }
+    ]
+  },
+  "dd_female_nurse": {
+    "text": "The pod is fast and noisy, and the calf struggles to keep up. You can slow down and stay with it in quiet water, or go with everyone and not lose the pod.",
+    "choices": [
+      {
+        "label": "Stay with the calf in quiet water",
+        "outcomes": [
+          {
+            "text": "The two of you stay behind. The calf grows stronger."
+          },
+          {
+            "text": "It is uneasy alone in the quiet, and you return to the pod."
+          }
+        ]
+      },
+      {
+        "label": "Go with the pod",
+        "outcome": {
+          "text": "You pull the calf along. It tires but gets used to it."
+        }
+      }
+    ]
+  },
+  "dd_male_show": {
+    "text": "You build speed and leap right over the wave, then a second time, a third. The females watch, and other males copy you. You feel that the leap matters more than anything right now.",
+    "choices": [
+      {
+        "label": "Try the most difficult leap",
+        "outcomes": [
+          {
+            "text": "Your leap is the best. A female swims over, and a year later you have offspring."
+          },
+          {
+            "text": "You hit the water badly. You must rest."
+          }
+        ]
+      },
+      {
+        "label": "Leap calmly and save strength",
+        "outcome": {
+          "text": "Your leap is modest, but you are lively."
+        }
+      }
+    ]
+  },
+  "dd_male_herd": {
+    "text": "You notice other males staying together and hunting as a pod. There is a place for you among them: they leap, feed, and then sleep in shallow water.",
+    "choices": [
+      {
+        "label": "Join the males",
+        "outcomes": [
+          {
+            "text": "You find friends. Together you catch more fish."
+          },
+          {
+            "text": "The males do not accept you. You go on."
+          }
+        ]
+      },
+      {
+        "label": "Stay with your own group",
+        "outcome": {
+          "text": "You stay with your own. All as usual."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+[
+  {
+    "id": "spinner",
+    "name": "Дельфин-вертун",
+    "latin": "Stenella longirostris",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        20,
+        25
+      ]
+    },
+    "maturity": {
+      "any": 5
+    },
+    "tags": [
+      "toothed",
+      "dolphin",
+      "social",
+      "fast",
+      "small"
+    ],
+    "riskScale": 0.85,
+    "regions": [
+      {
+        "id": "hawaii",
+        "name": "Гавайи",
+        "weight": 3,
+        "desc": "Тихие бухты, где дельфины отдыхают днём, и открытый океан, где они охотятся ночью.",
+        "tags": [
+          "tropical"
+        ],
+        "biome": "tropical_deep"
+      },
+      {
+        "id": "etp",
+        "name": "Восточная часть тропического Тихого океана",
+        "weight": 2,
+        "desc": "Тёплая открытая вода, где дельфины идут вместе с тунцом.",
+        "tags": [
+          "tropical"
+        ],
+        "biome": "tropical_deep"
+      }
+    ]
+  },
+  {
+    "id": "false_killer",
+    "name": "Ложная косатка",
+    "latin": "Pseudorca crassidens",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        50,
+        63
+      ]
+    },
+    "maturity": {
+      "any": 10
+    },
+    "tags": [
+      "toothed",
+      "dolphin",
+      "social",
+      "apex",
+      "clever"
+    ],
+    "riskScale": 0.5,
+    "regions": [
+      {
+        "id": "hawaii",
+        "name": "Гавайи",
+        "weight": 3,
+        "desc": "Открытая вода у островов, куда уходят лодки с ярусами.",
+        "tags": [
+          "tropical"
+        ],
+        "biome": "tropical_deep"
+      },
+      {
+        "id": "pacific",
+        "name": "Открытый Тихий океан",
+        "weight": 3,
+        "desc": "Бескрайняя синяя вода, где косяки тунца и тунцеловы.",
+        "tags": [
+          "tropical"
+        ],
+        "biome": "tropical_deep"
+      }
+    ]
+  },
+  {
+    "id": "dusky",
+    "name": "Тёмный дельфин",
+    "latin": "Lagenorhynchus obscurus",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        20,
+        30
+      ]
+    },
+    "maturity": {
+      "any": 6
+    },
+    "tags": [
+      "toothed",
+      "dolphin",
+      "social",
+      "fast",
+      "small",
+      "coastal"
+    ],
+    "riskScale": 0.8,
+    "regions": [
+      {
+        "id": "kaikoura",
+        "name": "Каикоура, Новая Зеландия",
+        "weight": 3,
+        "desc": "Глубокий каньон у самого берега и ночные косяки.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "kelp_coast"
+      },
+      {
+        "id": "patagonia",
+        "name": "Патагония: заливы Нуэво и Сан-Хосе",
+        "weight": 3,
+        "desc": "Мелкие заливы, где днём охотятся на анчоуса.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "kelp_coast"
+      },
+      {
+        "id": "peru",
+        "name": "Перу и Чили",
+        "weight": 1,
+        "desc": "Холодное течение, богатое рыбой, и рыболовные лодки.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "kelp_coast"
+      }
+    ]
+  },
+  {
+    "id": "bairds_beaked",
+    "name": "Клюворыл Бэрда",
+    "latin": "Berardius bairdii",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        50,
+        80
+      ]
+    },
+    "maturity": {
+      "any": 10
+    },
+    "tags": [
+      "toothed",
+      "deep",
+      "squid",
+      "social",
+      "longlived"
+    ],
+    "riskScale": 0.5,
+    "regions": [
+      {
+        "id": "japan",
+        "name": "Тихоокеанское побережье Японии",
+        "weight": 3,
+        "desc": "Глубокая вода у самого берега и маленькие порты.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "kelp_coast"
+      },
+      {
+        "id": "california",
+        "name": "Калифорния",
+        "weight": 3,
+        "desc": "Глубокие каньоны у континентального склона.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "kelp_coast"
+      },
+      {
+        "id": "bering",
+        "name": "Берингово море",
+        "weight": 2,
+        "desc": "Холодная глубокая вода и льды на севере.",
+        "tags": [
+          "arctic"
+        ],
+        "biome": "polar_ice"
+      }
+    ]
+  }
+]

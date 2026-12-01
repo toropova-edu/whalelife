@@ -7,11 +7,12 @@ const root = fileURLToPath(new URL('../', import.meta.url)).split(String.fromCha
 const read = (p) => JSON.parse(readFileSync(root + p, 'utf8'));
 const manifest = read('data/manifest.json');
 const art = read('assets/manifest.json');
-const species = read(manifest.species);
+const species = [...read(manifest.species), ...(manifest.speciesExtra ?? []).flatMap((f) => read(f))];
 const eras = read(manifest.eras);
 const achievements = read(manifest.achievements);
 
 const wanted = {
+  'Портреты видов (species/<id>/portrait)': species.map((s) => `species/${s.id}/portrait`),
   'Общие фоны местности (bg/biome/<id>)': [...new Set(species.flatMap((s) => s.regions.map((r) => r.biome)))].map((id) => `bg/biome/${id}`),
   'Фоны эпох (bg/era/<id>)': eras.map((e) => `bg/era/${e.id}`),
   'Значки достижений (achievement/<id>)': achievements.map((a) => `achievement/${a.id}`),

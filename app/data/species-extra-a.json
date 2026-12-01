@@ -1,0 +1,228 @@
+[
+  {
+    "id": "southern_right",
+    "name": "Южный гладкий кит",
+    "latin": "Eubalaena australis",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        50,
+        70
+      ]
+    },
+    "maturity": {
+      "any": 9
+    },
+    "tags": [
+      "baleen",
+      "coastal",
+      "slow",
+      "migratory"
+    ],
+    "riskScale": 0.8,
+    "regions": [
+      {
+        "id": "patagonia",
+        "name": "Полуостров Вальдес, Аргентина",
+        "weight": 4,
+        "desc": "Защищённые заливы, куда киты приходят рожать, и чайки над ними.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "kelp_coast"
+      },
+      {
+        "id": "sa_bight",
+        "name": "Большой Австралийский залив",
+        "weight": 3,
+        "desc": "Песчаные пляжи под обрывами, где мать с китёнком проводят первые месяцы.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "kelp_coast"
+      },
+      {
+        "id": "s_africa",
+        "name": "Южная Африка",
+        "weight": 2,
+        "desc": "Скалистые заливы, откуда за китами наблюдают прямо с берега.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "kelp_coast"
+      },
+      {
+        "id": "antarctic",
+        "name": "Субантарктика",
+        "weight": 2,
+        "desc": "Холодные кормовые воды у южных островов.",
+        "tags": [
+          "antarctic"
+        ],
+        "biome": "antarctic"
+      }
+    ]
+  },
+  {
+    "id": "minke",
+    "name": "Малый полосатик",
+    "latin": "Balaenoptera acutorostrata",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        40,
+        60
+      ]
+    },
+    "maturity": {
+      "any": 7
+    },
+    "tags": [
+      "baleen",
+      "fast",
+      "small"
+    ],
+    "riskScale": 0.8,
+    "regions": [
+      {
+        "id": "antarctic",
+        "name": "Антарктика: кромка льда",
+        "weight": 3,
+        "desc": "Лёд, криль и узкие полыньи в паковом льду.",
+        "tags": [
+          "antarctic"
+        ],
+        "biome": "antarctic"
+      },
+      {
+        "id": "n_atlantic",
+        "name": "Северная Атлантика",
+        "weight": 3,
+        "desc": "Холодные шельфовые воды, сельдь и лодки у берега.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "cold_atlantic"
+      },
+      {
+        "id": "n_pacific",
+        "name": "Северо-запад Тихого океана",
+        "weight": 2,
+        "desc": "Течения вдоль островов и густые косяки мелкой рыбы.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "salmon_coast"
+      }
+    ]
+  },
+  {
+    "id": "sei_whale",
+    "name": "Сейвал",
+    "latin": "Balaenoptera borealis",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        50,
+        70
+      ]
+    },
+    "maturity": {
+      "any": 9
+    },
+    "tags": [
+      "baleen",
+      "fast",
+      "migratory"
+    ],
+    "riskScale": 0.8,
+    "regions": [
+      {
+        "id": "n_pacific",
+        "name": "Северная часть Тихого океана",
+        "weight": 3,
+        "desc": "Открытая вода, где сейвал ищет копепод.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "salmon_coast"
+      },
+      {
+        "id": "n_atlantic",
+        "name": "Северная Атлантика",
+        "weight": 3,
+        "desc": "Прохладные течения и рачки у склона шельфа.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "cold_atlantic"
+      },
+      {
+        "id": "antarctic",
+        "name": "Южный океан",
+        "weight": 2,
+        "desc": "Летом криль, зимой тёплая вода далеко на севере.",
+        "tags": [
+          "antarctic"
+        ],
+        "biome": "antarctic"
+      }
+    ]
+  },
+  {
+    "id": "dalls_porpoise",
+    "name": "Морская свинья Далла",
+    "latin": "Phocoenoides dalli",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        15,
+        20
+      ]
+    },
+    "maturity": {
+      "any": 4
+    },
+    "tags": [
+      "porpoise",
+      "fast",
+      "small",
+      "social"
+    ],
+    "riskScale": 0.9,
+    "regions": [
+      {
+        "id": "n_pacific",
+        "name": "Аляска и Британская Колумбия",
+        "weight": 4,
+        "desc": "Холодные проливы и открытая вода у островов.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "salmon_coast"
+      },
+      {
+        "id": "japan",
+        "name": "Япония и Охотское море",
+        "weight": 3,
+        "desc": "Холодное течение у Хоккайдо и лодки с гарпунами.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "kelp_coast"
+      }
+    ]
+  }
+]

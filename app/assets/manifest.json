@@ -112,5 +112,17 @@
   "achievement/end_ice": "assets/achievements/end_ice.png",
   "achievement/end_starvation": "assets/achievements/end_starvation.png",
   "achievement/end_captivity": "assets/achievements/end_captivity.png",
-  "achievement/end_net": "assets/achievements/end_net.png"
+  "achievement/end_net": "assets/achievements/end_net.png",
+  "summary/card/southern_right": "assets/summary/card.png",
+  "summary/card/minke": "assets/summary/card.png",
+  "summary/card/sei_whale": "assets/summary/card.png",
+  "summary/card/dalls_porpoise": "assets/summary/card.png",
+  "summary/card/ganges_dolphin": "assets/summary/card.png",
+  "summary/card/irrawaddy": "assets/summary/card.png",
+  "summary/card/hectors": "assets/summary/card.png",
+  "summary/card/northern_bottlenose": "assets/summary/card.png",
+  "summary/card/spinner": "assets/summary/card.png",
+  "summary/card/false_killer": "assets/summary/card.png",
+  "summary/card/dusky": "assets/summary/card.png",
+  "summary/card/bairds_beaked": "assets/summary/card.png"
 }

@@ -15,7 +15,7 @@ const root = fileURLToPath(new URL('../', import.meta.url)).replace(/\\/g, '/');
 const read = (p) => JSON.parse(readFileSync(root + p, 'utf8'));
 
 const manifest = read('data/manifest.json');
-const speciesList = read(manifest.species);
+const speciesList = [...read(manifest.species), ...(manifest.speciesExtra ?? []).flatMap((f) => read(f))];
 const species = Object.fromEntries(speciesList.map((s) => [s.id, s]));
 const eras = read(manifest.eras);
 const meters = read(manifest.meters);

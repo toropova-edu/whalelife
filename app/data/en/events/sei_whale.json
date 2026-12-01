@@ -1,0 +1,213 @@
+{
+  "sv_birth": {
+    "text": "You were born in open water far from shore. Your mother is quick and sleek, and you try to keep up. She often changes course as if she herself does not know where she is going.",
+    "choices": [
+      {
+        "label": "Hold to her fin with all your strength",
+        "outcome": {
+          "text": "You tire yourself but do not fall behind. By evening you doze off while swimming."
+        }
+      },
+      {
+        "label": "Let her pull ahead and catch up later",
+        "outcomes": [
+          {
+            "text": "You catch up and your mother waits. You are faster than you thought."
+          },
+          {
+            "text": "You lose sight of her for hours. You find her by her voice."
+          }
+        ]
+      }
+    ]
+  },
+  "sv_skim": {
+    "text": "The water surface is covered with tiny copepod crustaceans. You can gulp them as other rorquals do, or you can swim forward with your mouth open and filter the water. Sei whales can do both.",
+    "choices": [
+      {
+        "label": "Swim with an open mouth, filtering the water",
+        "outcomes": [
+          {
+            "text": "You glide through the dense layer of crustaceans and eat with hardly any effort. By evening your belly is full."
+          },
+          {
+            "text": "The patch thins out and you have to find a new one."
+          }
+        ]
+      },
+      {
+        "label": "Dive for a dense cloud and swallow it in one gulp",
+        "outcome": {
+          "text": "Your gulps are accurate and you eat fast. It costs strength, but the catch is worth it."
+        }
+      }
+    ]
+  },
+  "sv_fast": {
+    "text": "A dark shape appears in the water, quick and sure. Killer whales, heading for you. You can get away: sei whales are among the fastest baleen whales and can reach about twenty knots.",
+    "choices": [
+      {
+        "label": "Bolt at full speed",
+        "outcomes": [
+          {
+            "text": "You accelerate and leave them behind. Your heart pounds, but you are whole."
+          },
+          {
+            "text": "Speed is not enough: the orcas cut off your path and take what they came for.",
+            "die": "Killed by orcas"
+          }
+        ]
+      },
+      {
+        "label": "Dive and lie low",
+        "outcome": {
+          "text": "The orcas lose you. You exhale and carefully surface somewhere else."
+        }
+      }
+    ]
+  },
+  "sv_wander": {
+    "text": "You do not keep to familiar places. One year you feed in one area, the next you are nowhere to be found: sei whales come and go without a clear schedule. Today you feel it is time to change place.",
+    "choices": [
+      {
+        "label": "Go into unfamiliar waters",
+        "outcomes": [
+          {
+            "text": "The new place turns out rich. You stay for several weeks and gain weight."
+          },
+          {
+            "text": "The water is empty and you must return with nothing."
+          }
+        ]
+      },
+      {
+        "label": "Return to a familiar place",
+        "outcome": {
+          "text": "There is less food than before, but you know every turn."
+        }
+      }
+    ]
+  },
+  "sv_whalers": {
+    "text": "Blue and fin whales are nearly gone, and hunters have come for those that are smaller and faster. You are fast, but a harpoon gun is faster. Later, international rules will end this hunt: in the Pacific in 1975, in the Antarctic in 1979.",
+    "choices": [
+      {
+        "label": "Accelerate and flee",
+        "outcomes": [
+          {
+            "text": "You slip away from the ship and dive. Today you are lucky."
+          },
+          {
+            "text": "The ship follows you just as fast. Your strength runs out before the distance does.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Lie low and wait for the ship to pass",
+        "outcomes": [
+          {
+            "text": "The ship drifts away. You stay in place, not moving."
+          },
+          {
+            "text": "The ship turns around: you have been spotted. There is nowhere to go.",
+            "die": "Killed by whalers"
+          }
+        ]
+      }
+    ]
+  },
+  "sv_female_season": {
+    "text": "Sei whales do not keep to pods and do not gather in the same place each year. If you want a calf, you must find a male in a vast ocean.",
+    "choices": [
+      {
+        "label": "Look for a male on your usual feeding grounds",
+        "outcomes": [
+          {
+            "text": "You find one at the right time. A year later you have a calf."
+          },
+          {
+            "text": "There are no males, and the season passes in vain."
+          }
+        ]
+      },
+      {
+        "label": "Go where a strange voice is heard",
+        "outcomes": [
+          {
+            "text": "A distant voice leads you to an unfamiliar place. A male is waiting."
+          },
+          {
+            "text": "The voice fades before you arrive. The trip has tired you."
+          }
+        ]
+      }
+    ]
+  },
+  "sv_female_calf": {
+    "text": "Your calf grows fast, but cannot yet keep up. You can slow down and go with it through quiet water, or you can show how quickly a sei whale leaves danger behind.",
+    "choices": [
+      {
+        "label": "Go slowly and let it feed",
+        "outcome": {
+          "text": "The calf eats a lot and grows stronger. You spend less strength."
+        }
+      },
+      {
+        "label": "Show it a fast burst",
+        "outcomes": [
+          {
+            "text": "The calf tries to copy it and does better than you hoped."
+          },
+          {
+            "text": "The calf falls behind, and you have to go back for it."
+          }
+        ]
+      }
+    ]
+  },
+  "sv_male_chase": {
+    "text": "A voice sounds in the distance, and you head for it. Another male is trying to get there too. You are both fast, and the trip turns into a race across the open ocean.",
+    "choices": [
+      {
+        "label": "Keep up and reach the female first",
+        "outcomes": [
+          {
+            "text": "You arrive first. The female does not mind, and a year later you have offspring."
+          },
+          {
+            "text": "The other is faster. You arrive second and with nothing."
+          }
+        ]
+      },
+      {
+        "label": "Do not race: save your strength",
+        "outcome": {
+          "text": "You stay put and feed. Another time."
+        }
+      }
+    ]
+  },
+  "sv_male_alone": {
+    "text": "You have not heard kin for a long time. Sei whales are scattered across the ocean, and you may go months without meeting anyone. You start calling, and the answer comes slowly.",
+    "choices": [
+      {
+        "label": "Call longer and wait for an answer",
+        "outcomes": [
+          {
+            "text": "A distant voice answers. You swim toward it for several days and meet a kinsman."
+          },
+          {
+            "text": "Silence. You continue on alone."
+          }
+        ]
+      },
+      {
+        "label": "Do not spend strength on calling",
+        "outcome": {
+          "text": "You feed and move on. You are used to solitude."
+        }
+      }
+    ]
+  }
+}

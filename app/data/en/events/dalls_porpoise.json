@@ -1,0 +1,226 @@
+{
+  "dp_birth": {
+    "text": "You were born in cold water, and your mother carries you along without slowing. Porpoises are all around: dark, stocky, with white patches on their flanks. You get used to swimming fast.",
+    "choices": [
+      {
+        "label": "Swim in your mother’s slipstream",
+        "outcome": {
+          "text": "You barely paddle: the water carries you. By evening you doze while swimming."
+        }
+      },
+      {
+        "label": "Try swimming by yourself",
+        "outcomes": [
+          {
+            "text": "You build up speed and overtake another calf. Your mother looks on approvingly."
+          },
+          {
+            "text": "You fall behind and your mother comes back for you."
+          }
+        ]
+      }
+    ]
+  },
+  "dp_rooster": {
+    "text": "You accelerate, and your dorsal fin slices the water: a fan of spray rises behind you like a rooster’s tail. Dall’s porpoises swim at about thirty knots, and nothing in these waters is faster.",
+    "choices": [
+      {
+        "label": "Speed up for the joy of it",
+        "outcome": {
+          "text": "You race beside other porpoises, the water humming. It is the best thing you could dream up for a morning."
+        }
+      },
+      {
+        "label": "Cruise slowly and save strength",
+        "outcome": {
+          "text": "You feed calmly and are in no hurry. Your strength stays with you."
+        }
+      }
+    ]
+  },
+  "dp_bow": {
+    "text": "A ship passes above, and a wave rises before its bow. Dall’s porpoises often settle on it and ride along, spending no strength. You can join them.",
+    "choices": [
+      {
+        "label": "Catch the wave and ride",
+        "outcomes": [
+          {
+            "text": "You ride the wave with the pod. The propeller is far away and spray flies in every direction."
+          },
+          {
+            "text": "The ship suddenly speeds up and the wave breaks. You barely escape the propeller."
+          }
+        ]
+      },
+      {
+        "label": "Keep away from the ship",
+        "outcome": {
+          "text": "You feed to the side. The ship passes and the water settles."
+        }
+      }
+    ]
+  },
+  "dp_harpoon": {
+    "text": "You hear a ship over the water and feel the pod turn as one. A man stands on the bow with a harpoon. Thousands of Dall’s porpoises are taken in these waters each year: it is the largest hunt of any cetacean in the world.",
+    "choices": [
+      {
+        "label": "Dive and scatter",
+        "outcomes": [
+          {
+            "text": "The pod scatters and you stay whole. Around you it grows quieter."
+          },
+          {
+            "text": "The harpoon flies to where you surface.",
+            "die": "Killed by a hunter’s harpoon"
+          }
+        ]
+      },
+      {
+        "label": "Race the ship",
+        "outcomes": [
+          {
+            "text": "You build full speed and leave the ship behind. You are alive."
+          },
+          {
+            "text": "The ship does not fall behind. You remember nothing more.",
+            "die": "Killed by a hunter’s harpoon"
+          }
+        ]
+      }
+    ]
+  },
+  "dp_net": {
+    "text": "Thin lines stretch through the water. Fishers set nets where the fish run, and you follow the same fish. In these waters a few dozen porpoises a year are caught in nets.",
+    "choices": [
+      {
+        "label": "Steer around the nets",
+        "outcome": {
+          "text": "You lose an hour, but stay whole."
+        }
+      },
+      {
+        "label": "Feed by the nets: there is lots of fish",
+        "outcomes": [
+          {
+            "text": "There is lots of fish, and you deftly avoid the lines."
+          },
+          {
+            "text": "A line catches your fin and you cannot tear free.",
+            "die": "Tangled in a net"
+          }
+        ]
+      }
+    ]
+  },
+  "dp_orcas": {
+    "text": "You spot tall fins: killer whales hunt Dall’s porpoises. They come fast and count on surprise. You are faster than they expect, but not everyone in your pod is as quick.",
+    "choices": [
+      {
+        "label": "Dash in every direction to scatter them",
+        "outcomes": [
+          {
+            "text": "The orcas lose focus. You get away with half the pod."
+          },
+          {
+            "text": "An orca picks you and keeps pace. You are not fast enough.",
+            "die": "Killed by orcas"
+          }
+        ]
+      },
+      {
+        "label": "Slip into the fog and lie low",
+        "outcome": {
+          "text": "The orcas leave. You wait and come back."
+        }
+      }
+    ]
+  },
+  "dp_female_calf": {
+    "text": "You are ready for a calf. Dall’s porpoise males keep in pods and may approach on their own, but in fast water it is easy to lose each other.",
+    "choices": [
+      {
+        "label": "Stay in the pod and wait",
+        "outcomes": [
+          {
+            "text": "A male comes to you. A year later your calf is born."
+          },
+          {
+            "text": "The season passes in vain. But you are whole and well fed."
+          }
+        ]
+      },
+      {
+        "label": "Move away from the pod to a quiet spot",
+        "outcome": {
+          "text": "You feed in peace. Your strength grows."
+        }
+      }
+    ]
+  },
+  "dp_female_nurse": {
+    "text": "Your calf grows fast, but fast water is hard on it. You slow down so it can feed, but the pod moves ahead.",
+    "choices": [
+      {
+        "label": "Fall behind the pod and stay with the calf",
+        "outcomes": [
+          {
+            "text": "You feed in quiet. The calf grows stronger."
+          },
+          {
+            "text": "Without the pod you are uneasy, and a predator is near."
+          }
+        ]
+      },
+      {
+        "label": "Catch the pod, urging the calf on",
+        "outcome": {
+          "text": "You arrive together, though worn out."
+        }
+      }
+    ]
+  },
+  "dp_male_pod": {
+    "text": "Your pod has many males, and each wants to be near the females. You are fast, and that is your main argument.",
+    "choices": [
+      {
+        "label": "Race ahead of the pod to be noticed",
+        "outcomes": [
+          {
+            "text": "A female swims alongside you. A year later you have a calf."
+          },
+          {
+            "text": "No one notices. You are winded and left with nothing."
+          }
+        ]
+      },
+      {
+        "label": "Keep to the middle of the pod",
+        "outcome": {
+          "text": "You swim steadily and feed. The next season is still ahead."
+        }
+      }
+    ]
+  },
+  "dp_male_rivals": {
+    "text": "Another male swims level with you and will not give way. Dall’s porpoises are quick, and the contest turns into a race, then a shoving match.",
+    "choices": [
+      {
+        "label": "Shove first",
+        "outcomes": [
+          {
+            "text": "The rival backs off. You feel sturdier."
+          },
+          {
+            "text": "The rival is stronger. A scrape remains on your flank."
+          }
+        ]
+      },
+      {
+        "label": "Swim away without a fight",
+        "outcome": {
+          "text": "You save strength. The rival keeps what he had."
+        }
+      }
+    ]
+  }
+}

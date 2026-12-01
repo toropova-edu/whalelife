@@ -1,0 +1,163 @@
+{
+  "bb_birth": {
+    "text": "You were born in dark cold water above a deep slope. Your mother is large, grey, with a long beak, and other adults swim beside her. They go down for a long time, and you stay with those who keep watch.",
+    "choices": [
+      {
+        "label": "Wait near the surface",
+        "outcome": {
+          "text": "You doze and listen to your kin clicking far below."
+        }
+      },
+      {
+        "label": "Descend a few metres",
+        "outcomes": [
+          {
+            "text": "You feel the pressure and return. It is an important lesson."
+          },
+          {
+            "text": "You lose your way in the dark, and your mother’s voice finds you."
+          }
+        ]
+      }
+    ]
+  },
+  "bb_dive": {
+    "text": "Usually you dive for eleven to thirty minutes. But if prey is far off, you can stay under more than an hour: the longest dive of your kind lasted more than eighty minutes. Today you feel you can risk it.",
+    "choices": [
+      {
+        "label": "Dive for the full time",
+        "outcomes": [
+          {
+            "text": "A dense shoal of squid awaits below. You rise full and exhausted."
+          },
+          {
+            "text": "Surfacing, you feel every muscle ache."
+          }
+        ]
+      },
+      {
+        "label": "Dive for the usual time",
+        "outcome": {
+          "text": "You find a few squid. Calm and without risk."
+        }
+      }
+    ]
+  },
+  "bb_hunt": {
+    "text": "You hear the motor of a small boat above the water: people here hunt you right off shore where depth begins at once. Others wait on the beach. Some of your kind are taken every year, dozens.",
+    "choices": [
+      {
+        "label": "Dive deep and wait it out",
+        "outcomes": [
+          {
+            "text": "You stay below until the noise fades. The boat leaves with nothing."
+          },
+          {
+            "text": "You surface too soon. The boat is already waiting.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Slip away along the coast",
+        "outcomes": [
+          {
+            "text": "You go to another stretch. The boat loses you."
+          },
+          {
+            "text": "The boat follows along the coast with you. It ends quickly.",
+            "die": "Killed by whalers"
+          }
+        ]
+      }
+    ]
+  },
+  "bb_big_female": {
+    "text": "Females of your kind are larger than males, though not by much: about eleven metres. It lets you dive longer and deeper, and you often lead the pod to a rich bank.",
+    "choices": [
+      {
+        "label": "Lead the pod to the bank",
+        "outcomes": [
+          {
+            "text": "The pod eats its fill, and you feel at home."
+          },
+          {
+            "text": "The bank is empty. The pod is displeased."
+          }
+        ]
+      },
+      {
+        "label": "Feed alone and return",
+        "outcome": {
+          "text": "You eat well and return to the pod."
+        }
+      }
+    ]
+  },
+  "bb_female_calf": {
+    "text": "You live long and calve infrequently: pregnancy lasts over a year, and a calf must be raised for years. You feel your reserves allow a risk.",
+    "choices": [
+      {
+        "label": "Take the risk",
+        "outcomes": [
+          {
+            "text": "A year later a calf is born. The pod closes ranks around you."
+          },
+          {
+            "text": "The season does not work out. You simply feed."
+          }
+        ]
+      },
+      {
+        "label": "Wait a year",
+        "outcome": {
+          "text": "You feed and gather strength."
+        }
+      }
+    ]
+  },
+  "bb_male_scars": {
+    "text": "Males of your kind fight with their teeth: the small front teeth leave long white marks on the skin. You already have many scars, and other males are covered in them too. One of them stands before you again.",
+    "choices": [
+      {
+        "label": "Accept the fight",
+        "outcomes": [
+          {
+            "text": "You fight, and your kinsman retreats. New scars only add to your weight."
+          },
+          {
+            "text": "The rival is stronger. You retreat, covered in scratches."
+          }
+        ]
+      },
+      {
+        "label": "Leave without a fight",
+        "outcome": {
+          "text": "You leave, and the rival keeps what he had."
+        }
+      }
+    ]
+  },
+  "bb_male_find": {
+    "text": "The season is on. In pods of your kind males and females keep together, but to have offspring you must show yourself: with strong scars and a long dive.",
+    "choices": [
+      {
+        "label": "Show stamina with a long dive",
+        "outcomes": [
+          {
+            "text": "You return with prey, and a female chooses you. A year later you have offspring."
+          },
+          {
+            "text": "You are not noticed. You are worn out."
+          }
+        ]
+      },
+      {
+        "label": "Stay close to the pod",
+        "outcome": {
+          "text": "You feed and watch. Another time."
+        }
+      }
+    ]
+  }
+}

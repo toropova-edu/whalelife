@@ -1,0 +1,187 @@
+{
+  "bw_m_song": {
+    "text": "You sing low, at a pitch heard hundreds of kilometres away. In summer on the feeding grounds blue whale males sing at night, and before migrating south they switch to daytime. Now you feel the journey is near.",
+    "choices": [
+      {
+        "label": "Sing by day before the journey",
+        "outcomes": [
+          {
+            "text": "Your voice carries far. A female answers from afar and you travel together."
+          },
+          {
+            "text": "There is no answer. You keep singing and suddenly notice you are tired."
+          }
+        ]
+      },
+      {
+        "label": "Sing at night as before and feed by day",
+        "outcome": {
+          "text": "You gain weight. The journey can wait."
+        }
+      }
+    ]
+  },
+  "bw_m_lower": {
+    "text": "You notice your song has become lower than the elders’. It has been happening among blue whales for decades: the tone of their songs slowly sinks. You do not know why, but you are used to matching the others.",
+    "choices": [
+      {
+        "label": "Match the pod",
+        "outcome": {
+          "text": "You are heard and understood. You feel part of the common chorus."
+        }
+      },
+      {
+        "label": "Sing the old way",
+        "outcomes": [
+          {
+            "text": "Your voice sounds strange, but is remembered."
+          },
+          {
+            "text": "No one hears you: your voice is too high for this water."
+          }
+        ]
+      }
+    ]
+  },
+  "fw_m_song": {
+    "text": "You emit low pulses audible underwater for many kilometres. Only fin whale males sing, and it is thought to be a breeding display. You feel your voice matters.",
+    "choices": [
+      {
+        "label": "Sing without stopping",
+        "outcomes": [
+          {
+            "text": "A female answers. You swim to her for several days, and a year later you have offspring."
+          },
+          {
+            "text": "No one answers. You are worn out but go on."
+          }
+        ]
+      },
+      {
+        "label": "Save strength and feed",
+        "outcome": {
+          "text": "You feed and put the song off for later."
+        }
+      }
+    ]
+  },
+  "fw_m_chase": {
+    "text": "Fin whales are called the greyhounds of the sea: you are among the fastest of whales. Another male swims level with you, and you both reach for a female. Speed grows and spray hits your back.",
+    "choices": [
+      {
+        "label": "Surge ahead",
+        "outcomes": [
+          {
+            "text": "You arrive first and the female accepts you. A year later you have offspring."
+          },
+          {
+            "text": "The rival is faster. You are left behind."
+          }
+        ]
+      },
+      {
+        "label": "Keep a steady pace",
+        "outcome": {
+          "text": "You save strength. The female leaves with another, but you are intact."
+        }
+      }
+    ]
+  },
+  "bh_m_song": {
+    "text": "In winter in dark water not one voice sounds but hundreds: bowhead males sing from October to April. Recordings have caught a hundred and eighty-four different songs. You begin yours.",
+    "choices": [
+      {
+        "label": "Invent a new song",
+        "outcomes": [
+          {
+            "text": "Your song is unusual. A female listens, and a year later you have offspring."
+          },
+          {
+            "text": "No one hears the song. You try again."
+          }
+        ]
+      },
+      {
+        "label": "Sing a known song",
+        "outcome": {
+          "text": "You are recognised and accepted. All as usual."
+        }
+      }
+    ]
+  },
+  "bh_m_midwinter": {
+    "text": "In December and January, at the height of the season, songs are at their most varied. In the dark and ice you hear dozens of voices around you and try to tell your own from strangers. Someone sings very close.",
+    "choices": [
+      {
+        "label": "Swim up to the neighbour and answer",
+        "outcomes": [
+          {
+            "text": "You sing a duet, and several males join in. The winter passes cheerfully."
+          },
+          {
+            "text": "The neighbour falls silent and leaves. You stay in the quiet."
+          }
+        ]
+      },
+      {
+        "label": "Stay apart and listen",
+        "outcome": {
+          "text": "You listen and learn new motifs."
+        }
+      }
+    ]
+  },
+  "rw_m_group": {
+    "text": "Several males have gathered around one female. They ram each other, slap tails, and sometimes wound. You must decide how to act: like other right whales you have the largest testes of any animal, and the struggle can be fought in different ways.",
+    "choices": [
+      {
+        "label": "Push into the thick of it",
+        "outcomes": [
+          {
+            "text": "You take blows but stay beside the female. A year later you have offspring."
+          },
+          {
+            "text": "You are pushed out. You leave battered."
+          }
+        ]
+      },
+      {
+        "label": "Wait at the edge of the group",
+        "outcomes": [
+          {
+            "text": "You wait for the others to tire and come last."
+          },
+          {
+            "text": "The female leaves with another. You keep your strength."
+          }
+        ]
+      }
+    ]
+  },
+  "rw_m_rare": {
+    "text": "There are very few of you left, and fewer males still. You hear a distant call and try to work out whose it is. The road through waters where ships run is dangerous.",
+    "choices": [
+      {
+        "label": "Go to the call through shipping waters",
+        "outcomes": [
+          {
+            "text": "You find a female. A year later you have offspring."
+          },
+          {
+            "text": "A ship passes too close. You take a propeller strike."
+          },
+          {
+            "text": "A ship comes straight at you. You do not hear it.",
+            "die": "Collision with a ship"
+          }
+        ]
+      },
+      {
+        "label": "Stay in quiet waters and wait",
+        "outcome": {
+          "text": "You feed and wait. The call does not repeat."
+        }
+      }
+    ]
+  }
+}

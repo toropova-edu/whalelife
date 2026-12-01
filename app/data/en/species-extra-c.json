@@ -1,0 +1,62 @@
+{
+  "spinner": {
+    "name": "Spinner dolphin",
+    "regions": {
+      "hawaii": {
+        "name": "Hawaiʻi",
+        "desc": "Quiet bays where dolphins rest by day and open ocean where they hunt by night."
+      },
+      "etp": {
+        "name": "Eastern tropical Pacific",
+        "desc": "Warm open water where dolphins travel with tuna."
+      }
+    }
+  },
+  "false_killer": {
+    "name": "False killer whale",
+    "regions": {
+      "hawaii": {
+        "name": "Hawaiʻi",
+        "desc": "Open water off the islands where longline boats set out."
+      },
+      "pacific": {
+        "name": "Open Pacific",
+        "desc": "Endless blue water with tuna shoals and tuna boats."
+      }
+    }
+  },
+  "dusky": {
+    "name": "Dusky dolphin",
+    "regions": {
+      "kaikoura": {
+        "name": "Kaikōura, New Zealand",
+        "desc": "A deep canyon right off the coast and nocturnal shoals."
+      },
+      "patagonia": {
+        "name": "Patagonia: Golfo Nuevo and San José",
+        "desc": "Shallow gulfs where anchovies are hunted by day."
+      },
+      "peru": {
+        "name": "Peru and Chile",
+        "desc": "A cold current rich in fish, and fishing boats."
+      }
+    }
+  },
+  "bairds_beaked": {
+    "name": "Baird’s beaked whale",
+    "regions": {
+      "japan": {
+        "name": "Pacific coast of Japan",
+        "desc": "Deep water close to shore and small ports."
+      },
+      "california": {
+        "name": "California",
+        "desc": "Deep canyons along the continental slope."
+      },
+      "bering": {
+        "name": "Bering Sea",
+        "desc": "Cold deep water with ice to the north."
+      }
+    }
+  }
+}

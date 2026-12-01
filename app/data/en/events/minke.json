@@ -1,0 +1,181 @@
+{
+  "mk_birth": {
+    "text": "You were born in cold water, and your mother keeps you close. You are small, quick and curious: anything that moves above the water draws you in.",
+    "choices": [
+      {
+        "label": "Surface and see what is above",
+        "outcome": {
+          "text": "Something large and noisy floats above. You stare at it until your mother calls you back."
+        }
+      },
+      {
+        "label": "Do not stray from your mother",
+        "outcome": {
+          "text": "You drink milk and listen to her steady breathing. It is enough."
+        }
+      }
+    ]
+  },
+  "mk_ice_edge": {
+    "text": "You feed at the ice edge. Observations show that minke whales are mostly found here: there is lots of krill at the ice, and few whales in open water. The ice shifts and the leads close.",
+    "choices": [
+      {
+        "label": "Go deeper into the pack for food",
+        "outcomes": [
+          {
+            "text": "Krill is dense and the leads are still open. You eat your fill and carefully work your way back."
+          },
+          {
+            "text": "The ice closes faster than you expected. You find a crack, but it is a long swim.",
+            "die": "Trapped under the ice"
+          }
+        ]
+      },
+      {
+        "label": "Feed right at the edge",
+        "outcome": {
+          "text": "There is less food, but open water is near. You return without adventure."
+        }
+      }
+    ]
+  },
+  "mk_curious": {
+    "text": "A boat stops nearby. People look at you, and you look at them. You could come closer: minke whales are curious and often approach vessels. The boat is small and the engine is off.",
+    "choices": [
+      {
+        "label": "Swim up and circle the boat",
+        "outcomes": [
+          {
+            "text": "You circle the boat until the people start laughing. Then you dive and leave. You will remember this encounter."
+          },
+          {
+            "text": "The engine suddenly starts. You startle and dive, but nothing comes of it."
+          }
+        ]
+      },
+      {
+        "label": "Keep your distance",
+        "outcome": {
+          "text": "You watch from afar and move on. Curiosity can wait."
+        }
+      }
+    ]
+  },
+  "mk_whaling": {
+    "text": "Large whales have become scarce, and the hunt has turned to those that remain. You are smaller prey, but you are now counted too. Above the water you hear a ship with a harpoon gun.",
+    "choices": [
+      {
+        "label": "Dive and head for the ice edge",
+        "outcomes": [
+          {
+            "text": "You leave quickly and keep away from the ship. This hunt does not take you yet."
+          },
+          {
+            "text": "The ship moves faster than you. The harpoon flies without a sound.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Hold still and listen",
+        "outcomes": [
+          {
+            "text": "The ship passes to the side. You breathe more quietly and wait."
+          },
+          {
+            "text": "The ship changes course and comes toward you. You notice too late.",
+            "die": "Killed by whalers"
+          }
+        ]
+      }
+    ]
+  },
+  "mk_female_year": {
+    "text": "Minke whales calve almost every year: pregnancy lasts about ten months. But feeding and calving at the same time is hard, and you sense your reserves may not be enough.",
+    "choices": [
+      {
+        "label": "Carry a calf this year",
+        "outcomes": [
+          {
+            "text": "A year later your calf is born. You are rather worn down."
+          },
+          {
+            "text": "The season does not work out, and you simply feed."
+          }
+        ]
+      },
+      {
+        "label": "Rest and feed up",
+        "outcome": {
+          "text": "You gain weight and rest. Next year will be easier."
+        }
+      }
+    ]
+  },
+  "mk_female_dive": {
+    "text": "Your calf is still weak, and you try not to dive deep. But there is little fish in the shallows, and the shoal is farther than you are used to swimming.",
+    "choices": [
+      {
+        "label": "Leave the calf by shore and fetch fish",
+        "outcomes": [
+          {
+            "text": "You are back quickly with a full belly. The calf waits where you left it."
+          },
+          {
+            "text": "While you are away, a predator finds the calf. You return too late."
+          }
+        ]
+      },
+      {
+        "label": "Take it along, weak as it is",
+        "outcome": {
+          "text": "You swim slowly and the food is modest. But you are together."
+        }
+      }
+    ]
+  },
+  "mk_male_ice": {
+    "text": "The season has come, and you feel it is time to find a female. Minke whales are spread over vast waters, and you navigate by sound and scent.",
+    "choices": [
+      {
+        "label": "Follow a distant sound",
+        "outcomes": [
+          {
+            "text": "You find a female and stay near her for several weeks. A year later you have a calf."
+          },
+          {
+            "text": "The sound turns out to be someone else’s, and you lose a lot of time."
+          }
+        ]
+      },
+      {
+        "label": "Stay on your feeding ground",
+        "outcome": {
+          "text": "You feed, gain weight and wait for next season."
+        }
+      }
+    ]
+  },
+  "mk_male_race": {
+    "text": "Another male of your size passes close. You swim almost level, then pick up speed. It is not a fight, but each of you tries not to give way. Speed rises, spray flying from fins.",
+    "choices": [
+      {
+        "label": "Do not give way",
+        "outcomes": [
+          {
+            "text": "You come in first. The other falls back, and you feel more confident."
+          },
+          {
+            "text": "Your strength runs out sooner than you thought. You stop and breathe hard."
+          }
+        ]
+      },
+      {
+        "label": "Fall back and swim at your own pace",
+        "outcome": {
+          "text": "You save strength and swim steadily. The race ended without you."
+        }
+      }
+    ]
+  }
+}

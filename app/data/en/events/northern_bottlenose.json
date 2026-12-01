@@ -1,0 +1,212 @@
+{
+  "nb_birth": {
+    "text": "You were born in dark cold water above a deep canyon. Your mother dives deep and long, and you wait for her near the surface for now. Other calves are nearby: you are not alone.",
+    "choices": [
+      {
+        "label": "Wait near the surface with the others",
+        "outcome": {
+          "text": "You doze among your peers. Time drags slowly."
+        }
+      },
+      {
+        "label": "Go down a few metres after your mother",
+        "outcomes": [
+          {
+            "text": "You feel the pressure and turn back. You will remember the feeling."
+          },
+          {
+            "text": "You lose your way in the dark water. Your mother finds you by your voice."
+          }
+        ]
+      }
+    ]
+  },
+  "nb_curious": {
+    "text": "A ship sits above, its engine silent. You swim up and circle it: northern bottlenose whales are the most curious of whales and often approach stationary ships. It once made them easy to hunt.",
+    "choices": [
+      {
+        "label": "Swim right up and take a look",
+        "outcomes": [
+          {
+            "text": "You circle the ship, and people look down from the deck. Then you leave, content."
+          },
+          {
+            "text": "The engine suddenly roars. You startle and dive."
+          }
+        ]
+      },
+      {
+        "label": "Keep your distance",
+        "outcome": {
+          "text": "You watch from afar and go your way."
+        }
+      }
+    ]
+  },
+  "nb_whalers": {
+    "text": "The ship stands, engine silent, and you, as always, come closer. Hunters are on board: the fat in your head is almost as good as a sperm whale’s, and many countries have hunted you since the middle of the nineteenth century.",
+    "choices": [
+      {
+        "label": "Come up as usual",
+        "outcomes": [
+          {
+            "text": "The ship turns out to be peaceful. You are whole."
+          },
+          {
+            "text": "A harpoon flies from the deck. You realize too late.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Dive without approaching",
+        "outcomes": [
+          {
+            "text": "You go deep. Curiosity did not cost your life today."
+          },
+          {
+            "text": "The ship spots your fin. You get away, but spend all your strength."
+          }
+        ]
+      }
+    ]
+  },
+  "nb_gully": {
+    "text": "A hunting ship stands at the mouth of the Gully canyon. In the sixties nearly ninety bottlenose whales were taken here. You stay by the familiar edge: there is plenty of food and you live here all year round.",
+    "choices": [
+      {
+        "label": "Go deep into the canyon",
+        "outcomes": [
+          {
+            "text": "The ship cannot reach you in the canyon. You feed in the dark."
+          },
+          {
+            "text": "Feeding deep is tiring, and you come out without prey."
+          }
+        ]
+      },
+      {
+        "label": "Stay at the edge",
+        "outcomes": [
+          {
+            "text": "The ship passes. You are lucky."
+          },
+          {
+            "text": "The ship turns. It happens too fast.",
+            "die": "Killed by whalers"
+          }
+        ]
+      }
+    ]
+  },
+  "nb_dive": {
+    "text": "You dive for squid, and the water darkens, then blackens. A bottlenose whale can dive deeper than a kilometre and stay down more than an hour. Pressure rises, and the prey is still below.",
+    "choices": [
+      {
+        "label": "Go deeper still",
+        "outcomes": [
+          {
+            "text": "There is a big shoal of squid below. You eat until your breath reminds you."
+          },
+          {
+            "text": "Rising, you feel your whole body ache."
+          }
+        ]
+      },
+      {
+        "label": "Stop at your usual depth",
+        "outcome": {
+          "text": "There is less food, but you return without pain."
+        }
+      }
+    ]
+  },
+  "nb_female_pod": {
+    "text": "A group of females and young keeps together while males roam alone. Here, among your own, you can carry a calf, but you will need to dive a lot for two.",
+    "choices": [
+      {
+        "label": "Go ahead and carry a calf",
+        "outcomes": [
+          {
+            "text": "A year later your calf is born. The pod helps as it can."
+          },
+          {
+            "text": "The season passes in vain, but you are whole."
+          }
+        ]
+      },
+      {
+        "label": "Wait a year",
+        "outcome": {
+          "text": "You feed and gain weight."
+        }
+      }
+    ]
+  },
+  "nb_female_wait": {
+    "text": "You go on a long dive, and your calf waits near the surface with the other young. You are gone more than an hour, and you think of what is left up above.",
+    "choices": [
+      {
+        "label": "Come back early",
+        "outcome": {
+          "text": "You rise earlier than you wished and have barely eaten. The calf is glad."
+        }
+      },
+      {
+        "label": "Dive for the full time",
+        "outcomes": [
+          {
+            "text": "The prey is rich and you return well fed. The calf waited under watch."
+          },
+          {
+            "text": "You surface and the calf is not there. You find it by its voice, frightened."
+          }
+        ]
+      }
+    ]
+  },
+  "nb_male_alone": {
+    "text": "Bottlenose males roam apart from the female groups. You swim alone, dive alone, and meet other males only now and then. Today a voice sounds in the distance.",
+    "choices": [
+      {
+        "label": "Go toward the voice",
+        "outcomes": [
+          {
+            "text": "You find a group. You feed with it for several days."
+          },
+          {
+            "text": "The voice turns out to be an echo. You continue alone."
+          }
+        ]
+      },
+      {
+        "label": "Continue on your way",
+        "outcome": {
+          "text": "You feed and go on. Solitude suits you."
+        }
+      }
+    ]
+  },
+  "nb_male_find": {
+    "text": "The season is on, and you look for a group of females. You have found a trace: quiet clicks from great depth. You will have to dive to reach them, and other males are heading there too.",
+    "choices": [
+      {
+        "label": "Dive deep after them",
+        "outcomes": [
+          {
+            "text": "You find the group. A female accepts you. A year later you have offspring."
+          },
+          {
+            "text": "Other males are already there. You return with nothing."
+          }
+        ]
+      },
+      {
+        "label": "Wait for kin at the surface",
+        "outcome": {
+          "text": "You wait and feed. Time passes."
+        }
+      }
+    ]
+  }
+}

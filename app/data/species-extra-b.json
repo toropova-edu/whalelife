@@ -1,0 +1,213 @@
+[
+  {
+    "id": "ganges_dolphin",
+    "name": "Гангский дельфин",
+    "latin": "Platanista gangetica",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        20,
+        30
+      ]
+    },
+    "maturity": {
+      "any": 8
+    },
+    "tags": [
+      "toothed",
+      "river",
+      "small",
+      "rare",
+      "shy"
+    ],
+    "riskScale": 0.8,
+    "regions": [
+      {
+        "id": "ganges",
+        "name": "Ганг",
+        "weight": 4,
+        "desc": "Мутная широкая река, плотины и шум судов.",
+        "tags": [
+          "freshwater"
+        ],
+        "biome": "muddy_river"
+      },
+      {
+        "id": "brahmaputra",
+        "name": "Брахмапутра",
+        "weight": 2,
+        "desc": "Быстрая река с песчаными отмелями и рыбацкими деревнями.",
+        "tags": [
+          "freshwater"
+        ],
+        "biome": "muddy_river"
+      }
+    ]
+  },
+  {
+    "id": "irrawaddy",
+    "name": "Иравадийский дельфин",
+    "latin": "Orcaella brevirostris",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        25,
+        30
+      ]
+    },
+    "maturity": {
+      "any": 7
+    },
+    "tags": [
+      "toothed",
+      "coastal",
+      "river",
+      "social",
+      "clever"
+    ],
+    "riskScale": 0.7,
+    "regions": [
+      {
+        "id": "ayeyarwady",
+        "name": "Иравади, Мьянма",
+        "weight": 3,
+        "desc": "Мутная река, где дельфины и рыбаки ловят рыбу вместе.",
+        "tags": [
+          "freshwater"
+        ],
+        "biome": "muddy_river"
+      },
+      {
+        "id": "mekong",
+        "name": "Меконг",
+        "weight": 2,
+        "desc": "Глубокие омуты, куда дельфины приходят на сезон низкой воды.",
+        "tags": [
+          "freshwater"
+        ],
+        "biome": "muddy_river"
+      },
+      {
+        "id": "mahakam",
+        "name": "Махакам, Борнео",
+        "weight": 1,
+        "desc": "Тропическая река среди леса и мелких озёр.",
+        "tags": [
+          "freshwater"
+        ],
+        "biome": "flooded_river"
+      }
+    ]
+  },
+  {
+    "id": "hectors",
+    "name": "Дельфин Гектора",
+    "latin": "Cephalorhynchus hectori",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        18,
+        22
+      ]
+    },
+    "maturity": {
+      "any": 6
+    },
+    "tags": [
+      "toothed",
+      "dolphin",
+      "coastal",
+      "small",
+      "rare"
+    ],
+    "riskScale": 0.8,
+    "regions": [
+      {
+        "id": "south_island",
+        "name": "Южный остров, Новая Зеландия",
+        "weight": 4,
+        "desc": "Мелкие бухты у Банкс-Пенинсулы, прибой и рыбацкие лодки.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "kelp_coast"
+      },
+      {
+        "id": "north_island",
+        "name": "Северный остров (дельфин Мауи)",
+        "weight": 1,
+        "desc": "Узкая полоса мелководья у западного берега: осталось около полусотни дельфинов.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "kelp_coast"
+      }
+    ]
+  },
+  {
+    "id": "northern_bottlenose",
+    "name": "Северный бутылконос",
+    "latin": "Hyperoodon ampullatus",
+    "sexes": [
+      "female",
+      "male"
+    ],
+    "lifespan": {
+      "any": [
+        30,
+        37
+      ]
+    },
+    "maturity": {
+      "any": 10
+    },
+    "tags": [
+      "toothed",
+      "deep",
+      "squid",
+      "social"
+    ],
+    "riskScale": 0.6,
+    "regions": [
+      {
+        "id": "gully",
+        "name": "Каньон Гулли, Новая Шотландия",
+        "weight": 3,
+        "desc": "Глубокая подводная долина у края шельфа.",
+        "tags": [
+          "temperate"
+        ],
+        "biome": "cold_atlantic"
+      },
+      {
+        "id": "davis",
+        "name": "Пролив Дейвиса и Лабрадор",
+        "weight": 2,
+        "desc": "Холодные глубокие воды у льда.",
+        "tags": [
+          "arctic"
+        ],
+        "biome": "polar_ice"
+      },
+      {
+        "id": "norway",
+        "name": "Норвежское море и Фареры",
+        "weight": 2,
+        "desc": "Глубокие впадины у фьордов и островов.",
+        "tags": [
+          "arctic"
+        ],
+        "biome": "fjord"
+      }
+    ]
+  }
+]

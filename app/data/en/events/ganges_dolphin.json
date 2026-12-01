@@ -1,0 +1,213 @@
+{
+  "gd_birth": {
+    "text": "You were born in muddy water where sunlight does not reach the bottom. You hardly need eyes: your mother teaches you to listen to the echoes of your clicks, and the river gradually becomes a sound map.",
+    "choices": [
+      {
+        "label": "Click without stopping and listen",
+        "outcome": {
+          "text": "Echoes come back from the bank, a boat, a sandbar. You feel where you are."
+        }
+      },
+      {
+        "label": "Stay by your mother’s side",
+        "outcome": {
+          "text": "You swim alongside, and your mother nudges you left, then right. The river is still too big."
+        }
+      }
+    ]
+  },
+  "gd_side": {
+    "text": "You swim on your side, one flipper scraping the bottom. It makes it easier to feel for prey in the silt: fish and shrimp. The water is murky and you see almost nothing, but you hear everything.",
+    "choices": [
+      {
+        "label": "Follow the bottom and click",
+        "outcomes": [
+          {
+            "text": "You find fish in the silt. A small catch, but a reliable one."
+          },
+          {
+            "text": "The bottom is cut with snags and you strike a trunk. It hurts."
+          }
+        ]
+      },
+      {
+        "label": "Move to mid-stream",
+        "outcome": {
+          "text": "The current carries you and you spend little strength. There is less food, but it is calmer."
+        }
+      }
+    ]
+  },
+  "gd_farakka": {
+    "text": "You swim upstream, and suddenly the echo comes back too quick and flat. A wall lies ahead: the Farakka barrage has closed the channel and split the river in two. There is no way on.",
+    "choices": [
+      {
+        "label": "Look for a way around along the bank",
+        "outcome": {
+          "text": "There is no way around. You lose many days and remain on this side."
+        }
+      },
+      {
+        "label": "Return downstream",
+        "outcome": {
+          "text": "You swim back and find a familiar pool. You no longer know the distance to kin on the other side."
+        }
+      }
+    ]
+  },
+  "gd_net": {
+    "text": "A thin net lies on the bottom: fishers set it across the current. You hear it poorly; the line barely reflects sound. Many dolphins in these rivers die in fishing gear.",
+    "choices": [
+      {
+        "label": "Steer clear of the spot",
+        "outcome": {
+          "text": "You lose some fish but stay whole."
+        }
+      },
+      {
+        "label": "Feed by the net: there are shoals",
+        "outcomes": [
+          {
+            "text": "There is lots of fish and you deftly avoid the lines."
+          },
+          {
+            "text": "A line catches your beak and you cannot tear free.",
+            "die": "Tangled in a net"
+          }
+        ]
+      }
+    ]
+  },
+  "gd_noise": {
+    "text": "Ships ply the river, and their motors drown out your clicks: you hear echoes worse and lose your bearings. Dredgers deepen the channel, and the bottom changes before your eyes.",
+    "choices": [
+      {
+        "label": "Move into a side channel",
+        "outcomes": [
+          {
+            "text": "The channel is quiet and you hear the bottom again. There is less food, but it is calmer."
+          },
+          {
+            "text": "The channel shoals and you barely get back out."
+          }
+        ]
+      },
+      {
+        "label": "Stay in the main channel and bear the noise",
+        "outcome": {
+          "text": "You lose your bearings and the stress wears you down."
+        }
+      }
+    ]
+  },
+  "gd_sanctuary": {
+    "text": "On the river stretch between Sultanganj and Kahalgaon the water is quieter: fishing has been banned and a sanctuary set up. But dredgers come even here.",
+    "choices": [
+      {
+        "label": "Stay in the sanctuary and feed",
+        "outcomes": [
+          {
+            "text": "There is plenty of fish and few boats. You feed and build up strength."
+          },
+          {
+            "text": "A dredger starts work nearby and you leave."
+          }
+        ]
+      },
+      {
+        "label": "Leave the sanctuary and look for quieter places",
+        "outcome": {
+          "text": "You find a pool without ships, but also without protection."
+        }
+      }
+    ]
+  },
+  "gd_female_calf": {
+    "text": "The river is low and kin are few. If you want a calf, you must find a male in this long river, and dams make the distances even greater.",
+    "choices": [
+      {
+        "label": "Go upstream",
+        "outcomes": [
+          {
+            "text": "You find a male by a pool. A year later your calf is born."
+          },
+          {
+            "text": "The pools are empty and you return with nothing."
+          }
+        ]
+      },
+      {
+        "label": "Wait in a familiar pool",
+        "outcome": {
+          "text": "You feed and wait. The season passes."
+        }
+      }
+    ]
+  },
+  "gd_female_pool": {
+    "text": "Your calf struggles in fast water. A quiet pool is near, but boats use it. A deeper, quieter one lies farther on, a long way off.",
+    "choices": [
+      {
+        "label": "Go to the far pool",
+        "outcomes": [
+          {
+            "text": "The road is hard, but the calf grows stronger in still water."
+          },
+          {
+            "text": "Shallows and nets lie on the way. You barely get through."
+          }
+        ]
+      },
+      {
+        "label": "Stay in the near pool",
+        "outcome": {
+          "text": "You flinch at every motor, but nothing goes wrong."
+        }
+      }
+    ]
+  },
+  "gd_male_pool": {
+    "text": "The season is on, and you travel the river in search of a female. Echoes tell you where other dolphins are, but long stretches of empty water lie between them.",
+    "choices": [
+      {
+        "label": "Follow a faint click",
+        "outcomes": [
+          {
+            "text": "The click leads you to a female. A year later you have offspring."
+          },
+          {
+            "text": "The click turns out to be the echo of your own. You lose a week."
+          }
+        ]
+      },
+      {
+        "label": "Stay in your pool",
+        "outcome": {
+          "text": "You feed and gain weight. The season will pass."
+        }
+      }
+    ]
+  },
+  "gd_male_rival": {
+    "text": "Another male appears in your pool. He keeps near a female, and you hear his clicks only metres away. The river is narrow and room is scarce.",
+    "choices": [
+      {
+        "label": "Come closer and show yourself",
+        "outcomes": [
+          {
+            "text": "The rival yields and leaves downstream."
+          },
+          {
+            "text": "The rival answers with a blow. You retreat with a scrape on your flank."
+          }
+        ]
+      },
+      {
+        "label": "Move to another pool",
+        "outcome": {
+          "text": "You feed in quiet. Free pools are fewer every year."
+        }
+      }
+    ]
+  }
+}

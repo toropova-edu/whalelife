@@ -20,7 +20,8 @@ async function getJsonOptional(url) {
 
 export async function loadContent(lang = 'ru') {
   const manifest = await getJson('data/manifest.json');
-  const [speciesList, eras] = await Promise.all([getJson(manifest.species), getJson(manifest.eras)]);
+  const [baseSpecies, eras, extraSpecies] = await Promise.all([getJson(manifest.species), getJson(manifest.eras), Promise.all((manifest.speciesExtra ?? []).map(getJson))]);
+  const speciesList = [...baseSpecies, ...extraSpecies.flat()];
   const tr = lang === 'ru' ? null : await loadTranslations(lang, manifest);
   const opt = (path, fallback) => (path ? getJson(path) : Promise.resolve(fallback));
   const [meters, patches, namesData, ocean, epitaphs, achievements] = await Promise.all([
@@ -60,7 +61,9 @@ export async function loadContent(lang = 'ru') {
 async function loadTranslations(lang, manifest) {
   const get = (name) => getJsonOptional(`data/${lang}/${name}.json`);
   const [species, eras, epitaphs, achievements, ocean, names] = await Promise.all(['species', 'eras', 'epitaphs', 'achievements', 'ocean', 'names'].map(get));
-  return { species, eras, epitaphs, achievements, ocean, names };
+  // переводы дополнительных видов лежат рядом: data/<язык>/species-extra-*.json
+  const extras = await Promise.all((manifest.speciesExtra ?? []).map((f) => get(f.split('/').pop().replace('.json', ''))));
+  return { species: Object.assign({}, species, ...extras), eras, epitaphs, achievements, ocean, names };
 }
 
 export function applyTranslations({ speciesList, eras, epitaphs, achievements, ocean }, tr) {

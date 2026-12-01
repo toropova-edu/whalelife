@@ -1,0 +1,224 @@
+{
+  "ir_birth": {
+    "text": "You were born in warm muddy water. You have a rounded forehead and a short snout, like a soft smile. Your mother keeps you near the surface, and boats lie on the bank.",
+    "choices": [
+      {
+        "label": "Inspect the boats from the water",
+        "outcome": {
+          "text": "A person in a boat looks at you. You do not look away for a long time."
+        }
+      },
+      {
+        "label": "Do not leave your mother",
+        "outcome": {
+          "text": "You drink milk and doze in warm water. Boats sway to the side."
+        }
+      }
+    ]
+  },
+  "ir_cooperate": {
+    "text": "A fisher stands in a boat and raps the oar against the side. You know this call: dolphins here drive fish into the nets of people. You slap your tail on the water and go to the boat, and the shoal goes toward the bank.",
+    "choices": [
+      {
+        "label": "Drive the shoal to the boat and wait for the signal",
+        "outcomes": [
+          {
+            "text": "The fisher throws the net, and you catch the fish that escape it. You both come out ahead."
+          },
+          {
+            "text": "The net falls wide and the shoal gets away. The day is wasted."
+          }
+        ]
+      },
+      {
+        "label": "Ignore the call",
+        "outcome": {
+          "text": "You feed to the side. The fisher watches you go."
+        }
+      }
+    ]
+  },
+  "ir_spit": {
+    "text": "You rise to the surface and shoot a stream of water from your mouth. It packs small fish into a tight ball that is easier to catch. Perhaps dolphins talk to each other this way too.",
+    "choices": [
+      {
+        "label": "Round up the fish and catch them",
+        "outcomes": [
+          {
+            "text": "The fish gather in a tight ball. You eat without hurry."
+          },
+          {
+            "text": "The fish scatter in all directions. You must wait for another shoal."
+          }
+        ]
+      },
+      {
+        "label": "Call others and hunt together",
+        "outcome": {
+          "text": "A few dolphins answer. Together you drive the fish and share the catch."
+        }
+      }
+    ]
+  },
+  "ir_gillnet": {
+    "text": "Floats stand above the muddy water: nets stretch across the current. For Irrawaddy dolphins, tangling in small gillnets is the greatest danger. The fish are dense by the nets.",
+    "choices": [
+      {
+        "label": "Keep away from the floats",
+        "outcome": {
+          "text": "You lose some fish but stay whole."
+        }
+      },
+      {
+        "label": "Feed by the nets",
+        "outcomes": [
+          {
+            "text": "You carefully catch fish along the lines and leave well fed."
+          },
+          {
+            "text": "A line grips your tail. You thrash, but it holds fast.",
+            "die": "Tangled in a net"
+          }
+        ]
+      }
+    ]
+  },
+  "ir_protected": {
+    "text": "On a stretch of river about seventy kilometres long fishers are not allowed to set nets. This law has protected you since 1994. But every year fewer dolphins remain in the river.",
+    "choices": [
+      {
+        "label": "Stay in the protected stretch",
+        "outcomes": [
+          {
+            "text": "It is quieter here. You feed and meet other dolphins."
+          },
+          {
+            "text": "There is less fish on the stretch than you need."
+          }
+        ]
+      },
+      {
+        "label": "Go past the boundary for fish",
+        "outcomes": [
+          {
+            "text": "There is more fish past the boundary, but nets stand there. You go carefully."
+          },
+          {
+            "text": "There is a net past the boundary. You notice it too late.",
+            "die": "Tangled in a net"
+          }
+        ]
+      }
+    ]
+  },
+  "ir_mekong": {
+    "text": "In the dry season you come to a deep pool. The few that remain gather here: about a hundred dolphins in the whole river. You hear familiar voices and notice that there are fewer.",
+    "choices": [
+      {
+        "label": "Call to your kin",
+        "outcomes": [
+          {
+            "text": "A few voices answer. You stay close until the end of the season."
+          },
+          {
+            "text": "No answer. The pool is strangely quiet."
+          }
+        ]
+      },
+      {
+        "label": "Feed and do not think about it",
+        "outcome": {
+          "text": "You eat your fill. The worry stays with you."
+        }
+      }
+    ]
+  },
+  "ir_female_calf": {
+    "text": "You are ready for a calf, but dolphins in the river are few. A male may be far off, and in muddy water it is easy to miss each other.",
+    "choices": [
+      {
+        "label": "Follow a call along the river",
+        "outcomes": [
+          {
+            "text": "You find a male. A year later your calf is born."
+          },
+          {
+            "text": "The call turns out to be someone else’s. You return with no result."
+          }
+        ]
+      },
+      {
+        "label": "Wait where you are",
+        "outcome": {
+          "text": "You feed and wait. The season passes."
+        }
+      }
+    ]
+  },
+  "ir_female_net": {
+    "text": "Your calf wants to swim to the boats, where the fishers and shoals are. You know nets may be near, and it cannot yet tell lines from water.",
+    "choices": [
+      {
+        "label": "Keep it away from the boats",
+        "outcome": {
+          "text": "The calf is displeased, but you stay beside it and feed to the side."
+        }
+      },
+      {
+        "label": "Go together and show where it is safe",
+        "outcomes": [
+          {
+            "text": "You go slowly and show every line. The calf remembers."
+          },
+          {
+            "text": "The calf darts forward and snags a line. You manage to pull it free, but it is frightened."
+          }
+        ]
+      }
+    ]
+  },
+  "ir_male_boat": {
+    "text": "You spot a female by a boat. Several dolphins have gathered around it, and each wants to show off: leaping, slapping tails, tossing fish.",
+    "choices": [
+      {
+        "label": "Bring fish and show off",
+        "outcomes": [
+          {
+            "text": "The female accepts the fish and you stay beside her. A year later you have offspring."
+          },
+          {
+            "text": "Another male proves quicker. You leave with nothing."
+          }
+        ]
+      },
+      {
+        "label": "Stay out of it",
+        "outcome": {
+          "text": "You feed to the side. There are too many dolphins by the boat."
+        }
+      }
+    ]
+  },
+  "ir_male_pool": {
+    "text": "You swim the river alone. In recent years you meet empty pools more and more often. Kin are thinning out, and you are not sure you will find them.",
+    "choices": [
+      {
+        "label": "Search farther downstream",
+        "outcomes": [
+          {
+            "text": "In a far pool you find a small group and stay with it."
+          },
+          {
+            "text": "The pools are empty. You return to your own and stay alone."
+          }
+        ]
+      },
+      {
+        "label": "Stay and call",
+        "outcome": {
+          "text": "You call for days. Only the echo answers."
+        }
+      }
+    ]
+  }
+}
