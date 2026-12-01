@@ -124,5 +124,16 @@
   "summary/card/spinner": "assets/summary/card.png",
   "summary/card/false_killer": "assets/summary/card.png",
   "summary/card/dusky": "assets/summary/card.png",
-  "summary/card/bairds_beaked": "assets/summary/card.png"
+  "summary/card/bairds_beaked": "assets/summary/card.png",
+  "species/hectors/portrait": "assets/species/hectors_portrait.png",
+  "species/minke/portrait": "assets/species/minke_portrait.png",
+  "species/spinner/portrait": "assets/species/spinner_portrait.png",
+  "species/southern_right/portrait": "assets/species/southern_right_portrait.png",
+  "species/irrawaddy/portrait": "assets/species/irrawaddy_portrait.png",
+  "species/false_killer/portrait": "assets/species/false_killer_portrait.png",
+  "species/dusky/portrait": "assets/species/dusky_portrait.png",
+  "species/sei_whale/portrait": "assets/species/sei_whale_portrait.png",
+  "species/northern_bottlenose/portrait": "assets/species/northern_bottlenose_portrait.png",
+  "species/dalls_porpoise/portrait": "assets/species/dalls_porpoise_portrait.png",
+  "species/ganges_dolphin/portrait": "assets/species/ganges_dolphin_portrait.png"
 }
