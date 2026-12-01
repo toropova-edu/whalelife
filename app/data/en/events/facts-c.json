@@ -1,0 +1,349 @@
+{
+  "fc_bg_wrong_river": {
+    "text": "You go farther than ever before, and suddenly find yourself in a narrow river with stone banks, bridges and locks. Belugas do not belong here, but loners sometimes wander into rivers like this: a beluga in the Thames in 2018, a beluga in the Seine in 2022. People crowd on the bridges and film you on their phones.",
+    "choices": [
+      {
+        "label": "Turn back toward the sea while the current helps",
+        "outcomes": [
+          {
+            "text": "You swim downstream for several days, and the water turns salty again. The crowd on the bridge is left behind, and ahead lies the cold sea."
+          },
+          {
+            "text": "A lock bars the way, and you lose many days before you find a passage. Your strength is nearly gone."
+          }
+        ]
+      },
+      {
+        "label": "Stay: there is enough fish here",
+        "outcomes": [
+          {
+            "text": "You feed for several weeks. People come to watch you every day, until you decide to leave on your own."
+          },
+          {
+            "text": "Fresh water and unfamiliar fish take their toll: you stop eating and grow weak. People try to help, but it is too late.",
+            "die": "Died in a foreign river, far from home"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_nw_tusk_stun": {
+    "text": "Along the ice edge stands a school of Arctic cod, dense and motionless. You watch a male ahead quickly strike the school with his tusk, and several fish go still, stunned. Later, scientists will film this from a drone, and the argument over what a narwhal’s tusk is for will get one more point.",
+    "choices": [
+      {
+        "label": "Pick up what has been stunned",
+        "outcomes": [
+          {
+            "text": "You swallow the frozen fish one after another. It is easier to hunt this way than to chase a school."
+          },
+          {
+            "text": "The fish come to and scatter before you reach them. You are left with nothing."
+          }
+        ]
+      },
+      {
+        "label": "Strike with your own tusk",
+        "outcomes": [
+          {
+            "text": "The strike is accurate: a fish shudders and you catch it. A tusk is good for more than duels."
+          },
+          {
+            "text": "You miss, and the school scatters. Next time will go better."
+          }
+        ]
+      }
+    ]
+  },
+  "fc_hp_bubble_curtain": {
+    "text": "The water around a wind farm under construction is boiling: a wall of bubbles rises from a long pipe on the seabed. It is a curtain that dampens the blows of the piles. In some countries, Germany for one, the rules require that noise seven hundred and fifty meters from a pile stay under a limit, so construction has to be ringed with bubbles.",
+    "choices": [
+      {
+        "label": "Keep well away from the construction",
+        "outcomes": [
+          {
+            "text": "You feed in quiet water. The blows are heard only dully, and your head does not ring."
+          },
+          {
+            "text": "You go so far that you lose a season of good fish."
+          }
+        ]
+      },
+      {
+        "label": "Approach the curtain: fish gather along its edge",
+        "outcomes": [
+          {
+            "text": "The curtain muffles the blows, and you catch fish calmly along the edge of the bubbles. The sea has not gone quiet, but this is better than without it."
+          },
+          {
+            "text": "You come too close: the blows are still heard, and your ears ring for a long time."
+          }
+        ]
+      }
+    ]
+  },
+  "fc_hp_quiet_clicks": {
+    "text": "Your clicks are very high and thin: almost all their power lies above a hundred kilohertz. Scientists think this is how you hide from killer whales, which hear worst exactly where you sound. Today tall fins are visible in the distance.",
+    "choices": [
+      {
+        "label": "Keep clicking as usual while they are far away",
+        "outcomes": [
+          {
+            "text": "You feed, clicking thin and high. The killer whales pass at a distance, as if you were not there."
+          },
+          {
+            "text": "The killer whales still notice you by the splashes at the surface. You get away, but spend a great deal of strength."
+          }
+        ]
+      },
+      {
+        "label": "Fall silent and surface as quietly as you can",
+        "outcomes": [
+          {
+            "text": "You surface almost without a splash. The killer whales pass by."
+          },
+          {
+            "text": "A splash gives you away, and the killer whales come straight at you. It is over quickly.",
+            "die": "Killer whale attack"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_vq_cpr": {
+    "text": "Boats drone over the water, and there are many people on them. In October 2017 they are trying to catch a few vaquitas to keep in a protected pen until the nets are cleared from the gulf. It is not a hunt, but you do not know that. A ring of nets and boats closes around you.",
+    "choices": [
+      {
+        "label": "Dive deep and hide",
+        "outcomes": [
+          {
+            "text": "You dive deep and lie on the bottom. The boats do not find you and leave."
+          },
+          {
+            "text": "They catch you anyway and hold you in their arms for some hours. You are so frightened that they let you go. You burst into the water, trembling."
+          },
+          {
+            "text": "They catch you and move you into a protected pen. Your heart cannot bear the stress, and within hours you are gone. Afterwards the people will stop their own program.",
+            "die": "Died after capture in an attempt to save the species"
+          }
+        ]
+      },
+      {
+        "label": "Swim up to the boats to look",
+        "outcomes": [
+          {
+            "text": "You notice the net in time and turn away. The boats are left behind."
+          },
+          {
+            "text": "They catch you and hold you in their arms for some hours. You are so frightened that they let you go. You burst into the water, trembling."
+          },
+          {
+            "text": "They catch you and move you into a protected pen. Your heart cannot bear the stress, and within hours you are gone. Afterwards the people will stop their own program.",
+            "die": "Died after capture in an attempt to save the species"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_vq_blocks": {
+    "text": "Heavy concrete blocks with iron hooks are lowered to the bottom. The people on the boat talk among themselves: this is against illegal nets, which are supposed to snag on the hooks. There are many blocks, but the gulf is large, and you do not know how this will end.",
+    "choices": [
+      {
+        "label": "Stay near the blocks: nets will not come here",
+        "outcomes": [
+          {
+            "text": "You feed beside the new concrete hulks, and there are noticeably fewer nets around."
+          },
+          {
+            "text": "A torn net hangs from one of the hooks: something snagged it earlier. You barely turn away in time."
+          }
+        ]
+      },
+      {
+        "label": "Keep away: the unfamiliar smells of trouble",
+        "outcome": {
+          "text": "You steer around the blocks and stay in your old places. Caution does no harm."
+        }
+      }
+    ]
+  },
+  "fc_bj_qiqi": {
+    "text": "In winter, at the mouth of Dongting Lake, you run into a thin line with hooks. It catches on you, and the harder you pull, the tighter it gets. You hear the voices of people above.",
+    "choices": [
+      {
+        "label": "Pull free with all your strength",
+        "outcomes": [
+          {
+            "text": "The line cuts your skin but breaks. You dive deep, leaving a scrap of skin on it."
+          },
+          {
+            "text": "People carefully lift you out and take you to a scientific institute in Wuhan. You spend the rest of your life in a pool where only walls can be seen. You will live there for more than twenty years and become the last baiji ever kept in captivity.",
+            "die": "A whole life in an institute pool"
+          }
+        ]
+      },
+      {
+        "label": "Go still and do not struggle",
+        "outcomes": [
+          {
+            "text": "The hook works free by itself. You slowly drift into the depths and stay still for a long time."
+          },
+          {
+            "text": "People carefully lift you out and take you to a scientific institute in Wuhan. You spend the rest of your life in a pool where only walls can be seen. You will live there for more than twenty years and become the last baiji ever kept in captivity.",
+            "die": "A whole life in an institute pool"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_bj_count": {
+    "text": "Three autumns in a row a chain of boats moves down the river. On them are people with binoculars and microphones: they are counting everyone who is left. In 1997 their tally is simple: thirteen, at least. Thirteen in the whole river.",
+    "choices": [
+      {
+        "label": "Surface and show yourself",
+        "outcomes": [
+          {
+            "text": "Happy shouts rise over the water. You are written into an already short list. You do not know what the number means, but you feel that people are looking at you with hope."
+          },
+          {
+            "text": "You surface where nobody is looking, and the people face the other way."
+          }
+        ]
+      },
+      {
+        "label": "Stay in the depths",
+        "outcome": {
+          "text": "The boats pass over you one after another. You stay uncounted and listen to them fade away."
+        }
+      }
+    ]
+  },
+  "fc_bo_tefe": {
+    "text": "This year the river has not risen. The lake you entered in the dry season is shrinking, and its water is hot as a bath. Dead fish are all around. You watch other botos and tucuxis weaken, and more and more bodies float near the shore.",
+    "choices": [
+      {
+        "label": "Leave the lake for the big river while there is still a channel",
+        "outcomes": [
+          {
+            "text": "You squeeze along a narrow channel into the big river. The water is cooler there, and you survive, though you take a long time to recover."
+          },
+          {
+            "text": "The channel shrinks before your eyes, and you run aground. The water is too hot.",
+            "die": "Died of heat in a drying lake"
+          }
+        ]
+      },
+      {
+        "label": "Stay in the deepest hole of the lake",
+        "outcomes": [
+          {
+            "text": "You wait it out in a hole where the water is a little cooler, and survive by a miracle. The rains come later."
+          },
+          {
+            "text": "The water is equally hot at every depth. Your strength fails quickly.",
+            "die": "Died of heat in a drying lake"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_dp_hybrid": {
+    "text": "A male keeps persistently close, but a stranger: not a Dall’s porpoise but a harbour porpoise, smaller and without white flanks. It happens: in the waters of British Columbia, hybrids of the two species have been found. He follows you wherever you turn.",
+    "choices": [
+      {
+        "label": "Go back to the pod, to your own kind",
+        "outcome": {
+          "text": "You speed up and leave: he cannot keep your pace. It is calmer in the pod."
+        }
+      },
+      {
+        "label": "Let him court you",
+        "outcomes": [
+          {
+            "text": "A year later a calf is born to you: grey, with an indistinct patch on its flank, not quite a Dall’s porpoise and not quite a harbour porpoise."
+          },
+          {
+            "text": "He turns out to be too insistent, and you wear yourself out getting away from him. The season is lost."
+          }
+        ]
+      }
+    ]
+  },
+  "fc_dp_driftnet": {
+    "text": "Invisible walls hang in the water: nets tens of kilometers long, towed by ships of several countries. They are meant for salmon, but everything gets caught: birds, seals, Dall’s porpoises. People are already arguing about banning such nets. The decision will be taken at the end of 1991 and is to take full effect by the end of 1992.",
+    "choices": [
+      {
+        "label": "Keep well away from the nets",
+        "outcomes": [
+          {
+            "text": "You go farther out to sea and lose a little in food, but you stay whole."
+          },
+          {
+            "text": "A net turns up where it should not be. You tear free, scraping your flank."
+          }
+        ]
+      },
+      {
+        "label": "Follow the salmon along the nets",
+        "outcomes": [
+          {
+            "text": "There is a lot of fish, and you skillfully pass along the threads."
+          },
+          {
+            "text": "A line catches on your fin, and you cannot tear free. It is over quickly.",
+            "die": "Tangled in a drift net"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_gd_oil": {
+    "text": "A boat stands in the shallows, and it carries more than nets. People know that river dolphin oil lures catfish, and some fishers kill dolphins for bait. You hear someone thrashing in the next pool and then going quiet.",
+    "choices": [
+      {
+        "label": "Slip into the depths and hide",
+        "outcomes": [
+          {
+            "text": "You slip into a deep pool and lie there until the noise of the boat fades. You stay whole."
+          },
+          {
+            "text": "The pool is shallower than you thought, and the boat comes right up. You cannot get away.",
+            "die": "Killed for oil to use as bait"
+          }
+        ]
+      },
+      {
+        "label": "Move far downstream",
+        "outcomes": [
+          {
+            "text": "You swim for many hours until the water feels familiar. There are fewer boats here."
+          },
+          {
+            "text": "On the way you run into a net. You tear free, but with deep furrows in your skin."
+          }
+        ]
+      }
+    ]
+  },
+  "fc_gd_project": {
+    "text": "A boat comes down the river with people in uniforms and scientists. You were named the national aquatic animal of India back in 2009, and in 2020 the country announced a project to protect river dolphins. Today the people murmur among themselves and count you by your breaths.",
+    "choices": [
+      {
+        "label": "Show yourself at the surface",
+        "outcomes": [
+          {
+            "text": "You surface nearby, and someone on the boat gasps softly. You are written into a notebook, and you stay in the river a little more safely."
+          },
+          {
+            "text": "You surface, but at once hear the motor of another boat and hurry back into the depths."
+          }
+        ]
+      },
+      {
+        "label": "Stay in the depths and listen",
+        "outcome": {
+          "text": "You listen as the boat slowly passes overhead. The river grows quiet again."
+        }
+      }
+    ]
+  }
+}

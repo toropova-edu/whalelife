@@ -10,7 +10,7 @@
     ]
   },
   "fw_race": {
-    "text": "A ship is passing nearby, huge and unwieldy, and you are bored. You accelerate to thirty-odd kilometers an hour, and the water behind you boils. You are probably the fastest thing in the ocean, and that thing is you.",
+    "text": "A ship is passing close by, huge and clumsy, and you grow bored. You surge in short bursts to more than thirty kilometers an hour, and the water seethes behind you. You are one of the fastest creatures in the ocean.",
     "choices": [
       { "label": "Overtake the ship and show who is boss here", "outcomes": [
         { "text": "You pass the ship by three hull lengths, and the people aboard lean over the side. No one believes it is possible. You dive, pleased." },
@@ -40,7 +40,7 @@
     "text": "Far off you hear the drone of a ship unlike the others. It is coming straight at you, with a long iron structure at its bow. You hardly remember what a whaling ship is, but the elders in your family did not like the sound of its engine.",
     "choices": [
       { "label": "Dive deep and escape at depth", "outcomes": [
-        { "text": "You go down a kilometer and travel a long way in the dark. Overhead the drone gradually fades." },
+        { "text": "You go down hundreds of meters and move on through the dark for a long time. Overhead the hum slowly fades." },
         { "text": "You miscalculated: the ship has time to come close. You hear a whistle, and the world turns red.", "die": "A whalers' hunt" }
       ] },
       { "label": "Flee at full speed", "outcomes": [
@@ -50,7 +50,7 @@
     ]
   },
   "fw_med_ferries": {
-    "text": "You travel through a sea that looks warm and quiet, where storms never come. But steamers pass here, fast and smooth as blades. They run along the shores where you feed, and you hear them only when they are already close.",
+    "text": "You move through a sea that looks warm and quiet. But ferries and fast ships run here, quick and smooth as blades. They follow the coasts where you feed, and you hear them only when they are already close.",
     "choices": [
       { "label": "Dive deep when you hear the drone", "outcomes": [
         { "text": "You go down, and the ferry passes overhead. The drone makes you tremble, but you are unharmed." },

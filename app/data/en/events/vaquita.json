@@ -1,6 +1,6 @@
 {
   "vq_birth": {
-    "text": "You are born in murky, warm water at the very top of the Gulf of California. You are small even for a porpoise: barely over a meter. Your mother stays so close that your sides keep touching. There are very few of you, and she knows that every day counts.",
+    "text": "You are born in murky, warm water at the very top of the Gulf of California. You are small even for a porpoise: about seventy-five centimeters. Your mother stays so close that your sides keep touching. There are very few of you, and she knows that every day counts.",
     "choices": [
       { "label": "Never leave your mother's side", "outcome": { "text": "You press against her flank and breathe in time with her. The dark rings around your eyes make you look serious, but really you are just frightened and happy." } },
       { "label": "Try your first clicks", "outcomes": [
@@ -10,7 +10,7 @@
     ]
   },
   "vq_totoaba_net": {
-    "text": "At night, boats with no lights appear in the gulf. They set long nets to catch the big totoaba fish: somewhere far away, people pay unimaginable sums for its swim bladder. You swim where the fish are, and you cannot see where the nets hang.",
+    "text": "Long gillnets are set in the gulf to catch the big totoaba fish: somewhere far away, people pay very large sums for its swim bladder. You swim where the fish are, and you cannot see where the nets hang.",
     "choices": [
       { "label": "Stay in the shallows, away from the big boats", "outcomes": [
         { "text": "You follow the shore, where nets are not set. There is less food, but it is calmer." },

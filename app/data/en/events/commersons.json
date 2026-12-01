@@ -1,6 +1,6 @@
 {
   "cm_birth": {
-    "text": "You are born in summer in the cold water off the coast of Patagonia, where the wind never dies down. You are tiny, black and white and round as a ball, and you love the surf more than anything. Your mother stays right by the shore, where it is shallow and foamy.",
+    "text": "You were born in summer, in cold water off the Patagonian coast, where the wind never dies down. You are tiny, grey and round as a ball, and you love the surf more than anything in the world. Your mother stays right by the shore, where it is shallow and foamy.",
     "choices": [
       { "label": "Lie by your mother in the warm strip of surf", "outcome": { "text": "You doze in the foam, and the waves gently roll you along the sandy bottom. Gulls cry all around, and somewhere on the rocks penguins are bustling." } },
       { "label": "Throw yourself into the waves and try surfing", "outcomes": [
@@ -20,9 +20,9 @@
     ]
   },
   "cm_penguins": {
-    "text": "A flock of Magellanic penguins teems near shore. They dive, catch fish, jostle pointlessly and shake themselves off. You swim up among them, and they are not afraid: to them you are one of their own, black and white like themselves.",
+    "text": "A flock of Magellanic penguins swarms near the shore. They dive, catch fish, jostle about clumsily and shake themselves off. You swim up among them and they do not fear you: you hunt the same small fish, and you are black and white too, like them.",
     "choices": [
-      { "label": "Hunt together with the penguins", "outcome": { "text": "You race among their bubbles, and fish leap from the water right into your mouth. The penguins squawk in outrage, but they share the catch exactly as much as needed." } },
+      { "label": "Hunt together with the penguins", "outcome": { "text": "You dart among their bubbles, and the fish fleeing the penguins blunder into your mouth. The penguins dive all around you and do not even notice." } },
       { "label": "Just swim nearby without interfering", "outcome": { "text": "You circle the penguins as you would friends and listen to their hoarse laughter. It is warm here, despite the cold water." } }
     ]
   },
@@ -37,7 +37,7 @@
     "text": "A pod of killer whales moves along the shore. They are stalking sea lions, but they notice you as well. You are small and fast, but in the shallows there is nowhere to hide.",
     "choices": [
       { "label": "Dive into the surf, where it is too shallow for orcas", "outcomes": [
-        { "text": "You go into the very foam, where the orcas do not dare follow. They circle, grumble and move on." },
+        { "text": "You slip into the very foam, where it is cramped and awkward for orcas. They circle, grumble and move on." },
         { "text": "An orca lunges after you and almost reaches you. You slip away between the rocks by a miracle." }
       ] },
       { "label": "Head out to open sea", "outcomes": [

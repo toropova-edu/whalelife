@@ -31,7 +31,7 @@
     ]
   },
   "sw_giant_squid": {
-    "text": "In the darkness a large body flashes before you: a giant squid, as long as a bus. Suckers the size of saucers, a beak like a parrot's. It has noticed you too.",
+    "text": "In the dark ahead a large body flashes: a giant squid as long as a bus. Its suckers are ringed with tiny teeth, its beak like a parrot's. It has noticed you too.",
     "choices": [
       { "label": "Attack first", "outcomes": [
         { "text": "You seize the mantle and drag the squid upward. Its tentacles scratch your skin, leaving round scars, but you win. It is the biggest meal in years." },
@@ -71,7 +71,7 @@
     ]
   },
   "sw_ambergris": {
-    "text": "Something hard, heavy and unpleasant sits inside you. For years you have swallowed squid beaks that would not digest, and a heavy, fragrant lump has grown around them. It is ambergris, and you must be rid of it.",
+    "text": "Something hard, heavy and unpleasant sits inside you. It is thought that around squid beaks that go undigested for years a heavy, fragrant mass builds up. This is ambergris, and you need to be rid of it.",
     "choices": [
       { "label": "Expel it on the move", "outcome": { "text": "With effort you push out the lump, and it floats up like gray wax. A few weeks later the current washes it onto the sand, where a man picks it up. He will be rich, and you will never know." } },
       { "label": "Bear it and wait", "outcomes": [
@@ -81,9 +81,9 @@
     ]
   },
   "sw_north_old_male": {
-    "text": "You are old and huge, and families have long since stopped being your home. But the north is quiet, cold and full of squid. Lone males go there to live out their days, diving without witnesses.",
+    "text": "You are old and huge, and families have long ceased to be your home. Old males move to high latitudes, where it is cold and quiet and there are plenty of squid, and they often dive there alone.",
     "choices": [
-      { "label": "Go north", "outcome": { "text": "You cross several oceans until the water turns gray with cold. Here you feed in silence, deep and long. The days are now alike, but you like it that way." } },
+      { "label": "Go north", "outcome": { "text": "You travel for months until the water turns gray with cold. Here you feed in silence, deep and long. The days are alike now, and you like it." } },
       { "label": "Stay by the warm shoals", "outcome": { "text": "You stay in familiar waters. Sometimes you hear the voices of families and remember what it is like to be among your own." } }
     ]
   },

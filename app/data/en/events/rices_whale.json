@@ -10,7 +10,7 @@
     ]
   },
   "rc_night_dive": {
-    "text": "At night you go down hundreds of meters, to the very bottom above the canyon's edge. Other baleen whales feed at the surface, but you hunt below, for fish that hide in the dark by day. It is a strange and rare way of living for your kind.",
+    "text": "By day you go down hundreds of meters, to the very bottom over the edge of the canyon. Unlike most baleen whales, you hunt near the seafloor: small fish that stay low by day and rise toward the surface at night. It is a strange and rare way of life for your kind.",
     "choices": [
       { "label": "Follow the bottom and catch fish from below", "outcomes": [
         { "text": "You rise through a school, and the fish flash around you in a silver cloud. The hunt is excellent." },

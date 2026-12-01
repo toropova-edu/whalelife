@@ -44,7 +44,7 @@
     ]
   },
   "hb_silver_bank": {
-    "text": "You arrive at Silver Bank: a warm shoal in the middle of the Atlantic where thousands of humpbacks gather in winter. Males sing here day and night, and every female trails a wake of suitors.",
+    "text": "You arrive at the Silver Bank: a warm shoal in the Atlantic off the Dominican Republic where many humpbacks gather in winter. Males sing day and night here, and every female trails a line of suitors.",
     "choices": [
       {
         "label": "Choose a strong male from the escort",
@@ -88,13 +88,13 @@
     ]
   },
   "hb_east_australia_song": {
-    "text": "The coast of Australia. New songs are born here: a year passes, and males from all over the ocean switch to the new melody like a new fashion. You hear it growing, and you feel you can carry it farther east.",
+    "text": "The Australian coast. New songs have been born here more than once: within a year or two males across the South Pacific switch to the new tune, like a fashion. You hear it growing and feel you can carry it further east.",
     "choices": [
       {
         "label": "Take the new song with you and sing it along the way",
         "outcomes": [
           {
-            "text": "You cross the ocean, and males in every new place pick up the song. Your voice now lives in thousands of other throats, and it feels like a small immortality."
+            "text": "You cross the ocean, and males pick up the song in every new place. Your voice now lives in many other voices, and it feels like a small immortality."
           },
           {
             "text": "The males around you do not want to hear a foreign tune and drive you away from the females. The season is lost, but the song stays with you."
@@ -119,7 +119,7 @@
             "text": "Your relatives hunt herring. They circle the shoal, strike it with their tails and collect the stunned fish. You were born among fish-eaters."
           },
           {
-            "text": "Your family sometimes hunts seals lying on the ice floes near shore. It is a quiet, patient hunt. You are one of those called mammal hunters."
+            "text": "Your family sometimes hunts seals near the shore. It is quiet, patient hunting. You are one of those called mammal-eaters."
           }
         ]
       }
@@ -142,7 +142,7 @@
     ]
   },
   "or_ecotype_iberia": {
-    "text": "You were born in a narrow strait between two seas. There are very few of you here, about forty in the whole world. Your mother leads you after tuna when it runs through the strait, and the whole family follows her.",
+    "text": "You were born in a narrow strait between two seas. There are very few of you here: only three or four dozen orcas in the whole strait group. Your mother leads you after the tuna as it passes through the strait, and the whole family follows her.",
     "choices": [
       {
         "label": "Follow your mother after the tuna",
@@ -285,7 +285,7 @@
     ]
   },
   "bw_sri_lanka_road": {
-    "text": "You do not go south for the winter: the warm water off Sri Lanka feeds you all year round. But south of the island runs the busiest sea road on the planet, and ships follow one another like beads on a string.",
+    "text": "You do not leave for the south in winter: the warm water off Sri Lanka feeds you all year. But south of the island runs one of the busiest sea roads on the planet, and ships follow one another like beads on a string.",
     "choices": [
       {
         "label": "Feed near the coast, away from the road",
@@ -313,7 +313,7 @@
     ]
   },
   "sw_dominica_clan": {
-    "text": "Off the volcanic island of Dominica, several families meet at once. They all click in one style, but each inserts its own pauses. Those pauses reveal who you are and where you come from. You are recognized just by how you place your stops.",
+    "text": "Several families meet off the volcanic island of Dominica. They all speak the same language of clicks, but each family has its own habits. By them you are recognized the moment you are heard.",
     "choices": [
       {
         "label": "Approach and exchange codas with another family",
@@ -335,7 +335,7 @@
     ]
   },
   "sw_azores_lookouts": {
-    "text": "White towers stand on the cliffs above the Azores. From them, lookouts watch the sea and send a smoke signal when they see a blow. You know that at the signal whaleboats put out from the coves. Your blows can be seen from afar.",
+    "text": "On the cliffs above the Azores stand white towers. Lookouts watch the sea from them and give a signal when they see a blow. You know: at the signal, whaleboats put out from the coves. Your blows can be seen from afar.",
     "choices": [
       {
         "label": "Dive leaving little spray, and keep well away from shore",
@@ -355,7 +355,7 @@
             "text": "The squid hunt goes well, and the towers stay silent. You are lucky."
           },
           {
-            "text": "Smoke flares from a tower. An hour later whaleboats are coming for you.",
+            "text": "A signal goes up from the tower. An hour later whaleboats are already coming for you.",
             "die": "Killed by whalers"
           }
         ]
@@ -380,13 +380,13 @@
       {
         "label": "Stop and call your family for help",
         "outcome": {
-          "text": "Your clicks carry far, and soon several of your kin swim up to you. They carefully tear the threads with their teeth and pull you out of the net. You will remember this all your life."
+          "text": "Your clicks carry far, and soon several of your kin arrive and stay close. Their presence gives you strength: in jerks, ever weaker, you work free of the net. You will remember this all your life."
         }
       }
     ]
   },
   "bn_moray_porpoise": {
-    "text": "Scottish bottlenose dolphins are the largest in the world, and they are not always kind. Sometimes they catch porpoises and batter them to death without eating them. The older males call it play. A small group of porpoises swims nearby, and your friends are already turning toward them.",
+    "text": "Scottish bottlenose dolphins are among the largest in the world, and they are not always kind. Sometimes they catch porpoises and batter them without eating them. Even those who watch it are unsure why: from play to competition for food. A small group of porpoises swims nearby, and your friends are already turning.",
     "choices": [
       {
         "label": "Join your friends",
@@ -425,12 +425,12 @@
     ]
   },
   "gw_western_birth": {
-    "text": "You belong to the smallest group of gray whales: about two hundred in the whole world. You are born far from the others, and your mother leads you along the shores of Asia. Where to go next, only the elders know.",
+    "text": "You belong to the smallest group of gray whales: only a few hundred in the world. Scientists still do not know exactly where its calves are born. Your mother leads you along the coasts of Asia, and only the elders know where to go next.",
     "choices": [
       {
         "label": "Stay close to your mother",
         "outcome": {
-          "text": "Your mother leads you along the coast of Japan and Korea, then north to the Sea of Okhotsk. The road is long, but you feel she knows every turn."
+          "text": "Your mother leads you north toward the Sea of Okhotsk. The road is long, but you feel she knows every turn."
         }
       },
       {
@@ -586,7 +586,7 @@
     ]
   },
   "nw_east_greenland_remote": {
-    "text": "Almost nobody visits the coast of East Greenland. Ice holds here nearly all year, and there are no roads or settlements for hundreds of kilometers. You live in silence, broken only by the cracking of floes.",
+    "text": "Few people visit the coast of East Greenland. Ice holds here for most of the year, and settlements are few and far apart. You live in silence, broken only by the cracking of floes.",
     "choices": [
       {
         "label": "Winter in the deep under the ice",
@@ -608,7 +608,7 @@
     ]
   },
   "hp_baltic_few": {
-    "text": "In the Baltic the water is almost fresh, the shores are low, and there are very few of you. You can swim for weeks here without meeting a single porpoise. Sometimes you hear foreign clicks from afar, but by the time you get there, nobody is left.",
+    "text": "In the Baltic the water is brackish, the shores are low, and there are very few of you. You can swim for weeks here without meeting a single porpoise. Sometimes you hear foreign clicks from afar, but by the time you get there, nobody is left.",
     "choices": [
       {
         "label": "Look for the others by their clicks",
@@ -652,7 +652,7 @@
     ]
   },
   "cm_kerguelen_remote": {
-    "text": "Kerguelen: distant rocky islands at the end of the world. There are no people here, only wind, elephant seals and clouds of birds. You are almost alone. Small fish teem so thickly near the shore that there is enough for everyone.",
+    "text": "Kerguelen: distant rocky islands at the edge of the world. There are almost no people here, only wind, elephant seals and clouds of birds. You are nearly alone. Small fish teem so thickly along the shore that there is enough for everyone.",
     "choices": [
       {
         "label": "Play in the surf by the rocks",

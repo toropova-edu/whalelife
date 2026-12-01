@@ -10,10 +10,10 @@
     ]
   },
   "pw_squid_night": {
-    "text": "At night squid rise, and you go down with the rest. The whole pod dives together, in one motion, like an enormous machine. You feel that you are part of a shared rhythm.",
+    "text": "At night the squid rise closer to the surface, and the whole pod follows them. Everyone dives and surfaces together, in a single movement, like an enormous machine. You feel that you are part of a shared rhythm.",
     "choices": [
       { "label": "Dive with everyone else", "outcomes": [
-        { "text": "You go down side by side with your aunt and cousin. The clicks return, and you catch a squid together with the whole pod. It is good to be in a chorus." },
+        { "text": "You follow the squid side by side with your aunt and your cousin. The clicks come back, and you catch a squid together with the whole pod. It is good to be in a chorus." },
         { "text": "You fall a little behind and end up with meager prey. The pod does not even notice." }
       ] },
       { "label": "Dive alone to a different depth", "outcomes": [
@@ -36,7 +36,7 @@
     ]
   },
   "pw_grind": {
-    "text": "Boats advance in a half circle with noise and din. People beat the water with metal poles, and the sound drives you toward a narrow bay where it is shallow. You heard about this from the elders: they called it the grindadráp.",
+    "text": "Boats advance in a half circle with noise and roar. People throw stones on lines into the water, and the sound drives you toward a narrow shallow bay. You heard of this from the elders: they called it the grindadráp.",
     "choices": [
       { "label": "Dive and break through the chain of boats", "outcomes": [
         { "text": "You go deep and find a gap between the boats. An hour later you break out into the open sea with a few relatives. The rest are left behind." },
@@ -86,7 +86,7 @@
     ]
   },
   "pw_old_leader_f": {
-    "text": "You are old now and no longer give birth, but the pod looks at you with respect. You remember every school of fish, every storm and every misfortune. The young come and quietly wait to hear what you will say.",
+    "text": "You are old now, and calves come to you ever more rarely, but the pod looks at you with respect. You remember every shoal, every storm and every misfortune. The young come and quietly wait for what you will say.",
     "choices": [
       { "label": "Lead the pod to the best hunting grounds", "outcome": { "text": "You swim to the front, and the pod follows. You know where the water feeds best, and no one argues." } },
       { "label": "Stay in the middle of the pod among your grandchildren", "outcome": { "text": "You lie in the middle of the pod, surrounded by children and grandchildren. It is the best reward for a long life." } }

@@ -1,6 +1,6 @@
 {
   "bw_calf_growth": {
-    "text": "Your mother's milk is so rich that you gain ninety kilograms a day. You were born seven meters long, and by the end of summer you will be three times that. But the milk will soon run out, and you will have to learn to eat on your own.",
+    "text": "Your mother's milk is so rich that you gain ninety kilograms a day. You were born seven meters long, and within a few months you will be more than twice that. But the milk will soon run out, and you will have to learn to eat on your own.",
     "choices": [
       { "label": "Drink as much as you can while the milk lasts", "outcome": { "text": "You drink from morning till night and grow so fast that your mother looks on in amazement. By autumn you are almost her size." } },
       { "label": "Try krill right now", "outcomes": [
@@ -33,7 +33,7 @@
     ]
   },
   "bw_ship_noise": {
-    "text": "The ocean has grown louder. You used to hear your kin from a thousand kilometers away, now barely from a hundred. Cargo ships drone on every frequency, and your words drown in the noise.",
+    "text": "The ocean has become louder. You used to hear your kin from far away; now it is harder. Cargo ships rumble at low frequencies, the same ones you sing in, and your words drown in the noise.",
     "choices": [
       { "label": "Go where it is quieter", "outcome": { "text": "You leave the shipping lanes for depths the ships rarely enter. The food here is poorer, but you can be heard." } },
       { "label": "Sing louder to shout over it", "outcomes": [

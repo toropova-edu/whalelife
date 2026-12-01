@@ -1,6 +1,6 @@
 {
   "ht_birth": {
-    "text": "You were born in warm water close to shore, and you are very small: a little over a metre. Your mother keeps you in shallow bays with no deep-water predators, and the surf rocks you like a cradle.",
+    "text": "You were born in warm water right by the shore, and you are very small: less than a metre. Your mother keeps you in shallow bays, where there are no deep-water predators, and the surf rocks you like a cradle.",
     "choices": [
       {
         "label": "Play in the surf",
@@ -22,7 +22,7 @@
     ]
   },
   "ht_banks": {
-    "text": "Off Banks Peninsula the water has grown calmer: since 1988 this is the world’s first sanctuary for Hector’s dolphins, with nets restricted. But you cannot see its boundaries, and the fish run beyond them.",
+    "text": "Around Banks Peninsula the water has grown calmer: since 1988 there has been a sanctuary here for Hector's dolphins, the first marine mammal sanctuary in New Zealand, where nets are restricted. But you cannot see the sanctuary's boundaries, and the fish drift beyond them.",
     "choices": [
       {
         "label": "Stay in the sanctuary",
@@ -95,7 +95,7 @@
     ]
   },
   "ht_small": {
-    "text": "You are the smallest of dolphins: no more than a metre and a half. That forces you to stay by the coast where there is refuge from orcas, and to spend a lot of strength keeping warm.",
+    "text": "You are the smallest of the dolphins: no more than a metre and a half. Because of this you stay near the shore, where it is shallower and calmer, and spend a lot of energy on keeping warm.",
     "choices": [
       {
         "label": "Feed often and a little at a time",
@@ -161,7 +161,7 @@
     ]
   },
   "ht_male_play": {
-    "text": "A small group has gathered in the bay and you see a female. Hector’s males spend a lot of time in the surf, and a leap on a wave crest is valued no less than strength.",
+    "text": "A small group has gathered in the bay, and you see a female. Hector's dolphins love the surf, and a leap on the crest of a wave is a good way to show yourself.",
     "choices": [
       {
         "label": "Catch the tallest wave and leap",
@@ -183,7 +183,7 @@
     ]
   },
   "ht_male_coast": {
-    "text": "You keep to one stretch of coast. Hector’s males rarely wander far, and the stretch you know like the back of your fin needs guarding from newcomers.",
+    "text": "You keep to one stretch of shore. Hector's dolphins rarely range far, and the stretch you know like the back of your fin sometimes has to be shared with newcomers.",
     "choices": [
       {
         "label": "Drive off the stranger",

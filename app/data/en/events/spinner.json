@@ -22,7 +22,7 @@
     ]
   },
   "sp_spin": {
-    "text": "You leap from the water and spin around your long axis: up to four turns in one jump. You smack back with a splash heard for kilometres underwater. Others copy you.",
+    "text": "You leap out of the water and spin around your long axis, managing several turns in a single jump. You slap back down with a splash that carries far underwater. The others copy you.",
     "choices": [
       {
         "label": "Keep leaping and spinning",

@@ -96,7 +96,7 @@
       },
       "scotland": {
         "name": "Scotland",
-        "desc": "Cold sea and the largest bottlenose dolphins in the world."
+        "desc": "Cold sea and some of the largest bottlenose dolphins in the world."
       },
       "med": {
         "name": "Mediterranean Sea",
@@ -292,7 +292,7 @@
       },
       "st_lawrence": {
         "name": "St. Lawrence River",
-        "desc": "A polluted estuary: about nine hundred belugas remain."
+        "desc": "A polluted estuary: fewer than a thousand belugas remain."
       },
       "cook": {
         "name": "Cook Inlet, Alaska",
@@ -326,7 +326,7 @@
       },
       "baltic": {
         "name": "Baltic Sea",
-        "desc": "A strange, almost fresh sea where only a few hundred porpoises remain."
+        "desc": "A strange brackish sea where only a few hundred porpoises remain."
       },
       "california": {
         "name": "California",

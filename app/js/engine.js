@@ -71,7 +71,9 @@ export function rollBirth(rng, content, forced = {}) {
   const region = regions.find((r) => r.id === forced.region) ?? (regions.length ? rng.weighted(regions, (r) => r.weight ?? 1) : null);
 
   const era = content.eras.find((e) => e.id === forced.era) ?? rng.weighted(content.eras, (e) => e.weight ?? 1);
-  const birthYear = rng.int(era.years[0], era.years[1]);
+  // у вымерших видов жизнь не должна начинаться после последних наблюдений (species.maxBirthYear)
+  const lastYear = Math.max(era.years[0], Math.min(era.years[1], species.maxBirthYear ?? era.years[1]));
+  const birthYear = rng.int(era.years[0], lastYear);
 
   return { species, sex, region, birthYear };
 }

@@ -1,6 +1,6 @@
 {
   "bh_ice_birth": {
-    "text": "You were born in cold water at the edge of the ice. Above you is a pale ceiling, below you black depth, and your mother is beside you, enormous and unhurried. Her blubber is thicker than your length, and she warms you simply by being near.",
+    "text": "You were born in cold water at the ice edge. Above you is a pale ceiling, below you black depth, and your mother is beside you, huge and unhurried. Her blubber is dozens of centimeters thick, and she keeps you warm just by being near.",
     "choices": [
       { "label": "Press against your mother's warm side", "outcome": { "text": "You lie against her side, and the cold is barely felt. Your mother sings low, and her voice passes through you." } },
       { "label": "Explore the ice overhead", "outcomes": [
@@ -23,13 +23,13 @@
     ]
   },
   "bh_improvised_song": {
-    "text": "Every winter you sing. Bowhead songs do not repeat: you have no single song, like humpbacks. You improvise like a jazzman, and every time it comes out new.",
+    "text": "Every winter you sing. Bowhead songs do not repeat from year to year: you have no single song, like humpbacks. You improvise like a jazzman, and each winter something new comes out.",
     "choices": [
       { "label": "Sing something entirely new", "outcomes": [
         { "text": "The melody comes by itself, soft and strange. Far off someone picks it up and changes it, and you answer. You sing all night." },
         { "text": "You begin and lose the thread. The song falls apart, but to the others it seems that is how it should be." }
       ] },
-      { "label": "Repeat the one you sang in your youth", "outcome": { "text": "You sing the old melody, and your whole life can be heard in it. Far off someone answers who remembers it too." } }
+      { "label": "Pick up a tune a neighbor is singing", "outcome": { "text": "You catch your neighbor's tune and weave your own around it. Far away someone answers who heard it too." } }
     ]
   },
   "bh_orca_arrival": {
@@ -51,7 +51,7 @@
       { "label": "Go under the ice", "outcome": { "text": "You quietly slip into the deep and do not show yourself for several hours. The boat is left over empty water, and the hunters return to shore without prey." } },
       { "label": "Stay at the surface", "outcomes": [
         { "text": "The boat passes by: the hunters have chosen another. You breathe, watching it go." },
-        { "text": "You are the one chosen. It all happens quickly, and in the last minute you hear the people softly singing.", "die": "A traditional Arctic Indigenous hunt" }
+        { "text": "You are the one chosen. It happens fast, and in the last minute you hear the people speaking quietly.", "die": "A traditional Arctic Indigenous hunt" }
       ] }
     ]
   },
@@ -73,7 +73,7 @@
     ]
   },
   "bh_whaling_memory": {
-    "text": "You were born before the sailing ships, and you remember the times when the ocean was full of whales. Then came the ships with cauldrons on deck, and thousands of your kin vanished. You survived because you hid in the ice.",
+    "text": "You were born before the whaling ships came, and you remember when the ocean was full of whales. Then ships with try-pots on deck arrived, and thousands of your kin vanished. You survived because you hid in the ice.",
     "choices": [
       { "label": "Tell the young how to hide", "outcome": { "text": "You show the young the passages under the ice and the quiet bays that ships cannot reach. They listen with eyes wide. The knowledge is passed on." } },
       { "label": "Stay silent and remember", "outcome": { "text": "You go among the young without telling them anything. They do not know what you have seen. Perhaps it is for the best." } }

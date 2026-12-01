@@ -88,7 +88,7 @@
     ]
   },
   "bh_m_song": {
-    "text": "In winter in dark water not one voice sounds but hundreds: bowhead males sing from October to April. Recordings have caught a hundred and eighty-four different songs. You begin yours.",
+    "text": "In winter the dark water carries not one voice but hundreds: it is thought to be male bowheads singing, from October to April. Recordings off Svalbard held a hundred and eighty-four different songs over three winters. You begin yours.",
     "choices": [
       {
         "label": "Invent a new song",
@@ -116,7 +116,7 @@
         "label": "Swim up to the neighbour and answer",
         "outcomes": [
           {
-            "text": "You sing a duet, and several males join in. The winter passes cheerfully."
+            "text": "You pick up your neighbor's tune, and others nearby begin to sing. The winter passes cheerfully."
           },
           {
             "text": "The neighbour falls silent and leaves. You stay in the quiet."

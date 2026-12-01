@@ -50,7 +50,7 @@
     ]
   },
   "cd_med_empty": {
-    "text": "You swim through the Mediterranean as you have all your life, and suddenly you notice that there is almost no one around. There used to be pods of a hundred here, and now there are barely ten. There is little fish and many boats.",
+    "text": "You travel through the Mediterranean as you have all your life, and suddenly notice that there is almost no one around. Large groups used to be common here, and now you rarely see more than a dozen. There is little fish and many boats.",
     "choices": [
       { "label": "Look for the others by their whistles", "outcomes": [
         { "text": "You call and call until a small group answers somewhere far away. You join them, and for the first time in many months you feel at home." },
@@ -87,7 +87,7 @@
     "text": "A pod of striped dolphins swims alongside. They are like you, but speak a little differently. These two pods often join for a day or two to hunt together. Today they invite you.",
     "choices": [
       { "label": "Join up for the hunt", "outcomes": [
-        { "text": "Together you herd a school twice as effectively. By evening everyone is full and content, and you part, trading whistles." },
+        { "text": "Together you herd the shoal much more easily. By evening everyone is full and content, and you part, trading whistles." },
         { "text": "The strangers' habits throw you off, and the hunt does not go well." }
       ] },
       { "label": "Hunt separately", "outcome": { "text": "You politely decline the offer and go your own way. Every pod has its own habits." } }

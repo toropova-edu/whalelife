@@ -44,7 +44,7 @@
     ]
   },
   "fk_longline": {
-    "text": "Longlines stretch over the water: long lines with hundreds of hooks and fish on them. You know the fish on the hooks do not struggle, and you take them. But the hooks can catch you. For Hawaiian false killer whales this is among the main dangers.",
+    "text": "Longlines stretch across the water: long lines with hundreds of hooks and fish on them. You know that fish on hooks do not resist, and you take them off. But the hooks can catch you. For the false killer whales of Hawaii this is a known danger.",
     "choices": [
       {
         "label": "Take the fish carefully, avoiding hooks",
@@ -88,7 +88,7 @@
     ]
   },
   "fk_elder": {
-    "text": "You are older than many in the pod. The oldest false killer whales live past sixty, and you remember places where fish ran fifty years ago. The young follow you.",
+    "text": "You are older than many in the pod. The oldest false killer whales reach sixty years and a little more, and you remember places where fish were plentiful fifty years ago. The young follow you.",
     "choices": [
       {
         "label": "Lead the pod along the old route",
@@ -154,7 +154,7 @@
     ]
   },
   "fk_male_pod": {
-    "text": "False killer whale males more often stay with the family than leave. You swim beside your mother and aunts, and this is your strength. But to have offspring you must meet another family.",
+    "text": "False killer whales live in stable families, and males, it seems, stay in them for a long time. You swim beside your mother and aunts, and this is your strength. But to have offspring you must meet another family.",
     "choices": [
       {
         "label": "Look for another family",

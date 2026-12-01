@@ -27,7 +27,7 @@
     ]
   },
   "hp_deep_herring": {
-    "text": "The fish have left the surface. Small herring and mackerel stand in a dense wall deeper than you are used to. Porpoises regularly dive to two hundred meters, and sometimes below four hundred, and that is not the same as diving for prey near the shore.",
+    "text": "The fish have left the surface. Small herring and mackerel stand in a dense wall deeper than you are used to. Porpoises dive to two hundred meters, and some tagged ones have gone down to four hundred, and that is not the same as diving for prey near the shore.",
     "choices": [
       {
         "label": "Dive after the shoal",
@@ -49,7 +49,7 @@
     ]
   },
   "hp_baltic_hear": {
-    "text": "You are crossing the Baltic and you hear clicks. Not your own. There are only a few hundred of you left in this sea, and by scientists' estimates the population can bear the loss of only about one individual a year. You never know whether you will ever see another.",
+    "text": "You are crossing the Baltic and you hear clicks. Not your own. There are only a few hundred of you left in this sea, and by scientists' estimates the population can bear the loss of fewer than one individual a year. You never know whether you will ever see another.",
     "choices": [
       {
         "label": "Go toward the sound",
@@ -93,7 +93,7 @@
     ]
   },
   "cm_newborn_size": {
-    "text": "Your calf is seventy centimeters long and weighs about five kilograms, smaller than the big fish you catch. It presses against your side, while terns and gulls circle overhead.",
+    "text": "Your calf is about sixty-five centimetres long and weighs only a few kilograms. It presses against your side while terns and gulls circle overhead.",
     "choices": [
       {
         "label": "Stay in the kelp",
@@ -304,7 +304,7 @@
     ]
   },
   "bg_saguenay": {
-    "text": "In autumn you head for the Saguenay fjord. Narrow dark water between high banks, where the echo bounces many times off the cliffs. Belugas once came here in autumn and even farther up the river, past Quebec.",
+    "text": "In summer you head for the Saguenay fjord. Narrow dark water between high banks, where the echo bounces many times off the cliffs. Belugas once came to these places more often and even farther up the river, past Quebec.",
     "choices": [
       {
         "label": "Go deep into the fjord",
@@ -348,7 +348,7 @@
     ]
   },
   "cd_biscay_winter": {
-    "text": "Late winter in the Bay of Biscay. Sardines and anchovies stand thick along the shelf, and the pod follows them. Nearby move pair trawlers, two boats towing one net. In such weeks many dead dolphins are found on the French coast.",
+    "text": "Late winter in the Bay of Biscay. Small fish stand thick along the shelf, and the group follows them. Vessels work nearby, towing one net between two of them, as a pair. In such weeks many dead dolphins are found on the French coast.",
     "choices": [
       {
         "label": "Move off the shelf into the deep",

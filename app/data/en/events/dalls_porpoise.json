@@ -22,7 +22,7 @@
     ]
   },
   "dp_rooster": {
-    "text": "You accelerate, and your dorsal fin slices the water: a fan of spray rises behind you like a rooster’s tail. Dall’s porpoises swim at about thirty knots, and nothing in these waters is faster.",
+    "text": "You accelerate, and your dorsal fin slices the water: a fan of spray rises behind you like a rooster’s tail. Dall’s porpoises are said to reach about thirty knots, and almost nothing in these waters is faster.",
     "choices": [
       {
         "label": "Speed up for the joy of it",
@@ -61,7 +61,7 @@
     ]
   },
   "dp_harpoon": {
-    "text": "You hear a ship over the water and feel the pod turn as one. A man stands on the bow with a harpoon. Thousands of Dall’s porpoises are taken in these waters each year: it is the largest hunt of any cetacean in the world.",
+    "text": "You hear a ship over the water and feel the pod turn as one. A man stands on the bow with a harpoon. Thousands of Dall’s porpoises are taken in these waters each year: it is one of the largest hunts of cetaceans in the world.",
     "choices": [
       {
         "label": "Dive and scatter",
@@ -90,7 +90,7 @@
     ]
   },
   "dp_net": {
-    "text": "Thin lines stretch through the water. Fishers set nets where the fish run, and you follow the same fish. In these waters a few dozen porpoises a year are caught in nets.",
+    "text": "Thin lines stretch through the water. Fishers set nets where the fish run, and you follow the same fish. In these waters Dall’s porpoises die in nets: today it is dozens a year, but in the years of drift-net fishing the toll ran to hundreds and thousands.",
     "choices": [
       {
         "label": "Steer around the nets",

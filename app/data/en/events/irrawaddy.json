@@ -17,7 +17,7 @@
     ]
   },
   "ir_cooperate": {
-    "text": "A fisher stands in a boat and raps the oar against the side. You know this call: dolphins here drive fish into the nets of people. You slap your tail on the water and go to the boat, and the shoal goes toward the bank.",
+    "text": "A fisherman stands in his boat and taps on the side. You know this call: the dolphins here drive fish into people's nets. You slap your tail on the water and head for the boat, and the shoal moves toward the bank.",
     "choices": [
       {
         "label": "Drive the shoal to the boat and wait for the signal",
@@ -39,7 +39,7 @@
     ]
   },
   "ir_spit": {
-    "text": "You rise to the surface and shoot a stream of water from your mouth. It packs small fish into a tight ball that is easier to catch. Perhaps dolphins talk to each other this way too.",
+    "text": "You rise to the surface and squirt a jet of water from your mouth. Perhaps this drives small fish into a tight ball, which makes them easier to catch. Or perhaps dolphins also talk to each other this way: people are not yet sure.",
     "choices": [
       {
         "label": "Round up the fish and catch them",
@@ -84,7 +84,7 @@
     ]
   },
   "ir_protected": {
-    "text": "On a stretch of river about seventy kilometres long fishers are not allowed to set nets. This law has protected you since 1994. But every year fewer dolphins remain in the river.",
+    "text": "On a stretch of river about seventy-four kilometres long, fishermen are forbidden to set gillnets. Since 2005 this ban has protected you. But very few dolphins remain in the river.",
     "choices": [
       {
         "label": "Stay in the protected stretch",
@@ -112,7 +112,7 @@
     ]
   },
   "ir_mekong": {
-    "text": "In the dry season you come to a deep pool. The few that remain gather here: about a hundred dolphins in the whole river. You hear familiar voices and notice that there are fewer.",
+    "text": "In the dry season you come to a deep pool. The few that remain gather here: fewer than a hundred dolphins in the whole river. You hear familiar voices and notice that there are fewer of them.",
     "choices": [
       {
         "label": "Call to your kin",
@@ -178,7 +178,7 @@
     ]
   },
   "ir_male_boat": {
-    "text": "You spot a female by a boat. Several dolphins have gathered around it, and each wants to show off: leaping, slapping tails, tossing fish.",
+    "text": "You notice a female by the boat. Several dolphins have gathered around the boat, diving and slapping their tails on the water, each trying to be more noticeable.",
     "choices": [
       {
         "label": "Bring fish and show off",

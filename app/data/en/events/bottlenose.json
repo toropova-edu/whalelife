@@ -1,9 +1,9 @@
 {
   "bn_name_whistle": {
-    "text": "Every dolphin has a name, and it is not a word but a melody. Your mother sings you the same short phrase many times. You understand that the phrase is about you.",
+    "text": "Every dolphin has a name, and it is not a word but a melody. For the first months you listen to your mother and everyone around you, and one day you realise it is time to find a phrase of your own.",
     "choices": [
       { "label": "Invent your own name", "outcome": { "text": "You try sounds until you find one that feels like yours. Your mother repeats it, and you understand: now this is your name." } },
-      { "label": "Take a name similar to your mother's", "outcome": { "text": "Your name sounds like hers, only with a different ending. You will always be recognized as her son or daughter, and you do not mind." } }
+      { "label": "Take a name similar to your mother's", "outcome": { "text": "Your whistle echoes your mother's but sounds like your own. She recognises it at once and answers, and you understand: this is your name now." } }
     ]
   },
   "bn_sponging": {

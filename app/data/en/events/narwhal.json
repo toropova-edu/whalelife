@@ -33,7 +33,7 @@
     ]
   },
   "nw_tusk_senses": {
-    "text": "Your tusk is not just a weapon. It is covered with tiny pores, and through them you sense how the water changes: salinity, temperature, pressure. Today something in the water tells you that the ice is coming.",
+    "text": "Your tusk is not just a weapon. It is covered with tiny pores, and perhaps through them you sense how the water changes: salinity, temperature, pressure. Today something in the water tells you that the ice is coming.",
     "choices": [
       { "label": "Trust the tusk and head for open water", "outcome": { "text": "You turn long before the ice begins to close. The others follow you, not understanding how you know." } },
       { "label": "Stay and check whether you are right", "outcomes": [
@@ -79,7 +79,7 @@
     ]
   },
   "nw_hunters": {
-    "text": "People with harpoons stand at the ice edge. They wait quietly, motionless: for their families you are the only source of meat and fat for the long winter. The hunt has gone on for thousands of years.",
+    "text": "People with harpoons stand at the ice edge. They wait quietly, motionless: for their families you are the only source of meat and fat for the long winter. The hunt has gone on for many centuries.",
     "choices": [
       { "label": "Move well away from the ice edge", "outcome": { "text": "You quietly slip deeper into the fjord. The people are left at the water without a catch, and you do not know how they will get through this winter." } },
       { "label": "Stay: the water here is best for feeding", "outcomes": [
@@ -132,7 +132,7 @@
     ]
   },
   "nw_old_tusk": {
-    "text": "Your tusk has grown longer than anyone's in the pod and become covered with a fine web of cracks and moss. The young look at you with respect. But with age it has grown harder to carry, and duels are a thing of the past.",
+    "text": "Your tusk has grown longer than anyone's in the pod and become covered with a fine web of cracks and scratches. The young look at you with respect. But with age it has grown harder to carry, and duels are a thing of the past.",
     "choices": [
       { "label": "Show the young how to carry a tusk", "outcome": { "text": "You patiently explain how not to break it in the very first fight. The young listen without interrupting. One of them will become just like you." } },
       { "label": "Just swim alongside and stay out of it", "outcome": { "text": "You swim among the young, enjoying their bustle. The tusk hangs before you like a memory." } }

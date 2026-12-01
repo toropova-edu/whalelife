@@ -67,7 +67,7 @@
     "choices": [
       { "label": "Take fish from their hands", "outcomes": [
         { "text": "The fish is sweet and the people are kind. You come back the next day, and the day after. A whole week goes by like this." },
-        { "text": "You get too used to it: after a week you forget how to catch fish yourself. The habit is dangerous." }
+        { "text": "You get too used to it: after a week you catch fish yourself less and less. The habit is dangerous." }
       ] },
       { "label": "Stay away: fish tastes better when you catch it yourself", "outcome": { "text": "You keep your distance. Hunting is harder, but you decide for yourself what to eat." } }
     ]

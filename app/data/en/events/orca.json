@@ -12,7 +12,7 @@
       { "label": "Listen to your family", "outcomes": [
         { "text": "Your kin eat fish, mostly Chinook salmon. They are loud and talkative, keep together in a pod and never leave one another. You are a Resident." },
         { "text": "Your kin hunt seals, sea lions and other whales. They are silent: every sound is dangerous for them, because their prey can listen. You are one of those called Bigg's." },
-        { "text": "Your kin live far out in the open sea and catch sharks. Their teeth are worn down to the gums, but they do not complain. You are an Offshore." }
+        { "text": "Your kin live far out in the open sea and catch sharks. Their teeth are worn almost down to the gums, but they do not complain. You are an Offshore." }
       ] }
     ]
   },
@@ -63,7 +63,7 @@
     ]
   },
   "or_hunt_calf": {
-    "text": "A gray whale with a calf is moving along the shore. The group exchanges silent glances and forms a line without a word. The hunt will be long, and the calf will hardly survive it.",
+    "text": "A large whale with a calf is moving along the shore. The group exchanges silent glances and forms a line without a word. The hunt will be long, and the calf is unlikely to survive it.",
     "choices": [
       { "label": "Join the hunt", "outcomes": [
         { "text": "For several hours you press the mother and calf toward the shallows. At last the calf falls behind. The group feasts, and that evening you eat your fill." },
@@ -100,7 +100,7 @@
     ]
   },
   "or_mother_dies_m": {
-    "text": "Your mother no longer rises. You have swum beside her all your life, and now you do not know what to do without her. Male orcas rarely live long after such a loss.",
+    "text": "Your mother no longer rises. You swam beside her all your life, and now you do not know what to do without her. For male orcas such a loss is especially dangerous: in the year after it, their risk of dying rises sharply.",
     "choices": [
       { "label": "Stay beside her until she is gone", "outcome": { "text": "You stay with her to the end, and when her body sinks to the bottom, you feel the world become strange." } },
       { "label": "Keep closer to your sisters and aunts", "outcome": { "text": "Your sisters and aunts take you into their circle. You are not alone, but your familiar support is gone." } }
@@ -123,13 +123,13 @@
     "text": "You notice that you no longer bear calves. That is how orcas are: females live for decades after their last offspring. You are no longer a mother but a grandmother. What will you have besides life?",
     "choices": [
       { "label": "Lead the group to the well-known places", "outcome": { "text": "You swim in front, and the family follows without argument. You remember where the fish were forty years ago, and you are always right." } },
-      { "label": "Help your daughter and grandchildren", "outcome": { "text": "You stay close to your daughter and her calves and give them the best pieces. The grandchildren grow stronger and bigger than they should." } }
+      { "label": "Help your daughter and grandchildren", "outcome": { "text": "You stay close to your daughter and her calves and give them the best pieces. Your grandchildren find it easier to survive with you around." } }
     ]
   },
   "or_carry_calf": {
     "text": "You still cannot let go. You carry the body on your snout, on your back, push it ahead of you. The days go by. The family does not interfere, only swims alongside.",
     "choices": [
-      { "label": "Carry it a few more days", "outcome": { "text": "You carry it for seventeen days and more than a thousand kilometers. The whole world watches. Then your strength gives out, and at last you let go. The family shares your journey as it shares your pain." } },
+      { "label": "Carry it a few more days", "outcome": { "text": "You carry it for seventeen days and about sixteen hundred kilometres. The whole world watches. Then your strength gives out and you finally let go. Your family shares your road, as it shares your pain." } },
       { "label": "Let go now", "outcome": { "text": "You quietly let go and watch it sink into the depths. The family gathers around you, and at last you breathe evenly." } }
     ]
   },

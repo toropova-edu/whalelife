@@ -49,7 +49,7 @@
     ]
   },
   "hp_gillnet": {
-    "text": "Thin threads stretch along the shore, almost invisible. These are gillnets: they are set for the night and hauled in the morning along with the catch. Fish get tangled in them, and so do you, because you cannot hear them.",
+    "text": "Thin threads stretch along the shore, almost invisible. These are gillnets: they are set for some hours or a day and then hauled in along with the catch. Fish get tangled in them, and so do you, because you cannot hear them.",
     "choices": [
       {
         "label": "Go farther from shore, where there are no nets",
@@ -100,7 +100,7 @@
     ]
   },
   "hp_baltic": {
-    "text": "You swim into a strange, almost fresh sea, where the water is cold and murky and the shores are low. Your distant relatives live here, but only a few hundred are left. You feel that the air here is different, as if everything has stopped.",
+    "text": "You swim into a strange, brackish sea, where the water is cold and murky and the shores are low. Your distant relatives live here, but only a few hundred are left. You feel that the air here is different, as if everything has stopped.",
     "choices": [
       {
         "label": "Stay in the Baltic and look for your own kind",
@@ -194,7 +194,7 @@
     ]
   },
   "hp_seals": {
-    "text": "A grey seal surfaces right next to you and looks at you without expression. Seals sometimes attack porpoises like you, not for food, but just because they can. You know this.",
+    "text": "A grey seal surfaces right next to you and looks at you without expression. Grey seals sometimes attack porpoises like you and kill them, though they do not always eat the prey. You know this.",
     "choices": [
       {
         "label": "Swim away fast",

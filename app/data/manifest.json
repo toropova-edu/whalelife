@@ -55,7 +55,10 @@
     "data/events/false_killer.json",
     "data/events/dusky.json",
     "data/events/bairds_beaked.json",
-    "data/events/male-c.json"
+    "data/events/male-c.json",
+    "data/events/facts-a.json",
+    "data/events/facts-b.json",
+    "data/events/facts-c.json"
   ],
   "speciesExtra": [
     "data/species-extra-a.json",

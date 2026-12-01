@@ -1,0 +1,660 @@
+{
+  "fc_or_granny": {
+    "text": "An old female often travels beside your family, the oldest of the whole community. The people who run your summer census call her Granny (J2). By their reckoning she was born more than a hundred years ago. She has seen more boats come, has seen young orcas taken from the strait for aquariums, and she still leads the way.",
+    "choices": [
+      {
+        "label": "Follow her along her route",
+        "outcome": {
+          "text": "You follow in her wake and reach rich grounds that the young have forgotten. You return well fed and knowing more."
+        }
+      },
+      {
+        "label": "Stay with your own and hunt as usual",
+        "outcome": {
+          "text": "You stay with your family. The old female goes on ahead alone, and you watch her go for a long time."
+        }
+      }
+    ]
+  },
+  "fc_or_penn_cove": {
+    "text": "Boats and a plane drive your pod into a narrow cove. Around you are rows of nets, and on the water are people sizing up the young and the larger calves. In these years orcas are being caught in these straits for aquariums, and families are already losing their young one after another.",
+    "choices": [
+      {
+        "label": "Dive deep and keep together with everyone",
+        "outcomes": [
+          {
+            "text": "The pod dives, and the net is left empty. The boats move back and forth for hours before you slip out into the open strait."
+          },
+          {
+            "text": "The net closes before you can get away. You are lifted out of the water, and you will never see the strait again.",
+            "die": "Captured for an aquarium"
+          }
+        ]
+      },
+      {
+        "label": "Break through the net on your own",
+        "outcomes": [
+          {
+            "text": "You tear through the mesh, leaving strips of skin on it. Your kin remain on the water behind you, and you call to them for a long time afterwards."
+          },
+          {
+            "text": "The net folds around you before you reach the edge. You are lifted out of the water, and you will never see the strait again.",
+            "die": "Captured for an aquarium"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_or_pcb": {
+    "text": "Something that does not exist in nature is accumulating in your blubber: PCBs, old industrial chemicals. They were banned long ago, but they are still in the water and in the fish. Scientists will later find that orcas around Gibraltar and nearby waters carry some of the highest doses in the world, and will link it to how few calves are born.",
+    "choices": [
+      {
+        "label": "Feed near the coast, where the fish are familiar",
+        "outcome": {
+          "text": "You eat familiar fish and notice nothing strange. The water seems the same as ever."
+        }
+      },
+      {
+        "label": "Go farther out to sea after fish",
+        "outcome": {
+          "text": "There is less fish far from shore, but the water is cleaner. You return leaner, but clear-headed."
+        }
+      }
+    ]
+  },
+  "fc_or_type_d": {
+    "text": "An unfamiliar pod of orcas is approaching: round heads, narrow sharp fins and an eye patch that is tiny. Before this, people had seen such whales only on old bones from a stranding in New Zealand in 1955. Now a boat takes aim at you with a light dart to collect a tiny skin sample.",
+    "choices": [
+      {
+        "label": "Pass close to the boat",
+        "outcome": {
+          "text": "The prick is short, like a gnat bite. Later the people will decide that you may belong to a species of your own."
+        }
+      },
+      {
+        "label": "Move away from the boat",
+        "outcome": {
+          "text": "You leave, and the boat is left with nothing. They will remember you by your fin all the same."
+        }
+      }
+    ]
+  },
+  "fc_bn_whistle_20y": {
+    "text": "A whistle reaches you from a strange group, one you have not heard in a very long time. You recognise it at once: it belongs to someone you once swam beside. Later, people will test this on dolphins that lived in pools: bottlenose dolphins recognise the whistle of a former companion even after twenty years apart.",
+    "choices": [
+      {
+        "label": "Answer with the same whistle",
+        "outcome": {
+          "text": "He freezes, then swims up so fast that the water boils. You travel together all day."
+        }
+      },
+      {
+        "label": "Listen and swim on",
+        "outcome": {
+          "text": "You listen until the whistle fades into the distance. It is possible to remember that way too."
+        }
+      }
+    ]
+  },
+  "fc_bn_sarasota": {
+    "text": "Boats unhurriedly circle the shallows and stretch a long net around your group. It does not trap you but only gathers you into a ring. People in the water and on the boat lift you, measure you, take a drop of blood and listen to your heart. In this bay a single community of dolphins has been followed since 1970, generation after generation.",
+    "choices": [
+      {
+        "label": "Lie still until it is over",
+        "outcome": {
+          "text": "After an hour you are released. You swim away a little shaken but unharmed. The people will write down your numbers and will see you again many years later."
+        }
+      },
+      {
+        "label": "Thrash and push out of the ring",
+        "outcomes": [
+          {
+            "text": "You break out, scraping your skin on the mesh. The others are released quietly anyway, and you rejoin them."
+          },
+          {
+            "text": "You get out easily, but cannot settle down for the whole day."
+          }
+        ]
+      }
+    ]
+  },
+  "fc_bn_laguna": {
+    "text": "You hear fishermen waiting along the shore. People will later calculate that nearly all of their catch comes right after a well-timed dive by the dolphins, and that the dolphins who work with the fishermen survive more often than those who hunt alone. This knowledge passes from mother to calf, generation after generation, and has done so for more than a hundred years.",
+    "choices": [
+      {
+        "label": "Drive the mullet toward the net and dive on cue",
+        "outcomes": [
+          {
+            "text": "You dive at the exact moment, and the nets fall on the water. In the chaos you catch a great deal of fish."
+          },
+          {
+            "text": "The nets miss, and the fish escape. The fishermen wave to you as if nothing happened."
+          }
+        ]
+      },
+      {
+        "label": "Hunt on your own, away from shore",
+        "outcome": {
+          "text": "You eat less, but you owe nothing to anyone."
+        }
+      }
+    ]
+  },
+  "fc_pw_tasmania": {
+    "text": "The pod enters a shallow, narrow bay in Tasmania, and echolocation suddenly stops helping you: the water is too shallow. About four hundred and seventy of your kin end up on shoals and on the sand. Rescuers are already at work on the shore, and the water is draining fast.",
+    "choices": [
+      {
+        "label": "Stay with the others in the bay",
+        "outcomes": [
+          {
+            "text": "For a week you are hauled on slings toward deep water, and you live. There are only a little over a hundred like you."
+          },
+          {
+            "text": "Your strength drains too fast, and help cannot reach everyone. You remain on the sand.",
+            "die": "Mass stranding"
+          }
+        ]
+      },
+      {
+        "label": "Turn toward open water and call others to follow",
+        "outcomes": [
+          {
+            "text": "You turn, and a few of your kin follow. You reach deep water while the rest remain behind."
+          },
+          {
+            "text": "No one listens. You leave alone and call to the others from the deep for a long time."
+          }
+        ]
+      }
+    ]
+  },
+  "fc_pw_mercury": {
+    "text": "You live long and eat squid and fish, and what accumulates in you is what accumulates in every animal at the top of the food chain: mercury and old industrial poisons. For many years doctors on the islands have advised people to eat your meat and blubber only very rarely, and not at all for children and pregnant women.",
+    "choices": [
+      {
+        "label": "Hunt squid deeper down",
+        "outcome": {
+          "text": "It is quiet and dark at depth. You return with a squid, and the pod receives you without questions."
+        }
+      },
+      {
+        "label": "Hunt fish nearer the shore",
+        "outcome": {
+          "text": "There is plenty of fish by the shore, and boats flicker far away. You eat your fill."
+        }
+      }
+    ]
+  },
+  "fc_rd_teeth": {
+    "text": "You run your tongue along your jaw. You have very few teeth, and all of them are on the bottom, and fewer still as you age. You have nothing to chew a squid with: you catch it, pin it and swallow it. People believe you get squid by suction rather than by teeth.",
+    "choices": [
+      {
+        "label": "Catch squid by sucking it in",
+        "outcomes": [
+          {
+            "text": "A squid shoots out of the dark straight at you, and you swallow it whole. Teeth seem hardly to matter here."
+          },
+          {
+            "text": "The squid slides past, and you are left with an empty mouth."
+          }
+        ]
+      },
+      {
+        "label": "Wait for the pod and hunt together",
+        "outcome": {
+          "text": "Next to others a squid always comes your way. A pod is more reliable than going alone."
+        }
+      }
+    ]
+  },
+  "fc_rd_taiji": {
+    "text": "A line of boats meets you in the bay. People lower metal pipes into the water and hammer on them, and the sound presses on your hearing so hard that you want to flee from it in the only direction left: toward the shore. This kind of hunt has been carried out here for decades, and Risso's dolphins are often among those driven in.",
+    "choices": [
+      {
+        "label": "Dive and look for a gap between the boats",
+        "outcomes": [
+          {
+            "text": "You find a gap at the far edge and slip away with a few of your kin. The sound stays behind, but rings in your ears for a long time."
+          },
+          {
+            "text": "The line closes. You are driven into the cove along with the others.",
+            "die": "Drive hunt"
+          }
+        ]
+      },
+      {
+        "label": "Stay tight with the whole pod",
+        "outcomes": [
+          {
+            "text": "The pod moves tight and finds a weak spot. You break out to open sea, having lost some."
+          },
+          {
+            "text": "The pod is driven into the cove. It ends quickly, and you cannot take in what is happening.",
+            "die": "Drive hunt"
+          },
+          {
+            "text": "Part of the pod is selected for aquariums, and you remain in a pool. You will never see the ocean again.",
+            "die": "Taken for an aquarium"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_rd_catalina": {
+    "text": "It is a dark night over the island, and squid are rising close to the slope. People on a boat record the sounds of your pod and attach small tags to some of you. They will learn that you dive hundreds of metres for squid, but most often take what rises to you at night almost to the surface.",
+    "choices": [
+      {
+        "label": "Dive deep for squid",
+        "outcomes": [
+          {
+            "text": "You return with a large squid, and the pod is pleased. The tag beeps, but you do not care."
+          },
+          {
+            "text": "It is empty down deep. You return breathless and hungry."
+          }
+        ]
+      },
+      {
+        "label": "Wait for the squid near the surface",
+        "outcome": {
+          "text": "The squid come to you, and you eat without extra effort."
+        }
+      }
+    ]
+  },
+  "fc_cd_biscay_ban": {
+    "text": "In winter it is suddenly quiet along the Bay of Biscay shelf. The vessels that usually tow a net as a pair stay in port: from January 2024 the French authorities close this fishery for a month because too many dolphins are being found dead on the shore. People will later count that the number of dead fell several times over.",
+    "choices": [
+      {
+        "label": "Stay on the shelf with the shoal",
+        "outcome": {
+          "text": "You eat your fill, and no one drags a net after you. The month passes remarkably calmly."
+        }
+      },
+      {
+        "label": "Move into deep water out of habit",
+        "outcome": {
+          "text": "You are used to running, and even in a quiet time you leave. There is less fish here, but you are calm."
+        }
+      }
+    ]
+  },
+  "fc_cd_etp": {
+    "text": "Far to the south, over tropical water, you travel above a shoal of tuna as you always have. A vessel again sets a ring of net around you. In earlier years such rings killed hundreds of thousands of dolphins a year, but now tuna cans are marked \"dolphin safe\", and after closing the ring the vessel backs down so that the edge of the net sinks and you can leave.",
+    "choices": [
+      {
+        "label": "Wait by the sunken edge of the net",
+        "outcomes": [
+          {
+            "text": "The edge sinks, and you swim over one after another. The people haul in the net and watch you go."
+          },
+          {
+            "text": "You hesitate, and the edge sinks too late. A line catches your tail, and you cannot free yourself.",
+            "die": "Killed in a fishermen's purse seine"
+          }
+        ]
+      },
+      {
+        "label": "Break out over the top without waiting",
+        "outcomes": [
+          {
+            "text": "You leap over the floats, and several dolphins repeat your jump."
+          },
+          {
+            "text": "You catch on a rope and fall into the thick of the net.",
+            "die": "Killed in a fishermen's purse seine"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_cd_alboran": {
+    "text": "The farther west, the more dolphins there are. In the Alboran Sea, close to Gibraltar, groups of common dolphins still hold on, while in the eastern Mediterranean almost none remain. People will later place the Mediterranean population in the Red List as \"Endangered\", blaming fewer fish and more nets and ships.",
+    "choices": [
+      {
+        "label": "Head west, toward Gibraltar",
+        "outcome": {
+          "text": "You arrive where you can still meet a hundred of your own. You stay a long while."
+        }
+      },
+      {
+        "label": "Stay in your home waters and look for your own",
+        "outcome": {
+          "text": "You called and called, and only a small group answered, but you stayed with it."
+        }
+      }
+    ]
+  },
+  "fc_cm_colour": {
+    "text": "You notice that your grey skin is paling: white patches appear on your flanks while your head and tail darken. In a few months you will be black and white like the adults, and people who see you will call you the panda dolphin.",
+    "choices": [
+      {
+        "label": "Spin beside your mother, looking yourself over",
+        "outcome": {
+          "text": "You twirl in front of her. She whistles softly, and you realise you are just like everyone around you."
+        }
+      },
+      {
+        "label": "Dive and hunt fish in the dark water",
+        "outcome": {
+          "text": "You catch your first small fish and forget about your own skin."
+        }
+      }
+    ]
+  },
+  "fc_cm_upside_down": {
+    "text": "In a quiet bay you suddenly roll belly-up and begin to spin in place: this is what Commerson's dolphins do, and no one quite knows why. Your mother spins nearby. It looks silly, but for you it is as natural as breathing.",
+    "choices": [
+      {
+        "label": "Keep spinning until you are dizzy",
+        "outcome": {
+          "text": "You spin until the bay blurs into a patch. It seems the whole world is spinning with you."
+        }
+      },
+      {
+        "label": "Roll over and catch a fish belly-up",
+        "outcomes": [
+          {
+            "text": "A fish shoots out of the silt straight into your mouth. You are pleased with your resourcefulness."
+          },
+          {
+            "text": "The fish gets away, and you flop onto your back in the shallows."
+          }
+        ]
+      }
+    ]
+  },
+  "fc_cm_kerguelen_isolated": {
+    "text": "You will never see your relatives from Patagonia: about nine thousand kilometres of ocean lie between you. People will call the Kerguelen Commerson's dolphins a separate subspecies: over a long time you have parted ways with the Patagonian ones and become slightly different. You simply live here, among wind and kelp.",
+    "choices": [
+      {
+        "label": "Follow the shore and look for your own",
+        "outcome": {
+          "text": "You find a small group in the next bay and stay with it."
+        }
+      },
+      {
+        "label": "Stay in the familiar kelp",
+        "outcome": {
+          "text": "You feed in the familiar kelp and need no one."
+        }
+      }
+    ]
+  },
+  "fc_sp_rule2021": {
+    "text": "Boats enter the bay where you rest, but now they stop far away. Since autumn 2021 in Hawaii people have been forbidden to approach spinner dolphins closer than fifty yards, about forty-five metres, or to swim with you. Violators face fines.",
+    "choices": [
+      {
+        "label": "Stay and sleep until evening",
+        "outcomes": [
+          {
+            "text": "You sleep undisturbed. The boats stay far away, and no one gets in the water."
+          },
+          {
+            "text": "Someone still swims closer. You wake, but fall asleep again quickly."
+          }
+        ]
+      },
+      {
+        "label": "Leave for the night hunt early",
+        "outcome": {
+          "text": "You set out for the hunt rested and fed."
+        }
+      }
+    ]
+  },
+  "fc_sp_chase": {
+    "text": "First comes the clatter of a helicopter and the roar of fast speedboats over the water. People herd your pod together and chase it: you race for an hour and more until your muscles burn. Then a ring of net closes around you. You swim over the tuna, and the tuna fishers know it.",
+    "choices": [
+      {
+        "label": "Leap and spin, trying to shake the pursuit",
+        "outcomes": [
+          {
+            "text": "Part of the pod slips past the edge of the net. You are exhausted but alive."
+          },
+          {
+            "text": "You are too tired to get away. The net closes, and you remain in it.",
+            "die": "Killed in a fishermen's purse seine"
+          }
+        ]
+      },
+      {
+        "label": "Dive deep and slip away at depth",
+        "outcomes": [
+          {
+            "text": "At depth the net has not yet closed. You break out with a few kin and travel for a long time without stopping."
+          },
+          {
+            "text": "The net closes first. You become entangled in the lower edge.",
+            "die": "Killed in a fishermen's purse seine"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_fk_postrep": {
+    "text": "You have not carried calves for a long time, yet you live on for many years. This is not so for everyone: after a female stops giving birth she can go on living as long as orcas and a few other toothed whales. Scientists believe you remain in the family for a reason: you know where the prey is, and you help raise your grandchildren.",
+    "choices": [
+      {
+        "label": "Lead your grandchildren to where fish can be caught",
+        "outcome": {
+          "text": "Your grandchildren follow right behind you and learn to read the water. You feel needed."
+        }
+      },
+      {
+        "label": "Save your strength and swim at the tail of the pod",
+        "outcome": {
+          "text": "The young go ahead while you swim at the rear and conserve your strength."
+        }
+      }
+    ]
+  },
+  "fc_fk_weak_hooks": {
+    "text": "Longlines stretch over the water once more, but the hooks are different now: since 2012 Hawaiian longlines may use only hooks that straighten under the weight of a large animal. People devised this for you: that same year your group around Hawaii was added to the American list of endangered animals.",
+    "choices": [
+      {
+        "label": "Take the fish off the line",
+        "outcomes": [
+          {
+            "text": "A hook catches you, but it straightens the moment you pull. Only a scrape on your lip remains."
+          },
+          {
+            "text": "The hook does not straighten at once, and you lose a lot of strength before you get free."
+          }
+        ]
+      },
+      {
+        "label": "Pass the longlines by",
+        "outcome": {
+          "text": "You lose easy prey, but keep your lip whole."
+        }
+      }
+    ]
+  },
+  "fc_fk_sperm": {
+    "text": "Far from shore your pod comes upon a group of sperm whales with calves. The people who watch you from a distance will later write that false killer whales sometimes attack sperm whales. Adult sperm whales are heavy, but your pod moves together and knows how to surround.",
+    "choices": [
+      {
+        "label": "Join the attack",
+        "outcomes": [
+          {
+            "text": "You circle the edge of the group until the sperm whales dive away, and the pod gets what it came for. You are tired but pleased."
+          },
+          {
+            "text": "A sperm whale's tail strikes your side. You leave bruised."
+          },
+          {
+            "text": "A sperm whale's tail strikes you in the head, and the world goes dark.",
+            "die": "Struck by a sperm whale's tail"
+          }
+        ]
+      },
+      {
+        "label": "Watch from the edge and hunt fish",
+        "outcome": {
+          "text": "You stay at the edge and catch fish while the pod is busy. This is safer too."
+        }
+      }
+    ]
+  },
+  "fc_dd_peru_ban": {
+    "text": "Eyes follow you attentively from the boats. Dolphins were hunted here for a long time: the meat was eaten and pieces were used as shark bait. In 1996 this was banned by law, but the ban is not observed everywhere. Some fishermen still keep a harpoon at the ready.",
+    "choices": [
+      {
+        "label": "Keep well away from the boats",
+        "outcome": {
+          "text": "You lose the fish near shore, but remain unharmed."
+        }
+      },
+      {
+        "label": "Follow the anchovy right up to the boats",
+        "outcomes": [
+          {
+            "text": "The fishermen are busy with their nets and pay you no mind. You eat your fill."
+          },
+          {
+            "text": "A harpoon strikes your side. You are hauled to the boat, and you swim no farther.",
+            "die": "Killed by fishermen for bait"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_dd_wursig": {
+    "text": "On a cliff above the bay stand people with an instrument on a tripod. Since the 1970s they have been marking points: where you are, when you leap and how you chase the anchovy. They want to understand why you jump so much. Some say it is a call to the others to hunt, others think it is simply play.",
+    "choices": [
+      {
+        "label": "Leap higher than usual",
+        "outcome": {
+          "text": "You launch out of the water and land flat. The people on the cliff write something in a notebook, and you feel like a star."
+        }
+      },
+      {
+        "label": "Hunt without distraction",
+        "outcome": {
+          "text": "You pay the people no mind and herd the anchovy with everyone else."
+        }
+      }
+    ]
+  },
+  "fc_ht_toxo": {
+    "text": "After a downpour the river turns murky and carries everything from the land into the bay. With the water go microscopic parasite eggs that reached the ground in cat droppings. Later scientists will find that this parasite, Toxoplasma, killed several of the Hector's and Maui dolphins they examined.",
+    "choices": [
+      {
+        "label": "Keep away from the river mouth until the water clears",
+        "outcome": {
+          "text": "You feed farther from the shore, where the water is cleaner. There is little fish, but you are healthy."
+        }
+      },
+      {
+        "label": "Feed at the river mouth: after rain there is plenty of fish",
+        "outcomes": [
+          {
+            "text": "You eat your fill, and this time nothing comes of it."
+          },
+          {
+            "text": "After a few weeks you weaken, and the fever will not let go. The illness takes you.",
+            "die": "Toxoplasmosis"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_ht_2020": {
+    "text": "In the spring of 2020 people widened the zones where gillnets may not be set: the ban now reaches farther from the shore than before. There are fewer floats and lines in your waters. But fishing boats still operate, and you do not know where the boundary lies.",
+    "choices": [
+      {
+        "label": "Go after fish farther from shore",
+        "outcome": {
+          "text": "You go farther than usual and find a shoal where there is not a single line. You return well fed."
+        }
+      },
+      {
+        "label": "Stay along the familiar edge",
+        "outcome": {
+          "text": "You feed where you always do, and this time there are no nets. You are calm."
+        }
+      }
+    ]
+  },
+  "fc_ht_range": {
+    "text": "You live along one stretch of coast and seldom go farther than thirty kilometres from your home bay. Later geneticists will show that neighbouring groups along the coast hardly mix and each lives by itself. Because of this, if one group vanishes, another will not come to take its place.",
+    "choices": [
+      {
+        "label": "Go farther along the shore than usual",
+        "outcome": {
+          "text": "You reach a bay where no one is familiar. Gradually you get used to the new stretch."
+        }
+      },
+      {
+        "label": "Stay by your home bay",
+        "outcome": {
+          "text": "You return to the familiar place and feel at ease among your own."
+        }
+      }
+    ]
+  },
+  "fc_ir_mahakam": {
+    "text": "The locals call you pesut. The river is yours, but heavy coal barges move along it, and plantations and mines work along its banks. About eighty of you remain here. What you fear most is not the barges but invisible lines: more of your kind die in gillnets than in any other way.",
+    "choices": [
+      {
+        "label": "Retreat into side tributaries and lakes",
+        "outcome": {
+          "text": "It is quiet in the tributaries, and there is enough fish. The barges stay on the main channel."
+        }
+      },
+      {
+        "label": "Feed in the main channel among the vessels",
+        "outcomes": [
+          {
+            "text": "There is plenty of fish, and you fill up, deftly dodging the barges."
+          },
+          {
+            "text": "A barge comes round the bend, and the engine's noise drowns your echo. You notice it too late.",
+            "die": "Collision with a barge"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_ir_electro": {
+    "text": "In the evening a light flickers in the dark water, and wires from a boat generator are lowered into the river. Fish float up stunned, and even from afar you feel the jolt in the water. People call it electrofishing: it is forbidden, yet it is used, and for dolphins it is far worse than an ordinary net.",
+    "choices": [
+      {
+        "label": "Get as far as possible from the light",
+        "outcome": {
+          "text": "You go downstream until the jolts disappear. There is less fish here, but you are whole."
+        }
+      },
+      {
+        "label": "Pick up stunned fish at the edge of the light",
+        "outcomes": [
+          {
+            "text": "You snatch fish and leave before the wires move. You are fed, but your ears ring for a long time."
+          },
+          {
+            "text": "The current catches you in the shallows. A cramp seizes your body, and you sink.",
+            "die": "Killed by electrofishing"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_ir_laos": {
+    "text": "You swim upriver toward the rapids at the border of Laos and Cambodia. Dolphins used to live here, but the pool is empty: in 2022 the last one known to people died. Farther upstream there is no one to call to. You whistle, and the only answer is the river rolling over the stones.",
+    "choices": [
+      {
+        "label": "Keep calling until you are hoarse",
+        "outcome": {
+          "text": "You call all night. Only an echo answers, and you turn back."
+        }
+      },
+      {
+        "label": "Return to your own downstream",
+        "outcome": {
+          "text": "You return to the pool where you are known. You stay beside those who answer."
+        }
+      }
+    ]
+  }
+}

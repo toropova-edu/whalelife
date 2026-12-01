@@ -1,6 +1,6 @@
 {
   "cb_birth": {
-    "text": "You are born in dark water above the deep ocean. Your mother hunts at a depth of a kilometer, and you will have to learn the same. Around you is a tight little group: six or seven creatures who hardly make a sound. You grow used to living in silence.",
+    "text": "You were born in dark water above the deep ocean. Your mother hunts at a depth of a kilometer, and you will have to learn the same. Around you is a small, tight group: a few creatures that hardly make a sound. You get used to living in silence.",
     "choices": [
       { "label": "Stay near your mother at the surface", "outcome": { "text": "You lie beside her and breathe quietly. While she dives, your aunt keeps watch over you. Time flows very slowly." } },
       { "label": "Try diving to short depths on your own", "outcomes": [
@@ -13,7 +13,7 @@
     "text": "You can do what no other mammal can: dive nearly three kilometers and stay down for more than two hours. Your heart slows, blood withdraws from everything unnecessary, and you go into the blackness. Today you feel you can do more than usual.",
     "choices": [
       { "label": "Go deeper and longer than ever before", "outcomes": [
-        { "text": "You go lower and lower, until the clicks return from a depth where a giant squid lives. You take it and come back after more than two hours. It is your best dive." },
+        { "text": "You go lower and lower until your clicks come back from a large squid. You take it and return after more than two hours. It is your best dive." },
         { "text": "You go too far. On the way back your vision blurs, and you barely reach air." },
         { "text": "Your body cannot take it. The dark water closes over you, and you do not rise.", "die": "A dive too deep and too long" }
       ] },
@@ -57,10 +57,10 @@
     ]
   },
   "cb_orca_hunt": {
-    "text": "The orcas come fast and silent. They know you are weaker and have trouble escaping a chase at the surface. The group is surrounded: you have no dorsal fin to cling to and no big pod to defend you.",
+    "text": "Killer whales arrive fast and silent. They know you are weaker and that it is hard to escape a chase at the surface. Your group is small: you have neither the speed nor the numbers to defend yourselves.",
     "choices": [
       { "label": "Dive as deep as you can", "outcomes": [
-        { "text": "You go a kilometer down, and the orcas do not dare follow. You return two hours later, when they are long gone." },
+        { "text": "You go a kilometer down, and the killer whales do not dare to follow. You return an hour or two later, when they have long gone." },
         { "text": "The orcas wait at the surface. You come up weakened, and they are already waiting.", "die": "Killer whale attack" }
       ] },
       { "label": "Scatter in different directions", "outcomes": [
@@ -72,15 +72,15 @@
   "cb_satellite_tag": {
     "text": "A small boat approaches very quietly. A man at the bow holds a long pole with something shiny on the end. They want to tag you, to learn how you live: where you go, how deep you dive, how long you spend without air.",
     "choices": [
-      { "label": "Let them attach the tag", "outcome": { "text": "A short click at the base of your fin, and that is all. You will dive nearly three kilometers and stay down three and a half hours. The whole world will see this number, and you will become a record-holder without knowing it." } },
+      { "label": "Let them attach the tag", "outcome": { "text": "A short click at the base of your fin, and that is all. Some of your kin go down almost three kilometers, others stay below more than three and a half hours. The whole world will see those numbers, and you will become a record-holder without knowing it." } },
       { "label": "Dive without waiting", "outcome": { "text": "You go into the depths before the pole touches your skin. The boat is left at the surface. They will keep trying to catch you, but not today." } }
     ]
   },
   "cb_giant_squid": {
-    "text": "At two kilometers' depth, in absolute darkness, you hear a returning echo: a huge body with long tentacles. A giant squid. You have long wanted to get hold of one.",
+    "text": "Deep down, in absolute darkness, you hear an echo return: a huge body with long tentacles. A large squid. You have long wanted to reach one like this.",
     "choices": [
       { "label": "Attack, sucking it in with a powerful gulp", "outcomes": [
-        { "text": "You latch on like a pump, and the squid vanishes into your mouth. Your belly is set for a week. Round sucker scars remain on your skin." },
+        { "text": "You suck like a pump, and the squid vanishes into your mouth. Your stomach is set for a week. Scratches from its tentacles remain on your skin." },
         { "text": "The squid proves too slippery and escapes, leaving a cloud of ink. You return with nothing." }
       ] },
       { "label": "Find a smaller squid", "outcome": { "text": "You leave the giant in peace and catch the smaller ones. It is enough for you." } }

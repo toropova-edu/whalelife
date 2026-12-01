@@ -10,7 +10,7 @@
     ]
   },
   "sh_milk": {
-    "text": "Your mother's milk is thick and rich as cream. You drink many times an hour and grow so fast you do not even notice. Today everything around is very quiet, and you can settle however you like.",
+    "text": "Your mother's milk is thick and rich, like cream. You drink it many times a day and grow so fast that you do not notice it yourself. Today it is very quiet all around and you can settle however you like.",
     "choices": [
       { "label": "Drink often, in small amounts", "outcome": { "text": "You take your time, and your mother stays calm. Day after day you gain weight steadily, without jolts." } },
       { "label": "Drink greedily while she lets you", "outcomes": [
@@ -112,7 +112,7 @@
     "text": "The sound comes from nowhere and everywhere at once: piercing, crushing, like a blow to the head. It is like nothing you have ever heard. You want to flee.",
     "choices": [
       { "label": "Rise to the surface", "outcomes": [
-        { "text": "You rise too fast. Your body burns, bubbles pierce your joints, and you barely hold on at the surface. You will never dive the way you used to." },
+        { "text": "You rise too fast. Your body burns, bubbles seem to boil in your blood, and you can barely stay at the surface. You will never dive the way you used to." },
         { "text": "You break out of the zone of sound and breathe as if you had escaped from hell. Gradually the sound fades." },
         { "text": "You throw yourself onto a shoal, disoriented. The surf drags you farther and farther from deep water.", "die": "Stranded after sonar" }
       ] },
@@ -264,7 +264,7 @@
     ]
   },
   "sh_calf_year": {
-    "text": "The calf is born alive and well. It is blind to the world, presses against you and drinks milk almost without pause. For the whole first year you will be its protection.",
+    "text": "The calf is born alive and healthy. It knows nothing of the world yet, presses against you and drinks milk almost without pause. All through its first year you will be its protection.",
     "choices": [
       { "label": "Stay in the shallows, away from predators", "outcomes": [
         { "text": "You follow the shoals, where deep-water predators cannot reach. The calf grows strong and curious. By the end of the year it is already asking to dive deeper." },

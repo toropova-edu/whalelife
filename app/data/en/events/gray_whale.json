@@ -1,6 +1,6 @@
 {
   "gw_lagoon_birth": {
-    "text": "You were born in a warm lagoon in Baja California, where the shallow water protects against predators. Mothers gather here from all over the Pacific. The lagoon is full of splashing, snorting and the heavy smell of nursing whales.",
+    "text": "You were born in a warm Baja California lagoon where the shallow water shields you from predators. Mothers come here in winter to give birth after traveling thousands of kilometers. The lagoon is full of splashing, snorting and the heavy smell of nursing whales.",
     "choices": [
       { "label": "Stay near your mother in the shallowest spot", "outcome": { "text": "You lie in the shallows, and lazy waves rock you like a cradle. Your mother dozes beside you, and you need no ocean." } },
       { "label": "Explore the lagoon", "outcomes": [
@@ -10,7 +10,7 @@
     ]
   },
   "gw_first_migration": {
-    "text": "Spring arrives, and your mother turns north. Ahead is the longest journey of any mammal on Earth: more than eight thousand kilometers along the coast to the Arctic waters where you will feed. You are still small, but you go.",
+    "text": "Spring comes, and your mother turns north. You face one of the longest journeys of any mammal: some eight thousand kilometers along the coast to the Arctic waters where you will feed. You are still small, but you are going.",
     "choices": [
       { "label": "Keep right by the shore, in the surf zone", "outcomes": [
         { "text": "Your mother leads you through the surf foam, and you feel the water press against your sides. It is hard, but deep-water predators cannot reach you there." },

@@ -49,7 +49,7 @@
     ]
   },
   "hb_heat_run": {
-    "text": "Ten males race ahead. They shove, slap with their tails and strain forward after a single female. The water boils. It is called a heat run, and you are either in it or you are not.",
+    "text": "Several males are racing ahead. They shove, slap their tails and strain to get ahead for one female. The water boils. This is called a heat run, and you are either in it or not.",
     "choices": [
       { "label": "Join the race", "outcomes": [
         { "text": "You fight your way forward, taking blows from flippers, and in the end find yourself beside the female. She tolerates you. A year later you have an offspring." },
@@ -83,7 +83,7 @@
     ]
   },
   "hb_migration": {
-    "text": "The time comes to leave the cold waters and head south, where it is warm and where calves are born. The way is long, up to eight thousand kilometers, and every year you choose your route anew.",
+    "text": "It is time to leave the cold waters and head south, to the warmth where calves are born. The way is long, for some whales eight thousand kilometers or more, and you decide which route to take.",
     "choices": [
       { "label": "Follow the coast, like everyone else", "outcomes": [
         { "text": "You take the familiar route, meeting friends and familiar shoals along the way. You reach the south without adventure, but whole." },

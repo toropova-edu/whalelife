@@ -33,7 +33,7 @@
     ]
   },
   "pk_squid_dive": {
-    "text": "Squid rise at night, and you go to meet them. You dive almost soundlessly, guided by thin clicks that neither sharks nor orcas can hear. Your whole life is built on silence.",
+    "text": "Squid rise at night, and you go to meet them. You dive almost silently, steering by very high-pitched clicks that, scientists suspect, killer whales cannot hear. Your whole life is built on silence.",
     "choices": [
       { "label": "Dive four hundred meters", "outcomes": [
         { "text": "You find a school of squid and take several. On the way back your body aches, but the prey is with you." },
@@ -50,7 +50,7 @@
     ]
   },
   "pk_false_gill": {
-    "text": "Behind your eye there is a pale, curved mark that looks like a shark's gill. Your mother explained that it is a trick: those who hunt you sometimes mistake you for something else. Today you will find out whether it is true.",
+    "text": "Behind your eye is a pale, curved mark that looks like a shark's gill. It is thought to be a trick: predators may take you for something else. Today you will find out whether that is true.",
     "choices": [
       { "label": "Turn sideways to the predator and show the mark", "outcomes": [
         { "text": "The predator slows, thinking it over, and loses a few seconds. You manage to get away. The mark worked!" },

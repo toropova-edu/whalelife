@@ -10,7 +10,7 @@
     ]
   },
   "bj_goddess": {
-    "text": "People stand on boats along the bank and watch you. They toss grains of rice into the water and quietly call you the Goddess of the Yangtze. An old legend says you were once a princess who drowned in the river.",
+    "text": "People stand on boats along the bank and watch you. They quietly call you the Goddess of the Yangtze. An old legend says you were once a girl who drowned in the river.",
     "choices": [
       { "label": "Swim up and show yourself", "outcome": { "text": "You surface beside a boat, and the people freeze. An old man at the stern bows his head and whispers something. You do not understand the words, but you feel their respect." } },
       { "label": "Dive and disappear", "outcome": { "text": "You slip quietly into the depths. Legends live on without you, and you do not have to live up to them." } }
@@ -112,7 +112,7 @@
     ]
   },
   "bj_lake": {
-    "text": "The rainy season arrives, and the river overflows its banks. The huge lakes Dongting and Poyang fill with water, and the whole plain turns into a flood. There is a lot of fish here and no barges at all.",
+    "text": "The rainy season arrives, and the river overflows its banks. The huge lakes Dongting and Poyang fill with water, and the whole plain turns into a flood. There is a lot of fish here and hardly any barges.",
     "choices": [
       { "label": "Go into the lake for the season", "outcomes": [
         { "text": "You spend months in still water. Here you eat, doze and almost forget that the rest of the world drones beyond the lake's walls." },

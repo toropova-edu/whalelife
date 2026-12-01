@@ -1,6 +1,6 @@
 {
   "era_sail_whaleboat": {
-    "text": "From the surface comes the splash of oars and measured thumps: this is how whaleboats row. Six oarsmen and a harpooner in the bow are coming toward you slowly, without a word. You feel the shadow of the boat overhead.",
+    "text": "From the surface comes the splash of oars and measured thumps: this is how whaleboats row. Six men in the boat, with the harpooner in the bow, are coming toward you slowly, without a word. You feel the shadow of the boat overhead.",
     "choices": [
       {
         "label": "Dive deep and lie low",
@@ -138,7 +138,7 @@
     ]
   },
   "era_moratorium": {
-    "text": "Something has changed. The harpoon ships that have followed your trail all your life suddenly stop hunting. People have agreed: the hunt is banned. You do not yet understand what this means, but you notice that a few more voices can be heard around you.",
+    "text": "Something has changed. The harpoon ships that have followed your trail all your life suddenly stop hunting. Countries have agreed: commercial hunting is banned. You do not yet understand what this means, but you notice that a few more voices can be heard around you.",
     "choices": [
       {
         "label": "Approach the ship and see what it is doing",

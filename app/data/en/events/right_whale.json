@@ -10,7 +10,7 @@
     ]
   },
   "rw_callosities": {
-    "text": "White, rough bumps are growing on your head, crusted with whale lice. Every whale's pattern is its own, like a fingerprint. Scientists in a small boat are already photographing you from above.",
+    "text": "White, rough bumps grow on your head, crusted with whale lice. Every whale's are different, like a fingerprint. Scientists in a small boat are already photographing your head.",
     "choices": [
       { "label": "Swim up to the scientists' boat", "outcome": { "text": "You circle beside the hull while the people click their cameras. A few weeks later an entry appears in the catalog: you are given a number and, it seems, a name." } },
       { "label": "Dive and slip away", "outcome": { "text": "You quietly slip into the depths. The scientists do not get the shot they need, and you stay nameless, as before." } }
@@ -30,7 +30,7 @@
     ]
   },
   "rw_ship_lane": {
-    "text": "You move along right at the surface, feeding. Through the water comes a steady drone that grows louder and louder. You are so intent on the copepods that you will hear it too late: some of the busiest shipping lanes pass through these waters.",
+    "text": "You move along the surface, eating. A steady hum comes through the water, growing louder. You are so absorbed in the copepods that you will hear it too late: busy shipping lanes run through these waters.",
     "choices": [
       { "label": "Dive the moment you hear the drone", "outcomes": [
         { "text": "You drop into the depths and the ship passes overhead, leaving a foamy wake. You surface and go on feeding." },
@@ -50,7 +50,7 @@
         { "text": "This year there are fewer calanus than usual, and you have to search. You come back much later than planned." }
       ] },
       { "label": "Go to the Gulf of St. Lawrence", "outcomes": [
-        { "text": "A new place, where no one sets lobster traps and the water is thick with crustaceans. You are lucky: you have found a new home." },
+        { "text": "A place that more of your kind have been heading to in recent years, where the water is thick with crustaceans. You are lucky: you have found a new home." },
         { "text": "There are nets here too: different ones, but no less dangerous. You barely get out of them." }
       ] }
     ]
@@ -63,7 +63,7 @@
     ]
   },
   "rw_slow_calving": {
-    "text": "You have not given birth in many years. Females of your kind used to bear a calf every three years, and now six or seven often pass. Your body is worn out from nets, from feeding, from long journeys. But the season has come.",
+    "text": "You have not given birth for many years. Females of your kind used to bring a calf every three or four years, and now six years or more often pass. Your body is worn down by nets, by scarce food, by long journeys. But the season has come.",
     "choices": [
       { "label": "Head south, to the calving grounds", "outcomes": [
         { "text": "You swim into warm water and find a male. A year later you are carrying a calf, and all your exhaustion vanishes." },

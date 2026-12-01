@@ -163,9 +163,13 @@
       "male"
     ],
     "lifespan": {
-      "any": [
+      "female": [
+        45,
+        58
+      ],
+      "male": [
         50,
-        80
+        84
       ]
     },
     "maturity": {

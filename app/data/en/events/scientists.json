@@ -17,7 +17,7 @@
     ]
   },
   "sci_listening_cables": {
-    "text": "On the seabed lie cables with hundreds of sensitive microphones. The military hung them to listen for foreign submarines. They hear submarines poorly, but they hear your voice for hundreds of kilometers. Later these recordings will be declassified, and researchers will learn from them where you go.",
+    "text": "On the seabed lie cables with hundreds of sensitive microphones. The navy laid them to listen for foreign submarines. They hear submarines poorly, but they hear your voice for hundreds of kilometers. Later these recordings will be declassified, and researchers will learn from them where you go.",
     "choices": [
       {
         "label": "Sing as usual",
@@ -56,7 +56,7 @@
     ]
   },
   "sci_orca_census": {
-    "text": "The same boat comes every summer. Since 1976, researchers have been counting all of you by name, by the patches on your backs and the shapes of your fins. Back then they counted seventy-one. They know who is whose son, who has lost whom, and they record each one.",
+    "text": "Every summer the same boat comes. Since 1976 the researchers have been counting all of you by name, by the patches on your backs and the shapes of your fins. In the beginning there were about seventy of you. They know whose son is whose, who has lost whom, and they write down every one.",
     "choices": [
       {
         "label": "Pass close to the boat",
@@ -107,7 +107,7 @@
     ]
   },
   "sci_right_catalog": {
-    "text": "An airplane passes low and slow over the water. The people inside photograph your head, because the pattern of callosities on it is unique in the world. Since 1980 they have kept a catalog by these patterns: every whale is recorded separately, and there are already more than two million photos.",
+    "text": "A plane passes low and slow over the water. The people inside photograph your head, because the pattern of callosities on it is one of a kind. Since 1980 they have kept a catalog of these patterns: every whale is recorded separately, and some have been known for decades.",
     "choices": [
       {
         "label": "Swim calmly beneath the airplane",

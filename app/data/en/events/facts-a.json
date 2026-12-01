@@ -1,0 +1,1080 @@
+{
+  "fc_hb_zanzibar": {
+    "text": "You hear songs of males from unfamiliar waters, and something pulls you farther than usual. One day a male seen off Colombia will turn up off Zanzibar: the straight line between the two places is more than thirteen thousand kilometers, and his real path was longer.",
+    "choices": [
+      {
+        "label": "Follow the call across several oceans",
+        "outcomes": [
+          {
+            "text": "You travel for months and arrive at a strange shore where unfamiliar males sing. You will return with stories no one in your home waters has heard."
+          },
+          {
+            "text": "The road wears you down: the foreign waters are nearly empty, with few females. You return with your fat reserves spent, but with experience."
+          }
+        ]
+      },
+      {
+        "label": "Stay in your usual waters",
+        "outcome": {
+          "text": "You sing your song along familiar shores and meet old friends."
+        }
+      }
+    ]
+  },
+  "fc_hb_lobtail": {
+    "text": "Off New England, your kin are feeding in a new way: they slap the water with their tails, then dive and blow bubbles. This trick was first noticed in one whale in the early 1980s, and each year more whales copy it. You watch and wonder whether to learn it.",
+    "choices": [
+      {
+        "label": "Learn the new trick",
+        "outcomes": [
+          {
+            "text": "You copy a neighbor again and again, and soon a school of sand lance bunches into a dense cloud. You eat your fill and show the trick to others."
+          },
+          {
+            "text": "Your tail strikes at the wrong moment and the fish scatter. You will have to practice more."
+          }
+        ]
+      },
+      {
+        "label": "Keep feeding the old way",
+        "outcome": {
+          "text": "You eat as you always have. There is enough food, and you are at ease."
+        }
+      }
+    ]
+  },
+  "fc_hb_whisper": {
+    "text": "You and your mother hardly speak aloud: the sounds between you are very quiet, almost a whisper. Scientists will later suggest that this keeps you from giving yourselves away to killer whales and pushy males.",
+    "choices": [
+      {
+        "label": "Answer in a whisper",
+        "outcome": {
+          "text": "You stay at her side and answer with a soft hum. Your mother settles, and so do you."
+        }
+      },
+      {
+        "label": "Call out loudly when your mother swims off",
+        "outcomes": [
+          {
+            "text": "Your mother returns so fast you barely have time to be surprised. She nudges you: quieter."
+          },
+          {
+            "text": "A strange male comes up to the sound. Your mother puts herself between you and him, and you have to stay closer."
+          }
+        ]
+      }
+    ]
+  },
+  "fc_bw_52hz": {
+    "text": "You sing at fifty-two hertz, noticeably higher than other blue whales. Scientists listening to the ocean follow a lone voice for decades, unlike any known call. They will call you the loneliest whale, though they know nothing about you.",
+    "choices": [
+      {
+        "label": "Keep singing at your own pitch",
+        "outcome": {
+          "text": "Your voice is heard on distant shores. There is no answer, but there is a strange dignity in the silence."
+        }
+      },
+      {
+        "label": "Tune your voice to the others",
+        "outcome": {
+          "text": "You no longer stand out among the other voices. You are not sure it is any easier."
+        }
+      }
+    ]
+  },
+  "fc_bw_1966": {
+    "text": "You move through Antarctic waters where whales grow ever fewer. Blue whales here once numbered in the hundreds of thousands, but within a few decades factory ships brought them nearly to nothing. In 1966 hunting blue whales will be banned everywhere, but not every ship will obey.",
+    "choices": [
+      {
+        "label": "Keep well away from the ships",
+        "outcomes": [
+          {
+            "text": "You hear the hum from afar and slip to the other side of the sea. There is less food there, but it is calmer."
+          },
+          {
+            "text": "A ship overtakes you. After that you remember only the whistle.",
+            "die": "Whaling"
+          }
+        ]
+      },
+      {
+        "label": "Go north, into warmer water",
+        "outcome": {
+          "text": "You leave the cold south early. There are fewer ships there, but also less krill."
+        }
+      }
+    ]
+  },
+  "fc_bw_heart": {
+    "text": "When you go deep after krill, your heart, the largest on Earth, slows almost to a stop: only a few beats a minute. At the surface it speeds up many times over. Scientists will later measure this directly and marvel at how little energy you spend.",
+    "choices": [
+      {
+        "label": "Go on a long dive",
+        "outcomes": [
+          {
+            "text": "Your heart slows, and you gather a cloud of krill without hurry. At the surface you breathe fast until your pulse picks up again."
+          },
+          {
+            "text": "The cloud is far off, and you come back without having eaten your fill."
+          }
+        ]
+      },
+      {
+        "label": "Feed near the surface in shallow dives",
+        "outcome": {
+          "text": "You gather what is near the surface. It is thin, but your pulse stays calm."
+        }
+      }
+    ]
+  },
+  "fc_fw_elephant": {
+    "text": "Dozens of fin whales have gathered off Elephant Island in Antarctica, and on some days as many as a hundred and fifty. So many have not been seen together here since the whaling era: hunting left only a small fraction of your kind. This is your place, and you are coming back.",
+    "choices": [
+      {
+        "label": "Join the feeding group",
+        "outcomes": [
+          {
+            "text": "You feed side by side with dozens of whales, as your ancestors did. There is krill enough for all."
+          },
+          {
+            "text": "The group is crowded, and the krill swarms thin out fast. You drift aside, but you are fed."
+          }
+        ]
+      },
+      {
+        "label": "Feed at the edge, away from the rest",
+        "outcome": {
+          "text": "You find your own swarm off to the side. Calm and satisfying."
+        }
+      }
+    ]
+  },
+  "fc_fw_iceland": {
+    "text": "A whaling ship from Iceland is moving nearby. Fin whales are hunted here again: the hunt resumed in 2006, then was stopped and allowed again several times.",
+    "choices": [
+      {
+        "label": "Head out into the open ocean, away from the coast",
+        "outcomes": [
+          {
+            "text": "You travel for days until the hum disappears. There is less food in open water, but you are unharmed."
+          },
+          {
+            "text": "The ship moves faster than you thought. The world turns red.",
+            "die": "Whaling"
+          }
+        ]
+      },
+      {
+        "label": "Dive and hide",
+        "outcomes": [
+          {
+            "text": "You stay down until the engine overhead falls silent. You surface far from shore to breathe."
+          },
+          {
+            "text": "You surface too close to the ship. You remember nothing more.",
+            "die": "Whaling"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_fw_pelagos": {
+    "text": "In summer you feed in the Ligurian Sea, where three countries, France, Italy and Monaco, have set up a sanctuary for whales. Krill rises to the surface at night, and you do well here. You know nothing of borders on a map, and ships still cross this sea.",
+    "choices": [
+      {
+        "label": "Feed near the surface at night",
+        "outcomes": [
+          {
+            "text": "You eat your fill in the dark and go deep at dawn."
+          },
+          {
+            "text": "In the dark you do not hear the ship until it is too late.",
+            "die": "Ship strike"
+          }
+        ]
+      },
+      {
+        "label": "Feed deeper, out of the ships' reach",
+        "outcome": {
+          "text": "You gather a swarm at depth. It takes longer, but it is safer."
+        }
+      }
+    ]
+  },
+  "fc_gw_scammon": {
+    "text": "Whaleboats with harpoons approach your lagoon: Captain Charles Scammon found its entrance in 1857, and others followed. The hunters call you \"devilfish\": a mother with a calf defends herself so fiercely that boats are overturned.",
+    "choices": [
+      {
+        "label": "Leave the lagoon for the open sea",
+        "outcomes": [
+          {
+            "text": "You leave at night while the boats are at anchor. The lagoon is behind you, but you are unharmed."
+          },
+          {
+            "text": "Boats are waiting at the entrance. It ends quickly.",
+            "die": "Killed by whalers in the lagoon"
+          }
+        ]
+      },
+      {
+        "label": "Hide in the shallows",
+        "outcomes": [
+          {
+            "text": "The boats do not dare to enter the shallows, and you wait for them to leave."
+          },
+          {
+            "text": "The hunters wade the shallows and harpoon you. The water turns red.",
+            "die": "Killed by whalers in the lagoon"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_gw_atlantic": {
+    "text": "The Arctic ice is melting earlier each year, opening a way along the northern shores that gray whales have not used for ages. One of your kin will end up in the Atlantic, where the species has not been seen for centuries: in 2010 a whale will be spotted off Israel, and then Spain.",
+    "choices": [
+      {
+        "label": "Keep going east along the ice edge",
+        "outcomes": [
+          {
+            "text": "You travel through unfamiliar seas until you lose count of the days. Returning will not be easy, but none of your kind has seen what you saw."
+          },
+          {
+            "text": "The ice closed in, and you turn back, having lost several weeks of feeding."
+          }
+        ]
+      },
+      {
+        "label": "Return to your usual shore",
+        "outcome": {
+          "text": "You take the familiar road. There is little new, but you are well fed."
+        }
+      }
+    ]
+  },
+  "fc_gw_dieoff": {
+    "text": "Along the coast you see more and more dead kin, thin and pale. In these years hundreds of gray whales will die off North America, and scientists will link it to the northern feeding grounds growing poorer.",
+    "choices": [
+      {
+        "label": "Linger in the lagoons and feed in the shallows",
+        "outcomes": [
+          {
+            "text": "You find some mud with crustaceans and slowly gain weight."
+          },
+          {
+            "text": "There is almost no food. You grow weak and do not rise again.",
+            "die": "Starvation: food grew scarce"
+          }
+        ]
+      },
+      {
+        "label": "Go north earlier than usual",
+        "outcomes": [
+          {
+            "text": "You reach the feeding grounds first and find untouched bottom. You remember this route."
+          },
+          {
+            "text": "The road exhausts you, and the bottom in the north is barren. You turn back emaciated."
+          }
+        ]
+      }
+    ]
+  },
+  "fc_bh_roys": {
+    "text": "In 1848 a sailing ship enters the Bering Strait, and hundreds follow. Within a few decades whalers from New England will kill most of your kin in these waters. You do not know the words \"New England\", but you feel the waters have grown dangerous.",
+    "choices": [
+      {
+        "label": "Go under the ice",
+        "outcomes": [
+          {
+            "text": "You slip into narrow leads that ships cannot reach. Overhead you hear oars and shouting."
+          },
+          {
+            "text": "The ice thins, and you surface too close to the boats. It happens fast.",
+            "die": "Whaling"
+          }
+        ]
+      },
+      {
+        "label": "Stay at the ice edge",
+        "outcomes": [
+          {
+            "text": "You spot the sails from afar and withdraw into the ice. You remember what they look like."
+          },
+          {
+            "text": "The boats come through the fog, and you hear them too late.",
+            "die": "Whaling"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_bh_census": {
+    "text": "Every spring on the ice edge near Barrow, people pitch tents: they listen for you with hydrophones and count as you pass along the leads. Their calculations will say there are about seventeen thousand of you in these waters, and the number is growing.",
+    "choices": [
+      {
+        "label": "Pass along the lead as usual",
+        "outcome": {
+          "text": "You follow the familiar route. Voices carry faintly over the water, then fall silent."
+        }
+      },
+      {
+        "label": "Rest at the edge and listen",
+        "outcome": {
+          "text": "You hold still under the ice and listen. Far away someone is singing, and you do not feel alone."
+        }
+      }
+    ]
+  },
+  "fc_bh_genes": {
+    "text": "You live longer than almost any other mammal: whales of your kind estimated at more than two hundred years old are known. Scientists will later find unusual versions of genes in whales like you that repair damage to DNA, and wonder whether that is the secret.",
+    "choices": [
+      {
+        "label": "Live through another winter without hurry",
+        "outcome": {
+          "text": "You feed and sing, and the winter passes quietly. You feel time flow differently."
+        }
+      },
+      {
+        "label": "Remember all the winters gone by",
+        "outcome": {
+          "text": "Ice and voices pass before you. You lie by the edge for a long time, but you feel warm inside."
+        }
+      }
+    ]
+  },
+  "fc_rw_basque": {
+    "text": "In the Strait of Belle Isle off Labrador stand Basque whalers: from their boats they strike whales like you with harpoons and melt the blubber in shore ovens. Your kind swims slowly, near the surface, and perhaps that is why you are called the \"right\" whale.",
+    "choices": [
+      {
+        "label": "Head out to open sea",
+        "outcomes": [
+          {
+            "text": "You travel far from shore, where the boats do not chase. You breathe less often and endure the long haul."
+          },
+          {
+            "text": "They catch you even here. You remember nothing more.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Stay in the shallows by the coast",
+        "outcomes": [
+          {
+            "text": "The boats pass by, and you stay unharmed."
+          },
+          {
+            "text": "The harpoon strikes true. The water by the shore turns red.",
+            "die": "Killed by whalers"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_rw_2017": {
+    "text": "Summer 2017: in the Gulf of St. Lawrence your kin are found dead, one after another. Seventeen whales of your kind will die within the year, and Canada will close some waters to fishers and limit ship speeds.",
+    "choices": [
+      {
+        "label": "Leave the gulf and head south",
+        "outcomes": [
+          {
+            "text": "You leave the gulf and find food in other waters. The experience stays with you."
+          },
+          {
+            "text": "There is less food to the south, and you return with far less fat than usual."
+          }
+        ]
+      },
+      {
+        "label": "Stay and feed, keeping clear of fishing gear",
+        "outcomes": [
+          {
+            "text": "You feed carefully away from ropes and ships. You are lucky."
+          },
+          {
+            "text": "A rope wraps around you, and you cannot break free.",
+            "die": "Entangled in fishing gear"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_rw_1935": {
+    "text": "There are fewer harpoons around. An international agreement banned hunting whales like you in 1935, but so few of you remain that recovery will take decades. You know nothing of the treaty; you only feel the waters are a little calmer.",
+    "choices": [
+      {
+        "label": "Return to your old waters by the coast",
+        "outcomes": [
+          {
+            "text": "You find the familiar shoals and copepods. It is quiet here."
+          },
+          {
+            "text": "There is little food at the old places, and you spend time searching."
+          }
+        ]
+      },
+      {
+        "label": "Stay cautious and keep away from shore",
+        "outcome": {
+          "text": "You live quietly and unnoticed. It brings peace, though not abundance."
+        }
+      }
+    ]
+  },
+  "fc_rc_species": {
+    "text": "For years scientists called you a Bryde's whale, then compared your bones and genes and decided you are a species of your own. In 2021 you will be named in honor of whale researcher Dale Rice. You still do not know that a boat is watching you.",
+    "choices": [
+      {
+        "label": "Rise near the boat and take a breath in view",
+        "outcome": {
+          "text": "The people on board fall silent. They photograph you and record your breathing."
+        }
+      },
+      {
+        "label": "Stay deep, away from the boat",
+        "outcome": {
+          "text": "The boat circles above you for hours and leaves. You remain a mystery for another season."
+        }
+      }
+    ]
+  },
+  "fc_rc_night": {
+    "text": "By day you feed near the bottom, and at night you rise to the surface and stay near it for long periods, diving only shallowly. Scientists who tag two such whales will notice that night is exactly when you are most at risk of being in a ship's path.",
+    "choices": [
+      {
+        "label": "Rest at the surface at night as usual",
+        "outcomes": [
+          {
+            "text": "The night passes quietly. You doze at the surface and greet the dawn."
+          },
+          {
+            "text": "A huge shadow comes out of the dark. You have no time to understand anything.",
+            "die": "Ship strike"
+          }
+        ]
+      },
+      {
+        "label": "Move away from the shipping lanes at night",
+        "outcome": {
+          "text": "You spend energy on the move, but the night passes calmly."
+        }
+      }
+    ]
+  },
+  "fc_rc_plastic": {
+    "text": "Debris floats in the water: scraps, films, hard fragments. In 2019 one of your kind will be found in the shallows of Florida, and scientists will find a sharp piece of plastic in its stomach.",
+    "choices": [
+      {
+        "label": "Steer clear of the floating debris",
+        "outcome": {
+          "text": "You move past until the film vanishes in the dark water."
+        }
+      },
+      {
+        "label": "Go closer: it might be food",
+        "outcomes": [
+          {
+            "text": "It is just a scrap, and you leave after barely tasting it."
+          },
+          {
+            "text": "You swallow a hard piece. After that you weaken and stop eating.",
+            "die": "Swallowed plastic"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_rc_dwh": {
+    "text": "In the spring of 2010 the Deepwater Horizon oil rig explodes, and oil spreads across the northern gulf, reaching your water too. There are few of you here already, and every loss will be felt.",
+    "choices": [
+      {
+        "label": "Move east, away from the slicks",
+        "outcomes": [
+          {
+            "text": "You travel for days until the water is clean. The bitter memory stays."
+          },
+          {
+            "text": "The smell of oil catches up with you, and a burning sensation stays in your chest for a long time."
+          }
+        ]
+      },
+      {
+        "label": "Go deep and stay near the canyon",
+        "outcomes": [
+          {
+            "text": "You stay low, surfacing only for air. The slicks pass by."
+          },
+          {
+            "text": "You surface in the middle of a slick. Your lungs burn, and you cannot breathe.",
+            "die": "Oil spill"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_sr_aucklands": {
+    "text": "In winter the remnants of your people come to the Auckland Islands. In the early twentieth century, scientists think, only a few dozen whales survived in all of New Zealand, but their descendants have slowly increased: today there are about two thousand.",
+    "choices": [
+      {
+        "label": "Stay at the islands for winter",
+        "outcomes": [
+          {
+            "text": "The bay is quiet, and you meet some you have not seen for years. Life seems to be returning."
+          },
+          {
+            "text": "The winter is cold, and there is little food near the islands. You lose weight."
+          }
+        ]
+      },
+      {
+        "label": "Go north to warmer waters",
+        "outcome": {
+          "text": "You head north, finding food on the way. You return to the islands in spring."
+        }
+      }
+    ]
+  },
+  "fc_sr_crier": {
+    "text": "A strange sound comes from the Hermanus seafront: a man blows a horn made of kelp, announcing to people on shore that there is a whale in the bay. You hear it underwater and swim right up to the shore to look.",
+    "choices": [
+      {
+        "label": "Swim right up to the rocks",
+        "outcomes": [
+          {
+            "text": "People on the cliffs wave and freeze in delight. You lift your head and look back at them."
+          },
+          {
+            "text": "A wave throws you toward the rocks. You break free, but with scrapes."
+          }
+        ]
+      },
+      {
+        "label": "Stay in the deeper part of the bay",
+        "outcome": {
+          "text": "You doze in calm water, and the horn remains a distant sound."
+        }
+      }
+    ]
+  },
+  "fc_sr_payne": {
+    "text": "A plane flies over the bay: since 1970 scientists at Valdés have recognized each whale by the callosities on its head. They will photograph you from above, and your encounters will over the years add up to a long story.",
+    "choices": [
+      {
+        "label": "Lie at the surface and wait",
+        "outcome": {
+          "text": "The plane circles, and you enter the catalog. Years later you will be recognized by your head even in a crowd."
+        }
+      },
+      {
+        "label": "Dive and move aside",
+        "outcome": {
+          "text": "The plane loses sight of you. You remain nameless for another season."
+        }
+      }
+    ]
+  },
+  "fc_mk_bioduck": {
+    "text": "Under the ice you make a strange sound like a duck's quack. Submariners heard this \"bio-duck\" in these seas for decades and did not know who made it, until in 2014 scientists tagged minke whales and found the source.",
+    "choices": [
+      {
+        "label": "Quack until someone answers",
+        "outcomes": [
+          {
+            "text": "The same sound comes from the direction of the ice. You follow it and meet a kinsman."
+          },
+          {
+            "text": "There is no answer. You only attract killer whales, and have to leave fast."
+          }
+        ]
+      },
+      {
+        "label": "Stay silent and feed",
+        "outcome": {
+          "text": "You feed at the ice edge in silence."
+        }
+      }
+    ]
+  },
+  "fc_mk_jarpa": {
+    "text": "A ship is nearby that officially takes whales \"for science\". Minke whales are taken here by the hundreds each season, and in 2014 an international court will rule that this is not science. But the hunt will go on for some time.",
+    "choices": [
+      {
+        "label": "Retreat into the ice",
+        "outcomes": [
+          {
+            "text": "You move along narrow cracks the ship cannot enter. There is less food, but you are unharmed."
+          },
+          {
+            "text": "The ice parts, and the ship overtakes you. You hear nothing more.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Head north into open water",
+        "outcomes": [
+          {
+            "text": "You lose several weeks, but return when the ship has gone."
+          },
+          {
+            "text": "In open water the ship is faster than you. After that you remember only the whistle.",
+            "die": "Killed by whalers"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_mk_norway": {
+    "text": "Off the coast of Norway you hear an engine: your kind is still hunted here. Norway resumed commercial minke whaling in 1993, objecting to the general ban. For you, it means you must be alert near the coast.",
+    "choices": [
+      {
+        "label": "Move away from the coast into open water",
+        "outcomes": [
+          {
+            "text": "You leave, keeping clear of the boats. There is less herring here, but you are safe."
+          },
+          {
+            "text": "The boat is faster than it seems. The harpoon flies without a sound.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Dive and wait it out",
+        "outcomes": [
+          {
+            "text": "You hold still at depth until the engine fades in the distance."
+          },
+          {
+            "text": "You come up for air, and the boat is already close.",
+            "die": "Killed by whalers"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_sv_penas": {
+    "text": "You enter the quiet fjords of southern Chile, where food is plentiful. In the spring of 2015 the water here will turn toxic with an algal bloom, and more than three hundred dead sei whales will be found: the largest known die-off of baleen whales.",
+    "choices": [
+      {
+        "label": "Stay and feed in the fjords",
+        "outcomes": [
+          {
+            "text": "Food is abundant, and you stay until the season ends. You are lucky: the water stays clean."
+          },
+          {
+            "text": "The water turns strange, and you find it hard to breathe. After that you feel almost nothing.",
+            "die": "Poisoned by algal bloom toxins"
+          }
+        ]
+      },
+      {
+        "label": "Head for the open ocean",
+        "outcome": {
+          "text": "You leave the fjords before the others. There is less food in open water, but you are alive."
+        }
+      }
+    ]
+  },
+  "fc_sv_norway": {
+    "text": "In Norway you are called \"seihval\": your arrival at the coast coincides with that of the saithe, a fish that is called \"sei\" in Norwegian. You do not know human names, but you know you are heading to the coast along the same route.",
+    "choices": [
+      {
+        "label": "Travel to the coast with the fish schools",
+        "outcomes": [
+          {
+            "text": "In the cold water by the coast you find copepods and feed with appetite."
+          },
+          {
+            "text": "The copepods have gone elsewhere this year, and you spend time searching."
+          }
+        ]
+      },
+      {
+        "label": "Stay in open water",
+        "outcome": {
+          "text": "You go your own way and feed where no one expects you."
+        }
+      }
+    ]
+  },
+  "fc_sv_japan": {
+    "text": "In the summer of 2019 Japan resumed commercial whaling, and sei whales appeared on the list of targets. You hear the engine of a ship following your feeding route.",
+    "choices": [
+      {
+        "label": "Speed away",
+        "outcomes": [
+          {
+            "text": "You accelerate to a speed the ship cannot match and disappear over the horizon."
+          },
+          {
+            "text": "The ship follows just as fast. Your strength runs out before the distance does.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Dive and hide",
+        "outcome": {
+          "text": "You hold still in the depths, and the ship passes by."
+        }
+      }
+    ]
+  },
+  "fc_sw_essex": {
+    "text": "Far from the coast of South America a whaling ship approaches. The men have lowered their boats, and you know how this ends. But today you decide to answer: a huge forehead, a thick skull, and the ship's side right in front of you.",
+    "choices": [
+      {
+        "label": "Ram the ship's side with your head",
+        "outcomes": [
+          {
+            "text": "The wood splinters, and the ship begins to sink. The men will escape in their boats, and the story of this day will become one of the sources for a novel about a white whale."
+          },
+          {
+            "text": "The boats get close before you can turn. The harpoon strikes true.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Dive deep",
+        "outcome": {
+          "text": "You go a kilometer down and stay there almost an hour. Oars knock overhead, then all falls quiet."
+        }
+      }
+    ]
+  },
+  "fc_sw_ceti": {
+    "text": "Off Dominica scientists record your codas and run them through computers. They will find that the clicks differ in tempo, rhythm, slowing and \"ornaments\", as if your speech is built on rules. You are simply talking with your family.",
+    "choices": [
+      {
+        "label": "Talk with your family, ignoring the boat",
+        "outcome": {
+          "text": "Your family answers coda after coda. In this conversation you feel part of something very old."
+        }
+      },
+      {
+        "label": "Dive and fall silent",
+        "outcome": {
+          "text": "You go down where there are no boats and hunt in silence."
+        }
+      }
+    ]
+  },
+  "fc_sw_sleep": {
+    "text": "In the daytime you and your family hang vertically in the water, hardly moving. Scientists who see this will realize it is how you sleep: in short stretches of about ten minutes, only a small part of the day in total.",
+    "choices": [
+      {
+        "label": "Sleep with your family as usual",
+        "outcomes": [
+          {
+            "text": "You doze among warm bodies. Ten minutes later you wake rested."
+          },
+          {
+            "text": "A huge ship comes straight down on the sleepers. You do not wake in time.",
+            "die": "Ship strike"
+          }
+        ]
+      },
+      {
+        "label": "Doze near the surface, listening",
+        "outcome": {
+          "text": "You listen and flinch at every hum. The rest is short, but you stay alert."
+        }
+      }
+    ]
+  },
+  "fc_sw_loud": {
+    "text": "You make a click louder than any other animal can produce: it travels kilometers and returns as an echo from a squid. You feel it with your whole head, which holds a huge organ filled with spermaceti.",
+    "choices": [
+      {
+        "label": "Click at full power",
+        "outcomes": [
+          {
+            "text": "The echo returns sharp, and you find prey while it is still far off. The hunt goes well."
+          },
+          {
+            "text": "The echo gets lost in the noise, and you waste time."
+          }
+        ]
+      },
+      {
+        "label": "Click at half power and listen",
+        "outcome": {
+          "text": "You hear your neighbors and prey almost silently. The hunt is slower but calm."
+        }
+      }
+    ]
+  },
+  "fc_pk_nbhf": {
+    "text": "Your clicks are so high that human ears cannot hear them, and they have a very narrow band: scientists call them narrow-band high-frequency clicks. It is thought that killer whales hear such sounds poorly.",
+    "choices": [
+      {
+        "label": "Click while diving for squid",
+        "outcomes": [
+          {
+            "text": "You move through the dark on the thinnest of clicks. The squid is detected, and the hunt succeeds."
+          },
+          {
+            "text": "The echo is weak, and the squid escapes. You will have to look for another."
+          }
+        ]
+      },
+      {
+        "label": "Lie at the surface and stay silent",
+        "outcome": {
+          "text": "You make no sound, and no one notices you. The whole day passes in silence."
+        }
+      }
+    ]
+  },
+  "fc_pk_calm": {
+    "text": "The sea is smooth as glass. In weather like this you are most often noticed: with wind and waves you blend into the water, but in a calm you give yourself away. That is why people so rarely see you.",
+    "choices": [
+      {
+        "label": "Lie at the surface as always",
+        "outcomes": [
+          {
+            "text": "You doze on the warm water. Someone is watching from afar through binoculars, but you do not know it."
+          },
+          {
+            "text": "A ship passes, and you barely have time to dive."
+          }
+        ]
+      },
+      {
+        "label": "Go deep while the calm lasts",
+        "outcome": {
+          "text": "You go after squid and return when the wind picks up."
+        }
+      }
+    ]
+  },
+  "fc_pk_split": {
+    "text": "Someone very like you is passing nearby, but even smaller. Scientists long thought the two of you were one species and will recognize you as different only in 1966. You have long known who is who.",
+    "choices": [
+      {
+        "label": "Approach and exchange soft clicks",
+        "outcome": {
+          "text": "You circle cautiously. An hour later you part, but the warmth of the meeting remains."
+        }
+      },
+      {
+        "label": "Freeze and wait for him to leave",
+        "outcome": {
+          "text": "You both pretend to have seen no one."
+        }
+      }
+    ]
+  },
+  "fc_cb_bahamas": {
+    "text": "March 2000, the Bahamas. Naval ships switch on their sonar, and several beaked whales end up on the beach at once. People argue about the causes for a long time and finally conclude: the sonar sound was most likely to blame.",
+    "choices": [
+      {
+        "label": "Go deep and wait it out",
+        "outcomes": [
+          {
+            "text": "You stay down for hours until the sound fades. You surface far from the shore and rest for a long time."
+          },
+          {
+            "text": "The sound does not fade, and you lose your bearings. A current carries you to shallow water.",
+            "die": "Stranded after sonar exposure"
+          }
+        ]
+      },
+      {
+        "label": "Swim quickly away from the sound",
+        "outcomes": [
+          {
+            "text": "You tear out of the zone of sound and rest until your heart calms."
+          },
+          {
+            "text": "You rise too fast, and your body fails. The shore is already near.",
+            "die": "Stranded after sonar exposure"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_cb_canary_ban": {
+    "text": "In recent years it has become quieter around the Canary Islands: after a series of strandings Spain halted military sonar exercises near your waters. You do not know the reasons; you only notice that the oppressive sound no longer comes.",
+    "choices": [
+      {
+        "label": "Feed at your usual depths",
+        "outcomes": [
+          {
+            "text": "You dive and hunt undisturbed. The silence feels unfamiliar, but pleasant."
+          },
+          {
+            "text": "There are few squid, and you return with nothing."
+          }
+        ]
+      },
+      {
+        "label": "Stay cautious and keep close to the group",
+        "outcome": {
+          "text": "You stay close to your relatives and dive calmly."
+        }
+      }
+    ]
+  },
+  "fc_cb_record": {
+    "text": "You dive and stay below so long that scientists will later barely believe the numbers: your species has a recorded dive of 222 minutes, nearly four hours without a breath, and another to almost three kilometers. Few mammals can do such a thing.",
+    "choices": [
+      {
+        "label": "Make a long dive",
+        "outcomes": [
+          {
+            "text": "You go down without hurry and find prey. At the surface you breathe long and deep."
+          },
+          {
+            "text": "Your body cannot take it. The dark water closes over you, and you do not rise.",
+            "die": "A dive too deep and too long"
+          }
+        ]
+      },
+      {
+        "label": "Make an ordinary dive",
+        "outcome": {
+          "text": "You find squid at your usual depth and return on time."
+        }
+      }
+    ]
+  },
+  "fc_cb_fossil": {
+    "text": "Far from here, on the shore of Provence, lies a skull: in 1804 it will be found, and the great French scientist Georges Cuvier will decide that your kind died out long ago. You simply live too deep to be seen.",
+    "choices": [
+      {
+        "label": "Rise to the surface and breathe",
+        "outcome": {
+          "text": "You surface for a moment, take a breath and go deep again. No one sees you."
+        }
+      },
+      {
+        "label": "Stay at depth longer",
+        "outcome": {
+          "text": "You hunt in the dark. For humans you remain a legend for a long time."
+        }
+      }
+    ]
+  },
+  "fc_bb_wada": {
+    "text": "Off the Boso Peninsula people have hunted your kind for centuries: first from boats and with nets, then with cannons. They dry and eat the meat, and few beyond the seaside villages know of you.",
+    "choices": [
+      {
+        "label": "Go deep and wait it out",
+        "outcomes": [
+          {
+            "text": "You stay down for a long time, and the noise of the boats fades. You rise far from shore."
+          },
+          {
+            "text": "You come up too early. The boats are already waiting.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Move along the coast to another stretch",
+        "outcomes": [
+          {
+            "text": "The boats lose you, and you feed away from them."
+          },
+          {
+            "text": "The boats follow along the coast with you. It ends quickly.",
+            "die": "Killed by whalers"
+          }
+        ]
+      }
+    ]
+  },
+  "fc_bb_age": {
+    "text": "You are old. Scientists examining the teeth of hunted whales will learn that males of your kind live to eighty-four, and females usually less. You have made so many dives that you probably could not count them yourself.",
+    "choices": [
+      {
+        "label": "Lead the young to familiar banks",
+        "outcomes": [
+          {
+            "text": "You lead the group and show where to feed. The young follow without question."
+          },
+          {
+            "text": "The bank is empty: you were wrong. The group is displeased, but does not drive you off."
+          }
+        ]
+      },
+      {
+        "label": "Rest at the surface and breathe",
+        "outcome": {
+          "text": "You lie on the water and listen to the young clicking below. It is enough."
+        }
+      }
+    ]
+  },
+  "fc_nb_mpa": {
+    "text": "The Gully canyon off Nova Scotia was designated a marine protected area in 2004: fishing and work on the seabed are limited here, and rules apply to ships. You know neither the words nor the borders, but it seems quieter here.",
+    "choices": [
+      {
+        "label": "Feed along the familiar canyon edge",
+        "outcomes": [
+          {
+            "text": "You hunt along the familiar wall. The squid are dense, and you eat your fill."
+          },
+          {
+            "text": "There are few squid this time, and you stay hungry."
+          }
+        ]
+      },
+      {
+        "label": "Go beyond the canyon",
+        "outcome": {
+          "text": "You find an unfamiliar deep place. The food is good, but there are no ties to your kin here."
+        }
+      }
+    ]
+  },
+  "fc_nb_loyal": {
+    "text": "A ship has wounded someone in your group, and it thrashes in the water. Bottlenose whales are known for not abandoning the wounded: the hunters knew this and used it.",
+    "choices": [
+      {
+        "label": "Stay beside the wounded one",
+        "outcomes": [
+          {
+            "text": "You circle nearby until the ship loses interest. The wounded one recovers, and you stay with them for several days."
+          },
+          {
+            "text": "The ship returns. You do not leave, and a harpoon finds you.",
+            "die": "Killed by whalers"
+          }
+        ]
+      },
+      {
+        "label": "Dive deep",
+        "outcome": {
+          "text": "You go down. The hum fades overhead, and you return later, feeling guilt."
+        }
+      }
+    ]
+  },
+  "fc_nb_research": {
+    "text": "Since 1988 the same people have appeared at the Gully in a small boat: they photograph your fin and scars and recognize you year after year. By their count there are only a few hundred of you in the canyon.",
+    "choices": [
+      {
+        "label": "Swim up to the boat and circle it",
+        "outcomes": [
+          {
+            "text": "You circle the boat, and the people fall silent with delight. They will add you to the catalog, and you will stay in it for years."
+          },
+          {
+            "text": "The engine suddenly starts, and you go deep."
+          }
+        ]
+      },
+      {
+        "label": "Keep away from the boat",
+        "outcome": {
+          "text": "You go your own way. To them you remain a fin that flashed in the distance."
+        }
+      }
+    ]
+  }
+}

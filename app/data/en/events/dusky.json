@@ -94,7 +94,7 @@
         "label": "Go to the shallowest spot and press close to kin",
         "outcomes": [
           {
-            "text": "The orcas do not enter the shallows. The pod gets through the night."
+            "text": "The orcas do not push into the very shallowest water. The pod lives through the night."
           },
           {
             "text": "An orca picks you. Your kin swim on.",
@@ -206,7 +206,7 @@
     ]
   },
   "dd_male_herd": {
-    "text": "You notice other males staying together and hunting as a pod. There is a place for you among them: they leap, feed, and then sleep in shallow water.",
+    "text": "You notice other males who keep together and hunt as a group. There is a place for you among them: they leap, feed, and then rest side by side.",
     "choices": [
       {
         "label": "Join the males",

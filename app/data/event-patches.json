@@ -63,8 +63,9 @@
   "bj_ships": { "when": { "years": { "min": 1950 } } },
   "bj_hooks": { "when": { "years": { "min": 1960 } } },
   "bj_electric": { "when": { "years": { "min": 1980 } } },
-  "bj_dam": { "when": { "years": { "min": 1970 } } },
-  "bj_survey": { "when": { "years": { "min": 1997 } } },
+  "bj_dam": { "when": { "years": { "min": 1981 } } },
+  "bj_survey": { "when": { "years": { "min": 2006 } } },
+  "bj_lake": { "when": { "years": { "max": 1980 } } },
 
   "bo_piracatinga": { "when": { "years": { "min": 2000 } } },
   "bo_mercury": { "when": { "years": { "min": 1980 } } },
@@ -77,8 +78,8 @@
   "cb_satellite_tag": { "when": { "years": { "min": 2000 } } },
 
   "bg_harness": { "when": { "years": { "min": 2019 } } },
-  "bg_captors": { "when": { "years": { "min": 1960, "max": 2005 } } },
-  "bg_cook_inlet": { "when": { "years": { "min": 1990 }, "regions": ["cook"] }, "weight": 4 },
+  "bg_captors": { "when": { "years": { "min": 1960, "max": 2019 } } },
+  "bg_cook_inlet": { "when": { "years": { "min": 1998 }, "regions": ["cook"] }, "weight": 4 },
   "bg_polluted_estuary": { "when": { "years": { "min": 1960 }, "regions": ["st_lawrence", "white_sea", "bristol"] } },
 
   "cd_tuna_net": { "when": { "years": { "min": 1959 } } },

@@ -1,11 +1,11 @@
 {
   "nb_birth": {
-    "text": "You were born in dark cold water above a deep canyon. Your mother dives deep and long, and you wait for her near the surface for now. Other calves are nearby: you are not alone.",
+    "text": "You were born in dark cold water above a deep canyon. Your mother dives deep and long, and you wait for her near the surface. Other members of the group are close by: you are not alone.",
     "choices": [
       {
-        "label": "Wait near the surface with the others",
+        "label": "Wait at the surface with the group",
         "outcome": {
-          "text": "You doze among your peers. Time drags slowly."
+          "text": "You doze among the group. Time drags on slowly."
         }
       },
       {
@@ -22,7 +22,7 @@
     ]
   },
   "nb_curious": {
-    "text": "A ship sits above, its engine silent. You swim up and circle it: northern bottlenose whales are the most curious of whales and often approach stationary ships. It once made them easy to hunt.",
+    "text": "A ship sits on the water, its engine silent. You swim up and circle: northern bottlenose whales are very curious and often approach motionless ships. That is why they were once easy to hunt.",
     "choices": [
       {
         "label": "Swim right up and take a look",
@@ -122,7 +122,7 @@
     ]
   },
   "nb_female_pod": {
-    "text": "A group of females and young keeps together while males roam alone. Here, among your own, you can carry a calf, but you will need to dive a lot for two.",
+    "text": "A group of females and young stays together, while males tend to keep apart. Here among your own you may expect a calf, but you will have to dive a lot for two.",
     "choices": [
       {
         "label": "Go ahead and carry a calf",
@@ -144,7 +144,7 @@
     ]
   },
   "nb_female_wait": {
-    "text": "You go on a long dive, and your calf waits near the surface with the other young. You are gone more than an hour, and you think of what is left up above.",
+    "text": "You leave on a long dive while your calf waits at the surface under the group's watch. You are gone for over an hour, and you think of what is left above.",
     "choices": [
       {
         "label": "Come back early",
@@ -166,7 +166,7 @@
     ]
   },
   "nb_male_alone": {
-    "text": "Bottlenose males roam apart from the female groups. You swim alone, dive alone, and meet other males only now and then. Today a voice sounds in the distance.",
+    "text": "Male bottlenose whales tend to keep apart from the female herds. You travel alone or with a companion or two and meet other males only now and then. Today a voice sounds far away.",
     "choices": [
       {
         "label": "Go toward the voice",
