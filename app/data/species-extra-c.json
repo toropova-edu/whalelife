@@ -45,7 +45,11 @@
         ],
         "biome": "tropical_deep"
       }
-    ]
+    ],
+    "pod": {
+      "kind": "fission",
+      "leader": null
+    }
   },
   {
     "id": "false_killer",
@@ -93,7 +97,11 @@
         ],
         "biome": "tropical_deep"
       }
-    ]
+    ],
+    "pod": {
+      "kind": "band",
+      "leader": null
+    }
   },
   {
     "id": "dusky",
@@ -152,7 +160,11 @@
         ],
         "biome": "kelp_coast"
       }
-    ]
+    ],
+    "pod": {
+      "kind": "fission",
+      "leader": null
+    }
   },
   {
     "id": "bairds_beaked",

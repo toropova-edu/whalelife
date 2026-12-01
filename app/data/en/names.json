@@ -36,6 +36,13 @@
     "friend": "a friend",
     "mate": "your mate",
     "rival": "a rival",
-    "calf": "your calf"
+    "calf": "your calf",
+    "researcher": "the familiar research boat",
+    "fisher": "the familiar fisher",
+    "watcher": "the familiar watchers",
+    "ranger": "the familiar ranger",
+    "sibling": "your sibling",
+    "grandmother": "your grandmother",
+    "teacher": "your mentor"
   }
 }

@@ -1,0 +1,113 @@
+{
+  "or_calf_dialect": {
+    "text": "Your mother teaches you the sounds of the family: the whistles and clicks no one else in the ocean repeats exactly. Killer whales of different families speak different dialects, and you memorise yours from the first months.",
+    "choices": [
+      {
+        "label": "Repeat after your mother",
+        "outcome": {
+          "text": "At first it comes out comically, then better. The family answers you with the same sound."
+        }
+      },
+      {
+        "label": "Stay quiet and listen",
+        "outcome": {
+          "text": "You listen day after day. When you finally answer, the sounds have already taken shape."
+        }
+      }
+    ]
+  },
+  "or_matriarch_call": {
+    "text": "The eldest female of the family is weakening, and the family looks to you more and more. Killer whale families are usually led by the oldest female, and it is not a command: they follow because they trust her. You will have to decide whose words to believe.",
+    "choices": [
+      {
+        "label": "Take the role and lead the family",
+        "outcomes": [
+          {
+            "text": "You swim in front, and the family follows. It is heavy, but it can be no other way now."
+          },
+          {
+            "text": "Part of the family is slow to accept you. You lead, but without certainty so far."
+          }
+        ]
+      },
+      {
+        "label": "Defer to the elder and stay by her",
+        "outcome": {
+          "text": "You stay near and help. The elder leads, while you gather knowledge."
+        }
+      }
+    ]
+  },
+  "or_leader_poor_year": {
+    "text": "The salmon are running poorly. The family looks at you: researchers have noticed that in such years old females lead the family more often and farther, because they remember where the fish ran in past bad seasons.",
+    "choices": [
+      {
+        "label": "Lead the family to the distant river you remember",
+        "outcomes": [
+          {
+            "text": "There are fish there. The family eats its fill and remembers whom it owes."
+          },
+          {
+            "text": "The river is empty. The trip was in vain and there are more discontented."
+          }
+        ]
+      },
+      {
+        "label": "Stay in the usual straits",
+        "outcomes": [
+          {
+            "text": "There is little fish, but the family keeps together and endures."
+          },
+          {
+            "text": "Hunger weakens the family. Someone grumbles."
+          }
+        ]
+      }
+    ]
+  },
+  "or_teach_route": {
+    "text": "The young follow you but know neither the rivers nor the time the fish run. You can show them the route unhurriedly, season by season, or leave them to learn it themselves.",
+    "choices": [
+      {
+        "label": "Take the young along the whole route",
+        "outcome": {
+          "text": "You swim slowly and stop at each river mouth. The young remember."
+        }
+      },
+      {
+        "label": "Leave them to learn on their own",
+        "outcome": {
+          "text": "Part of the route will be lost, but the young will become more independent."
+        }
+      }
+    ]
+  },
+  "or_son_loses_mother": {
+    "text": "Life without your mother is unusually hard. Researchers have noticed that killer whale sons who lose their mothers die noticeably more often in the following year: she shared fish and kept you close to the group.",
+    "choices": [
+      {
+        "label": "Stay close to your sisters and kin",
+        "outcomes": [
+          {
+            "text": "Kin let you reach the fish and do not drive you from the group. You slowly recover."
+          },
+          {
+            "text": "You lose strength faster than you hoped."
+          }
+        ]
+      },
+      {
+        "label": "Go off to feed alone",
+        "outcomes": [
+          {
+            "text": "You cope, but you see the group less and less."
+          },
+          {
+            "text": "Without help you cannot catch enough. Your strength gives out.",
+            "die": "Did not survive the loss of their mother"
+          }
+        ]
+      }
+    ]
+  }
+}

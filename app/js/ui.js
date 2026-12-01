@@ -50,15 +50,37 @@ function vitals(life) {
   );
 }
 
-// Близкие рядом: мать, друзья, спутники (живые)
-const ROLE_ORDER = ['mother', 'mate', 'friend', 'calf', 'rival'];
+// Близкие рядом (живые) и те, кого помнят (ушли); отдельной строкой стая
+const ROLE_ORDER = ['mother', 'grandmother', 'sibling', 'teacher', 'mate', 'friend', 'calf', 'rival', 'researcher', 'fisher', 'watcher', 'ranger'];
+const byRole = (a, b) => ROLE_ORDER.indexOf(a.role) - ROLE_ORDER.indexOf(b.role);
+const chipText = (f) => `${STR.roles[f.role] ?? f.role}${f.name ? ' ' + f.name : ''}`;
 function family(life) {
-  const alive = (life.family ?? []).filter((f) => f.alive).sort((a, b) => ROLE_ORDER.indexOf(a.role) - ROLE_ORDER.indexOf(b.role));
-  if (!alive.length) return null;
-  return el('p', { class: 'family', 'aria-label': STR.familyLabel },
-    el('span', { class: 'family__label' }, STR.familyLabel),
-    alive.map((f) => el('span', { class: 'family__chip' }, `${STR.roles[f.role] ?? f.role} ${f.name}`)),
-  );
+  const all = life.family ?? [];
+  const alive = all.filter((f) => f.alive).sort(byRole);
+  const gone = all.filter((f) => !f.alive).sort(byRole);
+  const lines = [];
+  if (alive.length) {
+    lines.push(el('p', { class: 'family', 'aria-label': STR.familyLabel },
+      el('span', { class: 'family__label' }, STR.familyLabel),
+      alive.map((f) => el('span', { class: 'family__chip' }, chipText(f))),
+    ));
+  }
+  if (gone.length) {
+    lines.push(el('p', { class: 'family family--gone', 'aria-label': STR.rememberLabel },
+      el('span', { class: 'family__label' }, STR.rememberLabel),
+      gone.map((f) => el('span', { class: 'family__chip family__chip--gone', title: STR.goneAt(f.lostAt ?? 0) }, chipText(f))),
+    ));
+  }
+  if (life.pod) {
+    const p = life.pod;
+    lines.push(el('p', { class: 'family family--pod', 'aria-label': STR.podLabels[p.kind] ?? STR.podLabels.fission },
+      el('span', { class: 'family__label' }, STR.podLabels[p.kind] ?? STR.podLabels.fission),
+      el('span', { class: `family__chip family__chip--role-${p.role}` }, STR.podRoles[p.role] ?? p.role),
+      el('span', { class: 'family__chip', title: STR.podStandingHint }, STR.podStanding(p.standing)),
+      Math.abs(p.rep) >= 2 ? el('span', { class: 'family__chip' }, STR.podRep(p.rep)) : null,
+    ));
+  }
+  return lines.length ? el('div', { class: 'family-box' }, lines) : null;
 }
 
 function button(label, { primary = false, quiet = false, onclick, hint, data = {} } = {}) {
@@ -289,7 +311,7 @@ export function outcomeScreen({ life, event, choiceLabel, outcome, years, notes 
 }
 
 // ---- Итог ----
-export function summaryScreen({ life, summary, onNewLife, onSaveImage, cardImage, epitaph, fresh = [], onAchievements }) {
+export function summaryScreen({ life, summary, onNewLife, onSaveImage, cardImage, epitaph, fresh = [], onAchievements, content = {} }) {
   setHud(null);
   const L = STR.summaryLines;
   const cause = summary.causeLabel ?? STR.causes[summary.cause] ?? summary.cause;
@@ -297,6 +319,9 @@ export function summaryScreen({ life, summary, onNewLife, onSaveImage, cardImage
     [L.species, life.species.name],
     [L.sex, STR.sex[life.sex]],
     life.regionName ? [L.where, life.regionName] : null,
+    summary.podRole ? [L.pod, `${STR.podRoles[summary.podRole] ?? summary.podRole}, ${STR.podStanding(summary.podStanding)}`] : null,
+    summary.lore?.length ? [L.lore, summary.lore.map((id) => content.lore?.[id]?.name ?? id).join(', ')] : null,
+    summary.legacy?.length ? [L.legacy, summary.legacy.map((id) => content.lore?.[id]?.name ?? id).join(', ')] : null,
     [L.years, STR.lifeYears(summary.birthYear, summary.birthYear + summary.years)],
     [L.lived, STR.years(summary.years)],
     [L.offspring, String(summary.offspring)],

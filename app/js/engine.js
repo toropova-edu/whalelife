@@ -52,6 +52,55 @@ export function fill(life, text) {
   });
 }
 
+// Роли-люди: знакомые, которые возвращаются (у них нет прозвища, и они не стареют по-китовьи)
+export const HUMAN_ROLES = ['researcher', 'fisher', 'watcher', 'ranger'];
+// Близкие, которые стареют и могут умереть сами
+const MORTAL_ROLES = ['mother', 'friend', 'mate', 'rival', 'sibling', 'grandmother', 'teacher'];
+
+/** Сколько лет близкому сейчас (age0 — возраст в момент знакомства, since — возраст игрока тогда). */
+export const memberAge = (life, m) => (m.age0 ?? life.age) + (life.age - (m.since ?? 0));
+
+const rangeOk = (v, r = {}) => (r.min == null || v >= r.min) && (r.max == null || v <= r.max);
+const clampN = (v, a, b) => Math.max(a, Math.min(b, v));
+
+/** Условия по стае: { role: [..], notRole: [..], standing: {min,max}, rep: {min,max}, kind: [..] } */
+function podOk(life, c) {
+  const p = life.pod;
+  if (!p) return false;
+  if (c.role && !c.role.includes(p.role)) return false;
+  if (c.notRole && c.notRole.includes(p.role)) return false;
+  if (c.kind && !c.kind.includes(p.kind)) return false;
+  return rangeOk(p.standing, c.standing) && rangeOk(p.rep, c.rep);
+}
+/** Условия по знаниям: { require: [id], forbid: [id] } (знает сам или знает стая) */
+function loreOk(life, c) {
+  const has = (id) => (life.lore ?? []).includes(id) || (life.podLore ?? []).includes(id);
+  return (c.require ?? []).every(has) && !(c.forbid ?? []).some(has);
+}
+
+/** Близкие стареют: за прошедшие годы кто-то может уйти. Возвращает тех, кто умер. */
+function familyDeaths(life, from, to, rng) {
+  const lost = [];
+  const L = life.lifespan;
+  for (const m of life.family) {
+    if (!m.alive || !MORTAL_ROLES.includes(m.role)) continue;
+    for (let t = from + 1; t <= to; t++) {
+      if (t < 4) continue; // пока вы малыши, мать рядом
+      const ma = (m.age0 ?? 0) + (t - (m.since ?? 0));
+      const old = ma > 0.6 * L ? Math.pow((ma - 0.6 * L) / (0.5 * L), 2) * 0.3 : 0;
+      if (rng.next() < (ma < 5 ? 0 : 0.006) + old) {
+        m.alive = false; m.lostAt = t;
+        life.flags[`lost_${m.role}`] = true;
+        life.memory[`lost_${m.role}`] = t;
+        life.queue.push({ event: `fam_loss_${m.role}`, due: from });
+        lost.push(m);
+        break;
+      }
+    }
+  }
+  return lost;
+}
+
 /** Живые близкие: роли, которые сейчас рядом. */
 export const aliveRoles = (life) => new Set((life.family ?? []).filter((f) => f.alive).map((f) => f.role));
 
@@ -86,7 +135,8 @@ export function lifeTags(species, region) {
 export function createLife({ species, sex, region = null, birthYear = 2000 }, rng) {
   const [lo, hi] = species.lifespan[sex] ?? species.lifespan.any;
   const tags = lifeTags(species, region);
-  const mother = { role: 'mother', name: rng.pick(HELPERS.names), alive: true, since: 0 };
+  const matur = species.maturity[sex] ?? species.maturity.any;
+  const mother = { role: 'mother', name: rng.pick(HELPERS.names), alive: true, since: 0, age0: rng.int(matur, Math.max(matur + 1, Math.round(((lo + hi) / 2) * 0.45))) };
   return {
     species,
     sex,
@@ -101,7 +151,11 @@ export function createLife({ species, sex, region = null, birthYear = 2000 }, rn
     stage: 'calf',
     flags: {},
     memory: {}, // флаг -> возраст, в котором он поставлен (чтобы прошлое напоминало о себе)
-    family: [mother], // близкие: { role, name, alive, since, lostAt }
+    family: [mother], // близкие: { role, name, alive, since, age0, lostAt }
+    pod: species.pod ? { kind: species.pod.kind, standing: 5, rep: 0, role: 'member' } : null, // стая: положение 0–10, репутация −5..5, роль
+    lore: [], // знания, которыми владеете вы
+    podLore: [], // знания, которые помнит стая
+    legacy: [], // то, что вы передали дальше
     ocean: 'normal',
     stats: { offspring: 0, strength: 6, bonds: tags.includes('solitary') ? 2 : 4, experience: 0 },
     queue: [], // [{event, due}]
@@ -166,6 +220,9 @@ function eligible(ev, life) {
   if (w.stats && !statsOk(life, w.stats)) return false;
   if (w.tags && !tagsOk(life, w.tags)) return false;
   if (w.ocean && !w.ocean.includes(life.ocean)) return false;
+  if (w.pod && !podOk(life, w.pod)) return false;
+  if (w.lore && !loreOk(life, w.lore)) return false;
+  if (w.lost && w.lost.some((r) => !life.family.some((f) => f.role === r && !f.alive))) return false;
   if (w.bonds) {
     const alive = aliveRoles(life);
     if ((w.bonds.require ?? []).some((r) => !alive.has(r))) return false;
@@ -185,7 +242,7 @@ function eligible(ev, life) {
 export function visibleChoices(life, ev) {
   return ev.choices
     .map((c, index) => ({ c, index }))
-    .filter(({ c }) => (!c.when?.flags || flagsOk(life, c.when.flags)) && (!c.when?.stats || statsOk(life, c.when.stats)))
+    .filter(({ c }) => (!c.when?.flags || flagsOk(life, c.when.flags)) && (!c.when?.stats || statsOk(life, c.when.stats)) && (!c.when?.pod || podOk(life, c.when.pod)) && (!c.when?.lore || loreOk(life, c.when.lore)))
     .map(({ c, index }) => ({ label: fill(life, c.label), index }));
 }
 
@@ -245,7 +302,8 @@ const bondsRisk = (b) => 1 - 0.025 * b; // 10 связей: на 25% меньш�
 /** Во сколько раз шкалы и вид меняют вес смертельного исхода. */
 export function dieMultiplier(life) {
   const s = life.stats;
-  return (life.species.riskScale ?? 1) * strengthRisk(s.strength) * experienceRisk(s.experience) * bondsRisk(s.bonds);
+  const podRisk = life.pod ? 1 - 0.02 * (life.pod.standing - 5) : 1; // в стае, где вас ценят, выручат чаще
+  return (life.species.riskScale ?? 1) * strengthRisk(s.strength) * experienceRisk(s.experience) * bondsRisk(s.bonds) * podRisk;
 }
 
 function outcomeWeight(life, o) {
@@ -287,7 +345,8 @@ export function choose(life, ev, choiceIndex, rng) {
     if (b.add) {
       const used = new Set(life.family.map((f) => f.name));
       const free = HELPERS.names.filter((n) => !used.has(n));
-      life.family.push({ role: b.add, name: rng.pick(free.length ? free : HELPERS.names), alive: true, since: ageBefore });
+      const human = HUMAN_ROLES.includes(b.add);
+      life.family.push({ role: b.add, name: human ? null : rng.pick(free.length ? free : HELPERS.names), alive: true, since: ageBefore, age0: human || b.add === 'calf' ? 0 : (b.age ?? Math.max(2, ageBefore + rng.int(-4, 6))) });
       life.flags[`had_${b.add}`] = true;
       life.memory[`had_${b.add}`] ??= ageBefore;
     }
@@ -304,6 +363,29 @@ export function choose(life, ev, choiceIndex, rng) {
   for (const [k, v] of Object.entries(fx.stats ?? {})) {
     life.stats[k] = (life.stats[k] ?? 0) + v;
     if (METERS.includes(k)) life.stats[k] = clampMeter(life.stats[k]);
+  }
+  // стая: положение, репутация, роль
+  const podDelta = {};
+  if (fx.pod && life.pod) {
+    const p = life.pod, before = { ...p };
+    if (fx.pod.standing) p.standing = clampN(p.standing + fx.pod.standing, 0, 10);
+    if (fx.pod.rep) p.rep = clampN(p.rep + fx.pod.rep, -5, 5);
+    if (fx.pod.role) p.role = fx.pod.role;
+    if (p.standing !== before.standing) podDelta.standing = p.standing - before.standing;
+    if (p.rep !== before.rep) podDelta.rep = p.rep - before.rep;
+    if (p.role !== before.role) podDelta.role = p.role;
+  }
+  // знания: add — вы узнали, lose — утратили, share — передали стае (или дальше, если стаи нет)
+  const loreChange = { added: [], lost: [], shared: [] };
+  for (const id of fx.lore?.add ?? []) if (!life.lore.includes(id)) { life.lore.push(id); life.memory[`lore_${id}`] = ageBefore; loreChange.added.push(id); }
+  for (const id of fx.lore?.lose ?? []) {
+    const had = life.lore.includes(id) || life.podLore.includes(id);
+    life.lore = life.lore.filter((x) => x !== id); life.podLore = life.podLore.filter((x) => x !== id);
+    if (had) loreChange.lost.push(id);
+  }
+  for (const id of fx.lore?.share ?? []) {
+    const list = life.pod ? life.podLore : life.legacy;
+    if (!list.includes(id)) { list.push(id); loreChange.shared.push(id); }
   }
   const delta = {};
   for (const m of METERS) if (life.stats[m] !== metersBefore[m]) delta[m] = life.stats[m] - metersBefore[m];
@@ -326,8 +408,9 @@ export function choose(life, ev, choiceIndex, rng) {
   else if (life.age >= life.lifespan) end(life, 'old_age', null);
 
   life.stage = stageOf(life);
+  const lost = life.ended ? [] : familyDeaths(life, ageBefore, life.age, rng);
   if (!life.ended) naturalDrift(life, ageBefore, rng);
-  return { ...outcome, text: fill(life, outcome.text), delta };
+  return { ...outcome, text: fill(life, outcome.text), delta, podDelta, loreChange, lost: lost.map((m) => ({ role: m.role, name: m.name })) };
 }
 
 /** Естественный ход жизни: сытость тает, старость берёт своё, опыт копится с возрастом. Не показывается игроку. */
@@ -364,6 +447,11 @@ export function summarize(life) {
     tags: life.tags,
     flags: Object.keys(life.flags),
     family: life.family.map((f) => ({ role: f.role, name: f.name, alive: f.alive })),
+    podRole: life.pod?.role ?? null,
+    podStanding: life.pod?.standing ?? null,
+    podKind: life.pod?.kind ?? null,
+    lore: [...(life.lore ?? []), ...(life.podLore ?? [])],
+    legacy: life.legacy ?? [],
     regionId: life.regionId,
     regionName: life.regionName,
     birthYear: life.birthYear,

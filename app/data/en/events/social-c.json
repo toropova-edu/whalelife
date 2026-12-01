@@ -1,0 +1,975 @@
+{
+  "soc_x_hump_interfere": {
+    "text": "Sharp splashes and strange calls carry from far away: mammal-eating killer whales are chasing something. Humpbacks nearby are already turning toward the sound. Scientists have collected more than a hundred such cases: humpbacks interfere in attacks on other animals, and the victim may be a seal, a sea lion or a whale of another species.",
+    "choices": [
+      {
+        "label": "Swim there with the others",
+        "outcome": {
+          "text": "You come close, slap the water with your flukes, bellow. The killer whales do not leave at once, but their grip loosens. Why humpbacks do this, science does not fully know: perhaps to protect their own calves, perhaps not only them."
+        }
+      },
+      {
+        "label": "Stay and keep feeding",
+        "outcome": {
+          "text": "You stay where you are. The noise slowly fades, and no one will tell you how it ended."
+        }
+      }
+    ]
+  },
+  "soc_x_hump_calf_orcas": {
+    "text": "Killer whales appear near your calf. The mammal-eating kind often pick humpback calves, and a mother usually keeps her calf between herself and open water. Many adult humpbacks carry long parallel tooth marks on their flukes.",
+    "choices": [
+      {
+        "label": "Shield the calf with your body and slap the water",
+        "outcomes": [
+          {
+            "text": "You turn broadside and strike with your flippers. The killer whales circle, then back off. New marks stay on your skin, but the calf is at your side."
+          },
+          {
+            "text": "You keep hold of the calf, but the pursuit lasts all day, and you retreat to shallow water rather than risk the deep."
+          }
+        ]
+      },
+      {
+        "label": "Lead the calf into shallows and stay silent",
+        "outcome": {
+          "text": "You move quietly, closer to shore. The killer whales lose track of you and leave."
+        }
+      }
+    ]
+  },
+  "soc_x_gray_calf_orcas": {
+    "text": "In spring you travel north along the coast with your mother. Where the shore falls away and a deep canyon opens beneath you, killer whales appear. They hunt gray whale calves off Monterey and in the passes of Alaska, and attacks are often abandoned if the mother defends her calf fiercely.",
+    "choices": [
+      {
+        "label": "Press against your mother",
+        "outcomes": [
+          {
+            "text": "Your mother places herself between you and the killer whales and lashes her tail. They try several times and drop back."
+          },
+          {
+            "text": "The attack drags on. Your mother fights them off, but you do not have the strength to stay beside her.",
+            "die": "Attack by killer whales on a migrating calf"
+          }
+        ]
+      },
+      {
+        "label": "Stay closer to shore",
+        "outcome": {
+          "text": "You hug the very edge of the surf, where it is awkward for killer whales. They leave to look for other prey."
+        }
+      }
+    ]
+  },
+  "soc_x_gray_lagoon_boats": {
+    "text": "In a warm Baja California lagoon you approach a small boat. Its engine is switched off: the rules require this when whales are near, and only a limited number of boats are allowed on the water. The people on board are motionless, watching. In these lagoons, gray whales often approach boats on their own.",
+    "choices": [
+      {
+        "label": "Come right up to it",
+        "outcome": {
+          "text": "You glide along the hull, and someone carefully reaches out a hand. The following season you recognise the boat again by its outline and its silence."
+        }
+      },
+      {
+        "label": "Swim past",
+        "outcome": {
+          "text": "You continue across the lagoon. The boat drifts, then goes."
+        }
+      }
+    ]
+  },
+  "soc_x_sperm_rosette": {
+    "text": "Killer whales appear on the horizon: more than a dozen, coming in waves. The sperm whales around you pack into a ring: heads in, tails out, like the petals of a daisy. They do this when predators are near, and generations of sperm whales seem to know it as well as you do.",
+    "choices": [
+      {
+        "label": "Take your place in the ring, head to the centre",
+        "outcomes": [
+          {
+            "text": "The flukes churn the water. The killer whales make several passes and finally withdraw. The ring holds, though one wounded animal had to be led into the middle."
+          },
+          {
+            "text": "The ring closes, but the killer whales cut one animal off. Two leave formation and lead the injured one back into the middle. The loss is felt for a long time."
+          }
+        ]
+      },
+      {
+        "label": "Dive away into the deep",
+        "outcome": {
+          "text": "You descend faster than anyone can notice. Later you find the others; the ring has already dissolved and the predators have gone."
+        }
+      }
+    ]
+  },
+  "soc_x_orca_sperm": {
+    "text": "Ahead is a group of sperm whales: huge, heavy, toothed. They sense you and begin packing into a ring, heads inward. Attacks by killer whales on sperm whales are described rarely, and each requires the whole family to act together.",
+    "choices": [
+      {
+        "label": "Attack together with your family",
+        "outcome": {
+          "text": "You go in in waves, several killer whales at a time. The sperm whales hold formation, but one falls behind the others. The fight afterwards is long, and you carry marks from their tails."
+        }
+      },
+      {
+        "label": "Pass by",
+        "outcome": {
+          "text": "You go on. Not every meeting must end in a hunt, and those beside you do not argue."
+        }
+      }
+    ]
+  },
+  "soc_x_bottlenose_laguna": {
+    "text": "In the murky lagoon, people stand at the shore with round nets. Dolphins and fishers have worked together here for more than a hundred and forty years: you drive mullet toward the shore, and at the right moment dive or slap the water with your tail. That is the signal on which the people cast their nets.",
+    "choices": [
+      {
+        "label": "Drive the school toward the nets and give the signal",
+        "outcome": {
+          "text": "The nets fly over the water and the fish end up in them, while part of the school comes to you. One of the fishers stands in the same place each season. You begin to recognise him by the movement of his hands."
+        }
+      },
+      {
+        "label": "Hunt on your own, away from the people",
+        "outcome": {
+          "text": "You feed at the far edge of the lagoon. It works for you, but you know others work beside the people and catch more."
+        }
+      }
+    ]
+  },
+  "soc_x_bottlenose_laguna_return": {
+    "text": "The familiar fisher is still at the shore with a net. But there are fewer mullet schools, and this season the fishers wait a long time for your signal. Researchers have noticed that this kind of joint fishing slowly fades when fish are scarce.",
+    "choices": [
+      {
+        "label": "Keep searching for fish and give the signal",
+        "outcome": {
+          "text": "You chase small schools back and forth. The catch is small, but the person on the shore nods as if they understand."
+        }
+      },
+      {
+        "label": "Go and feed elsewhere",
+        "outcome": {
+          "text": "You leave the lagoon for the season. When you return, you will see whether anyone is waiting on the shore."
+        }
+      }
+    ]
+  },
+  "soc_x_irrawaddy_net": {
+    "text": "A dull knocking sounds over the river: a man in a boat taps an oar against the side and makes special calls. This is how local Ayeyarwady fishers summon dolphins. You drive fish toward the boat, and at the right moment lift your tail, and the fisher casts a conical net.",
+    "choices": [
+      {
+        "label": "Come to the boat and give the signal",
+        "outcome": {
+          "text": "The net settles on the water, the fish are inside, some break out to you. The next time you recognise this boat by the sound of its oar."
+        }
+      },
+      {
+        "label": "Ignore the call and go downstream",
+        "outcome": {
+          "text": "You go. The tapping is audible for a long time behind you."
+        }
+      }
+    ]
+  },
+  "soc_x_irrawaddy_return": {
+    "text": "The familiar tapping of an oar sounds again, but there are fewer boats that call dolphins. Fishers say fish are scarce, and part of the river is dangerous because of illegal electro-fishing. The familiar fisher is still here.",
+    "choices": [
+      {
+        "label": "Answer and work together",
+        "outcome": {
+          "text": "You work until dark. The catch is small, but someone on the river still remembers what to do."
+        }
+      },
+      {
+        "label": "Keep away from the bank",
+        "outcome": {
+          "text": "You stay in the deep part of the river. The tapping gradually dies away."
+        }
+      }
+    ]
+  },
+  "soc_x_dalls_bow": {
+    "text": "A fast vessel cuts the water and you catch up to its bow. Dall’s porpoises love riding the bow wave, especially when a vessel is fast. You race in front of it, leaving a white rooster tail of spray behind.",
+    "choices": [
+      {
+        "label": "Ride the bow wave as long as it lasts",
+        "outcome": {
+          "text": "You pick up speed until the vessel pulls ahead. Those beside you keep up, and someone on deck waves a hand."
+        }
+      },
+      {
+        "label": "Turn away: the vessel is too slow",
+        "outcome": {
+          "text": "You lose interest. Dall’s porpoises abandon slow vessels: they want speed."
+        }
+      }
+    ]
+  },
+  "soc_x_rissos_mixed": {
+    "text": "Bottlenose dolphins fall in with your group. Risso’s dolphins off California are more often than other species found in mixed groups, most often with bottlenose dolphins; sometimes pilot whales are nearby as well. You all dive the same way, but conversation among you is short.",
+    "choices": [
+      {
+        "label": "Travel together and feed alongside",
+        "outcome": {
+          "text": "Together you find squid sooner. The bottlenose dolphins are louder and brisker, you are calmer, and it suits everyone."
+        }
+      },
+      {
+        "label": "Keep your distance",
+        "outcome": {
+          "text": "You keep your own course. The guests are not offended and soon move on."
+        }
+      }
+    ]
+  },
+  "soc_x_hump_dolphins": {
+    "text": "Bottlenose dolphins appear near your head and stay where your wave is strongest. Researchers have described many such meetings between dolphins and whales, and humpbacks respond calmly more often than other whales. Sometimes it is play, sometimes just an easy ride.",
+    "choices": [
+      {
+        "label": "Keep going steadily at the same speed",
+        "outcome": {
+          "text": "The dolphins roll on your wave and then leave. Nothing has changed, but you feel brighter."
+        }
+      },
+      {
+        "label": "Dive away",
+        "outcome": {
+          "text": "You go down. The dolphins circle a little at the surface, then go back to their own."
+        }
+      }
+    ]
+  },
+  "soc_x_beluga_narwhal": {
+    "text": "Among the young males in your group swims a whale unlike the rest: grey, with a spiral tusk. It is a narwhal, first noticed in the St. Lawrence in 2016. Since then it has returned to the belugas every year, and researchers from Tadoussac film it with a drone.",
+    "choices": [
+      {
+        "label": "Stay close to it",
+        "outcome": {
+          "text": "It behaves like one of the group. You get used to its sounds and it to yours. You give it the name {friend}."
+        }
+      },
+      {
+        "label": "Pay no attention",
+        "outcome": {
+          "text": "You go with the others. The stranger stays in the group, and soon almost no one looks at it."
+        }
+      }
+    ]
+  },
+  "soc_x_narwhal_orcas": {
+    "text": "Killer whales appear in Arctic waters. Ice used to keep them from coming this far, but now they come more and more. Everything falls quiet: narwhals freeze, move slowly and press against the shore, into shallow water where killer whales are awkward. You feel your entire group tremble in place.",
+    "choices": [
+      {
+        "label": "Press to the shore and make no sound",
+        "outcomes": [
+          {
+            "text": "You travel in a tight group at the very edge. The killer whales try several times and leave. Later you hear that not everyone was so lucky."
+          },
+          {
+            "text": "The attack takes several from the group. You stay at the shore until the killer whales go."
+          }
+        ]
+      },
+      {
+        "label": "Head for open water",
+        "outcome": {
+          "text": "You leave the shore. The group scatters over a wide stretch of water, and the killer whales quickly lose the trail."
+        }
+      }
+    ]
+  },
+  "soc_x_bowhead_orcas": {
+    "text": "The water at the ice edge has become more open, and killer whales venture farther into it than before. Many bowheads carry tooth marks: adults have more of them than young ones. The old way to escape is simple: go under thick ice, where a killer whale cannot breathe.",
+    "choices": [
+      {
+        "label": "Retreat under the ice",
+        "outcome": {
+          "text": "You travel through dark water along the ice ceiling. The killer whales circle at the edge and dare not go deeper. For now the ice protects you."
+        }
+      },
+      {
+        "label": "Stay in open water",
+        "outcome": {
+          "text": "You feed and stay in the open. The killer whales leave without attacking, but the next year you notice new marks on your body."
+        }
+      }
+    ]
+  },
+  "soc_x_spinner_tuna": {
+    "text": "In the open water of the eastern tropical Pacific you travel in a large mixed school: spotted dolphins beside you, and yellowfin tuna deeper below. Why they stay together, scientists do not fully know, but such associations are normal here.",
+    "choices": [
+      {
+        "label": "Travel with everyone",
+        "outcome": {
+          "text": "You feed at dawn, then rest in the school. It is calmer in a big crowd."
+        }
+      },
+      {
+        "label": "Split off and travel only with your own",
+        "outcome": {
+          "text": "You go as a separate group. There are fewer fish nearby, but also less of the mixed school’s noise."
+        }
+      }
+    ]
+  },
+  "soc_x_fin_blue_hybrid": {
+    "text": "A whale travels with blue whales that looks neither like a fin whale nor a blue whale: something in between. Hybrids of these two species are known in the North Atlantic, and one such whale lives off north-eastern Iceland. It is not alone: among its group, no one treats it as a stranger.",
+    "choices": [
+      {
+        "label": "Swim up and travel alongside",
+        "outcome": {
+          "text": "You travel together for several days. It understands your voice and you understand its. Then your paths part, as everyone’s do."
+        }
+      },
+      {
+        "label": "Do not intervene",
+        "outcome": {
+          "text": "You go on your own course. It stays with the blue whales, and everyone around finds this normal."
+        }
+      }
+    ]
+  },
+  "soc_p_orca_july": {
+    "text": "At the start of every summer the same boat comes to you. The people on it count every killer whale by the patch behind the dorsal fin and the shape of the fin itself, and their records go back to the 1970s. They do not chase you, they just move alongside and watch.",
+    "choices": [
+      {
+        "label": "Pass close to the boat",
+        "outcome": {
+          "text": "You pass so close that you hear footsteps on the deck. The next summer you recognise the boat by the sound of its engine, and they must recognise you by your fin."
+        }
+      },
+      {
+        "label": "Keep your distance",
+        "outcome": {
+          "text": "You go by at a distance. They still record you: a fin is visible from afar."
+        }
+      }
+    ]
+  },
+  "soc_p_orca_july_echo": {
+    "text": "The familiar boat again follows along your line. In these years some of yours have gone and some have been born, and the people on board, like you, notice who is missing. They do not try to change anything, they only write it down.",
+    "choices": [
+      {
+        "label": "Linger beside the boat",
+        "outcome": {
+          "text": "You move with the boat until it turns. In those minutes nothing has to be decided: someone remembers you and yours, and that is enough."
+        }
+      },
+      {
+        "label": "Pass without looking back",
+        "outcome": {
+          "text": "You keep your own course. The boat falls behind and becomes a dot on the water."
+        }
+      }
+    ]
+  },
+  "soc_p_right_plane": {
+    "text": "The plane returns, as it does every winter, to the warm waters off Georgia and northern Florida, where calves are born. The people inside photograph the callosities on your head: each whale has its own pattern. The law does not allow boats and aircraft to come within five hundred yards without a special permit, and those who watch have one.",
+    "choices": [
+      {
+        "label": "Pass calmly under the plane",
+        "outcome": {
+          "text": "You travel at the surface without changing course. The plane’s shadow slides across the water. A year later you notice it again: someone up there knows your face."
+        }
+      },
+      {
+        "label": "Dive and wait it out",
+        "outcome": {
+          "text": "You stay below until the noise fades. The plane circles and leaves."
+        }
+      }
+    ]
+  },
+  "soc_p_right_plane_echo": {
+    "text": "The plane’s shadow is on the water again. The people in it photograph your head and sides. There are new scars on you, but they recognise you at once by the pattern on your head. They have kept your record for a long time, and it probably holds more about you than you remember yourself.",
+    "choices": [
+      {
+        "label": "Raise your head out of the water",
+        "outcome": {
+          "text": "You stay at the surface a minute longer. The plane makes a circle and leaves, and you remain with the feeling of having been seen."
+        }
+      },
+      {
+        "label": "Slip under the water",
+        "outcome": {
+          "text": "You dive and go on. The record continues without your consent."
+        }
+      }
+    ]
+  },
+  "soc_p_sperm_dominica": {
+    "text": "Off Dominica a small boat again waits above you. Since 2005, people here have listened to the rhythmic clicks of sperm whales and recorded who travels with whom. Different clans speak differently, and the people have learned to tell your rhythm.",
+    "choices": [
+      {
+        "label": "Answer with your clan’s coda",
+        "outcome": {
+          "text": "You answer with a familiar rhythm. Someone on the boat looks at the hydrophone. A year later you hear it again and understand that you were expected."
+        }
+      },
+      {
+        "label": "Dive and stay silent",
+        "outcome": {
+          "text": "You go down to the depths where there are no boats. It is quiet there, as always."
+        }
+      }
+    ]
+  },
+  "soc_p_sperm_dominica_echo": {
+    "text": "The boat is above you again. Over the years both your family and the people on board have changed, but they have long known your clan’s rhythm. When you speak, they note who travels beside you, and they do it as quietly as ever.",
+    "choices": [
+      {
+        "label": "Answer and travel alongside",
+        "outcome": {
+          "text": "You move together until the boat turns. Your own answer after you, and there is something homely in it."
+        }
+      },
+      {
+        "label": "Dive deep",
+        "outcome": {
+          "text": "You go off to hunt. Only the boat remains on the surface."
+        }
+      }
+    ]
+  },
+  "soc_p_hump_watchers": {
+    "text": "In the warm water off Hawaii a boat of watchers lies nearby. Its engine is silent: the rules say to keep at least a hundred yards from humpbacks, and if a whale comes closer, to stay still and wait until it leaves. The people on board just watch.",
+    "choices": [
+      {
+        "label": "Come closer",
+        "outcome": {
+          "text": "You pass close by. The boat does not move, and on board someone covers their mouth with a hand. You remember its outline."
+        }
+      },
+      {
+        "label": "Ignore them",
+        "outcome": {
+          "text": "You carry on. The boat stays on the water for a while, then turns away."
+        }
+      }
+    ]
+  },
+  "soc_p_gray_ranger": {
+    "text": "In the lagoon, a person in a launch keeps an eye on the boats. Rules apply here: no chasing whales, the number of boats is limited, and an offender can lose their licence. They pass along the shore, count the boats, and say nothing.",
+    "choices": [
+      {
+        "label": "Surface close by",
+        "outcome": {
+          "text": "You surface nearby. The person raises a hand in greeting and moves off. Since then you recognise their launch."
+        }
+      },
+      {
+        "label": "Stay away",
+        "outcome": {
+          "text": "You stay at the edge of the lagoon. The launch passes and vanishes behind the spit."
+        }
+      }
+    ]
+  },
+  "soc_p_valdes_plane": {
+    "text": "Off the Valdés Peninsula, every September when whales are most numerous, a plane flies along the coast. It follows the entire peninsula, and the people inside photograph whales’ heads: every whale has its own callosities. Research here has run since 1970.",
+    "choices": [
+      {
+        "label": "Stay at the surface",
+        "outcome": {
+          "text": "You drift until the plane passes overhead. The next year it returns, and you are already waiting in the same bay."
+        }
+      },
+      {
+        "label": "Go to deeper water",
+        "outcome": {
+          "text": "You leave the shore. The plane makes a circle and continues along the peninsula."
+        }
+      }
+    ]
+  },
+  "soc_p_valdes_plane_echo": {
+    "text": "The plane returns to Valdés in the same season as before. Now its photographs are joined by those from boats carrying people to the whales: guides send in pictures, and many whales are recognised from them. You have been recognised too.",
+    "choices": [
+      {
+        "label": "Stay in the bay",
+        "outcome": {
+          "text": "You stay in the quiet bay. The plane makes a circle, and you feel that your name is already written down."
+        }
+      },
+      {
+        "label": "Leave for deeper water",
+        "outcome": {
+          "text": "You head further out to sea. The plane flies off."
+        }
+      }
+    ]
+  },
+  "soc_p_hector_boat": {
+    "text": "A small boat comes to your bay. Since 1984 researchers have been photographing the dorsal fins of local Hector’s dolphins: every animal has its own nicks and scars. The boat moves slowly, and the people aboard speak in low voices.",
+    "choices": [
+      {
+        "label": "Pass alongside without hurrying",
+        "outcome": {
+          "text": "You swim by the side until the boat stops. In the following years you notice it again. Your fin is now in someone’s records."
+        }
+      },
+      {
+        "label": "Move off to the back of the bay",
+        "outcome": {
+          "text": "You go to a shallow spot. The boat lingers, then leaves."
+        }
+      }
+    ]
+  },
+  "soc_p_moray_boat": {
+    "text": "Every summer, from May to September, a research boat travels your waters. Since 1989 people here have been photographing the fins of Scotland’s east-coast bottlenose dolphins, and they already know more than two hundred animals. They rarely come closer than necessary.",
+    "choices": [
+      {
+        "label": "Come alongside",
+        "outcome": {
+          "text": "You swim along the hull and show your back. The next season the boat appears where you are."
+        }
+      },
+      {
+        "label": "Stick with your own and move off",
+        "outcome": {
+          "text": "You go on with the rest. The boat is left behind."
+        }
+      }
+    ]
+  },
+  "soc_p_moray_boat_echo": {
+    "text": "The familiar boat comes alongside one summer morning. Someone on board photographs your fin, and you realise that in their records you have been seen year after year. You have more scars now, but the fin is recognisable.",
+    "choices": [
+      {
+        "label": "Swim by the hull",
+        "outcome": {
+          "text": "You swim by the hull until it drops behind. It calms you to be recognised."
+        }
+      },
+      {
+        "label": "Dive away",
+        "outcome": {
+          "text": "You go down. The boat waits, then moves on."
+        }
+      }
+    ]
+  },
+  "soc_p_baiji_fisher": {
+    "text": "There are many boats on the river, and from many of them long lines trail. They are dangerous: you hear them underwater and learn to avoid them. But one boat moves quietly, its engine silent, and the person in it looks at the water, not at you. Such people are more common here than you think.",
+    "choices": [
+      {
+        "label": "Pass close to the quiet boat",
+        "outcome": {
+          "text": "You surface nearby and the person nods. Later you recognise this boat by the shape of its hull."
+        }
+      },
+      {
+        "label": "Keep away from all boats",
+        "outcome": {
+          "text": "You travel in the middle of the river. It is safer, though lonelier."
+        }
+      }
+    ]
+  },
+  "soc_p_baiji_fisher_echo": {
+    "text": "The familiar boat travels the river, and the same person sits at the stern. There are more ships around and fewer voices: you have not heard other river dolphins for a long time. The fisher looks at the water for a long time and does not lower the line.",
+    "choices": [
+      {
+        "label": "Surface where they can see you",
+        "outcome": {
+          "text": "You surface almost beside the hull. The person holds a hand over the water but does not touch. The years will say the rest."
+        }
+      },
+      {
+        "label": "Pass by",
+        "outcome": {
+          "text": "You go on. The river is empty and you travel along it, listening."
+        }
+      }
+    ]
+  },
+  "soc_p_vaquita_boat": {
+    "text": "A research boat moves quietly, at low speed. You swim with a calf at your side. You are rare: in 2017 and 2018 researchers saw a vaquita with a calf and compared the photographs with earlier images. Every meeting with you is an event for them.",
+    "choices": [
+      {
+        "label": "Stay at the surface a little longer",
+        "outcome": {
+          "text": "You breathe close by the hull. Someone clicks a shutter, and that is all. But next time you will notice this boat from far off."
+        }
+      },
+      {
+        "label": "Lead your calf away",
+        "outcome": {
+          "text": "You go into murky water. The boat does not pursue and soon loses sight of you."
+        }
+      }
+    ]
+  },
+  "soc_p_beluga_drone": {
+    "text": "A small craft hums quietly above your group: researchers from Tadoussac film belugas from above to see who travels with whom. Their boat sits on the water nearby. You notice they do not chase you, but wait until you pass.",
+    "choices": [
+      {
+        "label": "Pass under the drone",
+        "outcome": {
+          "text": "You travel under the drone, and the others beside you do the same. The boat is remembered: next season it will be in the same place."
+        }
+      },
+      {
+        "label": "Dive deeper",
+        "outcome": {
+          "text": "You stay under until the noise dies away. The drone circles for a while, then flies off."
+        }
+      }
+    ]
+  },
+  "soc_p_rices_survey": {
+    "text": "A vessel moves slowly overhead, and a thin cable with a hydrophone trails through the water. Researchers listen for your long low note, which has only recently been attributed to your species, and look for anyone who answers. By a 2016 estimate there are fewer than a hundred of you in the Gulf of Mexico.",
+    "choices": [
+      {
+        "label": "Call out",
+        "outcome": {
+          "text": "You hold the long low note. Far away another voice answers. The vessel changes course and heads toward the sound."
+        }
+      },
+      {
+        "label": "Stay silent and move on",
+        "outcome": {
+          "text": "You travel close to the surface until the vessel is left behind. You are almost silent."
+        }
+      }
+    ]
+  },
+  "soc_p_boto_boat": {
+    "text": "A boat moves slowly through a dark backwater. The people on it sit motionless and watch which botos carry sticks and grass in their mouths and which do not. They write something on paper: the males, it seems, interest them most.",
+    "choices": [
+      {
+        "label": "Come up and show your fin",
+        "outcome": {
+          "text": "You pass along the side. Since then, when you hear an engine far off, you recognise this boat."
+        }
+      },
+      {
+        "label": "Dive into the backwater",
+        "outcome": {
+          "text": "You go into dark water where the boat cannot follow."
+        }
+      }
+    ]
+  },
+  "soc_s_hump_song_new": {
+    "text": "This season a new phrase appears in your song. It has come from neighbours to the west: humpback songs pass from one group of males to another and over a few years can travel six thousand kilometres, from eastern Australia to French Polynesia. Everyone near you is already singing the new way.",
+    "choices": [
+      {
+        "label": "Learn the new song",
+        "outcome": {
+          "text": "You repeat it again and again. A month later it sounds in your voice as though you had always known it. The old song fades on its own."
+        }
+      },
+      {
+        "label": "Keep singing the old way",
+        "outcome": {
+          "text": "You stubbornly sing the old song. Beside you it sounds lonely, but you do not yield."
+        }
+      }
+    ]
+  },
+  "soc_s_hump_song_pass": {
+    "text": "A few seasons later you hear your song in other voices. Someone you met on the feeding grounds has carried it to another region. It is no longer only yours, and no one will remember who sang it first.",
+    "choices": [
+      {
+        "label": "Listen until the voices melt away",
+        "outcome": {
+          "text": "You listen until the voices melt into the noise. Something of you remains in the ocean."
+        }
+      },
+      {
+        "label": "Sing it once more",
+        "outcome": {
+          "text": "You sing, and the song carries far. Someone at the other end answers."
+        }
+      }
+    ]
+  },
+  "soc_s_hump_whisper": {
+    "text": "Your mother is beside you, and you speak more quietly than singing adult males: your sounds are about forty decibels fainter. Researchers who tagged calves in Exmouth Gulf in Western Australia concluded that this helps you stay close to your mother, and makes you harder for killer whales and males to hear.",
+    "choices": [
+      {
+        "label": "Stay at your mother’s side",
+        "outcome": {
+          "text": "You almost touch her, and you feel calm. Quiet sounds pass back and forth, and that is enough."
+        }
+      },
+      {
+        "label": "Move off briefly and come back",
+        "outcome": {
+          "text": "You move a body length away and return when you hear her soft sound."
+        }
+      }
+    ]
+  },
+  "soc_s_hump_lobtail": {
+    "text": "Above a school of sand lance, a whale beside you slaps its tail on the water: the blows create bubbles and drive fish into a tight ball. Such hunting was first noticed in the Gulf of Maine in 1980, and then many whales that stayed near those who knew how began to repeat it.",
+    "choices": [
+      {
+        "label": "Try it too",
+        "outcome": {
+          "text": "The first blows are clumsy, but the fish do bunch together. Within a week you do as well as your teacher."
+        }
+      },
+      {
+        "label": "Feed your own way",
+        "outcome": {
+          "text": "You stay with your usual hunting. The catch is smaller but familiar."
+        }
+      }
+    ]
+  },
+  "soc_s_hump_mother_route": {
+    "text": "You reach the warm winter waters by the same path your mother once led you along. Humpback whales learn their routes from their mothers and later lead others along them. Now you alone know the way, and someone follows.",
+    "choices": [
+      {
+        "label": "Go by the familiar path",
+        "outcome": {
+          "text": "You travel exactly as she did. The water smells as it did in your youth, and for a moment you feel less alone."
+        }
+      },
+      {
+        "label": "Choose another path",
+        "outcome": {
+          "text": "You go a different way. It is harder, but the route is now yours."
+        }
+      }
+    ]
+  },
+  "soc_s_gray_lagoon_calf": {
+    "text": "In the warm lagoon your mother leads you from one place to another. She picks the spots where the current is stronger, so that you grow strong and learn to manage the tide: soon it is time to head north, and the route is long. You are hardly afraid.",
+    "choices": [
+      {
+        "label": "Swim boldly into the current",
+        "outcome": {
+          "text": "The current carries you off, but you return. By evening your body aches, and your mother does not let you go far."
+        }
+      },
+      {
+        "label": "Keep behind your mother",
+        "outcome": {
+          "text": "You keep to her side and save your strength. The current is not frightening while she is near."
+        }
+      }
+    ]
+  },
+  "soc_s_gray_last_leave": {
+    "text": "The others have already left the lagoon for the north, but you are still here: mothers with calves leave last, several weeks later. Your calf must gain strength and fat before heading into cold waters. You will go along the very edge of the coast.",
+    "choices": [
+      {
+        "label": "Wait another week",
+        "outcome": {
+          "text": "Your calf grows stronger each day. When you finally leave, it stays close."
+        }
+      },
+      {
+        "label": "Leave now, along the shore",
+        "outcome": {
+          "text": "You travel along the very water’s edge where it is shallow. It is harder but safer."
+        }
+      }
+    ]
+  },
+  "soc_s_gray_route_echo": {
+    "text": "You travel south along the familiar shore and know where to turn into the lagoon. Your mother led you here when you were small, and now you go alone. Among those beside you are young ones: they do not yet know the way.",
+    "choices": [
+      {
+        "label": "Go in front",
+        "outcome": {
+          "text": "You go in front and the young follow. You know the route to its last bend."
+        }
+      },
+      {
+        "label": "Travel quietly at the side",
+        "outcome": {
+          "text": "You go at the side. The young find the way on their own, or they do not."
+        }
+      }
+    ]
+  },
+  "soc_s_right_calving_south": {
+    "text": "In autumn you travel south to the warm waters off Georgia and northern Florida. This is the only known place where calves of your species are born. The season runs from mid-November to mid-April. Along the way planes and boats watch for you, so that ships do not hit you.",
+    "choices": [
+      {
+        "label": "Travel along the shore, close to the water’s edge",
+        "outcome": {
+          "text": "You reach the warm, shallow water. It is quiet here, and you know this is the place for calves."
+        }
+      },
+      {
+        "label": "Delay another season in the north",
+        "outcome": {
+          "text": "You stay to feed. The south will wait: your body decides when it is ready."
+        }
+      }
+    ]
+  },
+  "soc_s_sright_gulls": {
+    "text": "In a quiet bay off the Valdés Peninsula, gulls land on your back and peck at your skin. You flinch, and your mother moves in close. Researchers have noted that gulls attacking whales this way greatly disturb calves, and mothers feed less because of it.",
+    "choices": [
+      {
+        "label": "Press against your mother",
+        "outcome": {
+          "text": "She presses against you and drives the gulls off with a blow of her tail. You breathe fast, but you are unharmed."
+        }
+      },
+      {
+        "label": "Dive deeper, farther away",
+        "outcome": {
+          "text": "You go deeper and the gulls lose you. Your mother follows and soothes you with a breath."
+        }
+      }
+    ]
+  },
+  "soc_s_right_mother_echo": {
+    "text": "You return to the bay where you were born and where your mother once taught you to rest at the surface and save your strength. The warm shallow water smells just the same. Females with calves are close by, and none of them remembers you.",
+    "choices": [
+      {
+        "label": "Stay for a season in the bay",
+        "outcome": {
+          "text": "You drift among the others and remember how it was. The bay remains as it was."
+        }
+      },
+      {
+        "label": "Do not linger",
+        "outcome": {
+          "text": "You pass through without looking around. This place is too full of the past."
+        }
+      }
+    ]
+  },
+  "soc_s_blue_z_song": {
+    "text": "You sing low and long. The song of Antarctic blue whales has three parts, and from its shape on a spectrogram people call it the “Z” call. It carries over enormous distances, and it is thought to be sung by males. Someone very far away answers with the same voice.",
+    "choices": [
+      {
+        "label": "Keep singing and listen for an answer",
+        "outcome": {
+          "text": "You hold the note to the end of your breath. An answer arrives, muffled by distance. You do not know who it is, but you know they exist."
+        }
+      },
+      {
+        "label": "Fall silent and go to feed",
+        "outcome": {
+          "text": "You go off to feed. The song lingers in the water until the noise swallows it."
+        }
+      }
+    ]
+  },
+  "soc_s_blue_pitch": {
+    "text": "Over the years the song of Antarctic blue whales slowly drops in pitch: part of the tone falls by about a seventh of a hertz per year. You cannot hear it in one season, but you feel that the voice of your contemporaries, with whom you once sang, is not the voice of the young.",
+    "choices": [
+      {
+        "label": "Sing it as it used to be sung",
+        "outcome": {
+          "text": "You hold the old tone. The young listen but adjust to your voice, not you to theirs."
+        }
+      },
+      {
+        "label": "Adapt to the new voices",
+        "outcome": {
+          "text": "You take it a little lower. The song sounds in unison, and you carry it onward."
+        }
+      }
+    ]
+  },
+  "soc_s_fin_20hz": {
+    "text": "You emit low repeated pulses: about twenty cycles per second. The sound travels hundreds of kilometres through the water, and it is believed that males call this way in the breeding season. No one is near, but somewhere beyond the horizon the whole ocean hears you.",
+    "choices": [
+      {
+        "label": "Keep calling",
+        "outcome": {
+          "text": "You repeat pulse after pulse. There is no answer, but you feel that you are heard."
+        }
+      },
+      {
+        "label": "Fall silent and listen",
+        "outcome": {
+          "text": "You listen to the silence. Far away, at the limit of hearing, there is another voice."
+        }
+      }
+    ]
+  },
+  "soc_s_bowhead_songs": {
+    "text": "In winter, in the dark water off Svalbard, many voices sound around you. Bowhead whales sing songs, and each one differs a little from the rest. Researchers in Fram Strait counted a hundred and eighty-four different songs and found none that was repeated from year to year.",
+    "choices": [
+      {
+        "label": "Take up another’s tune",
+        "outcome": {
+          "text": "You repeat what you hear and change the ending. Now it is your song, though borrowed."
+        }
+      },
+      {
+        "label": "Sing something of your own",
+        "outcome": {
+          "text": "You draw out an unfamiliar phrase. Those nearby fall silent, and then someone answers with something similar."
+        }
+      }
+    ]
+  },
+  "soc_s_bowhead_new_season": {
+    "text": "The next winter you recall last year’s song and hear it from no one. Each season here sounds new, and no one knows why yet. Last year’s song of yours you now sing only for yourself.",
+    "choices": [
+      {
+        "label": "Sing it softly to yourself",
+        "outcome": {
+          "text": "You draw the tune out until it melts into the noise of the ice. No one will hear it now."
+        }
+      },
+      {
+        "label": "Sing the new one with everyone",
+        "outcome": {
+          "text": "You pick up another’s voice. It is still unfamiliar, but already yours."
+        }
+      }
+    ]
+  },
+  "soc_s_rices_call": {
+    "text": "At night you rise closer to the surface and draw out a long, low moan: only you and your kind call this way. There are few of you, and every answer counts. You wait. Sometimes there is no answer, sometimes it comes from far away.",
+    "choices": [
+      {
+        "label": "Call again",
+        "outcome": {
+          "text": "You repeat the call. One voice answers far away. You head that way, not knowing what you expect."
+        }
+      },
+      {
+        "label": "Descend to feed",
+        "outcome": {
+          "text": "You go down toward the bottom. By day you feed there, and at night you will come back to the surface."
+        }
+      }
+    ]
+  },
+  "soc_s_boto_sticks": {
+    "text": "You take a branch in your mouth and show it off. Adult male botos carry sticks, clumps of grass and weeds, and this is most often accompanied by quarrels with other males. Researchers interpret it as a display to females, though no one has ever seen botos mate. A male is already nearby who does not want to share the attention.",
+    "choices": [
+      {
+        "label": "Accept the challenge",
+        "outcome": {
+          "text": "You shove and jostle. New scratches appear on your sides, but the rival leaves, and the name stays with him: {rival}."
+        }
+      },
+      {
+        "label": "Drop the branch and leave",
+        "outcome": {
+          "text": "You leave the branch floating and go. The rival watches you off and keeps the prize."
+        }
+      }
+    ]
+  },
+  "soc_s_boto_flood": {
+    "text": "The river rises and water enters the forest. Every year in flood, botos leave the channel and go between the trunks, to places that are dry land in the low-water season. It is quiet and murky here, and you swim among the roots. Some say that females go farthest, away from the males.",
+    "choices": [
+      {
+        "label": "Go deep into the forest",
+        "outcome": {
+          "text": "You swim between the roots. There is plenty of fish here, and no one chases you. By the end of the flood you return to the channel well fed."
+        }
+      },
+      {
+        "label": "Stay at the forest edge",
+        "outcome": {
+          "text": "You keep at the edge where the channel can still be heard. The forest is near, but you do not go far in."
+        }
+      }
+    ]
+  }
+}

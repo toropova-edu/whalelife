@@ -21,7 +21,7 @@ export function load(content) {
     const species = raw && content.species[raw.speciesId];
     if (!raw?.life || !species) return null;
     const region = (species.regions ?? []).find((r) => r.id === raw.life.regionId) ?? null;
-    const life = { memory: {}, family: [], ocean: 'normal', biomeId: region?.biome ?? null, ...raw.life, species, tags: lifeTags(species, region) };
+    const life = { memory: {}, family: [], ocean: 'normal', biomeId: region?.biome ?? null, lore: [], podLore: [], legacy: [], pod: species.pod ? { kind: species.pod.kind, standing: 5, rep: 0, role: 'member' } : null, ...raw.life, species, tags: lifeTags(species, region) };
     if (life.ended) return null;
     return { life, rngState: raw.rngState };
   } catch {

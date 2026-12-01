@@ -175,7 +175,7 @@ function step(life, rng) {
         choiceLabel: event.choices[i].label,
         outcome,
         years: life.age - ageBefore,
-        notes: notesFor(life, flagsBefore, offspringBefore, outcome.delta),
+        notes: notesFor(life, flagsBefore, offspringBefore, outcome.delta, outcome),
         onNext: () => (life.ended ? finish(life) : step(life, rng)),
       });
     },
@@ -183,12 +183,22 @@ function step(life, rng) {
 }
 
 /** Подсказки под текстом исхода: что изменилось в жизни. */
-function notesFor(life, flagsBefore, offspringBefore, delta = {}) {
+function notesFor(life, flagsBefore, offspringBefore, delta = {}, extra = {}) {
   const notes = [];
   const gained = life.stats.offspring - offspringBefore;
   if (gained > 0) notes.push({ text: STR.offspringGained(gained), plus: true });
   for (const [m, d] of Object.entries(delta)) notes.push({ text: STR.meterChange(m, d), plus: d > 0, minus: d < 0 });
+  const pd = extra.podDelta ?? {};
+  if (pd.standing) notes.push({ text: STR.podChange(pd.standing), plus: pd.standing > 0, minus: pd.standing < 0 });
+  if (pd.rep) notes.push({ text: STR.repChange(pd.rep), plus: pd.rep > 0, minus: pd.rep < 0 });
+  if (pd.role && STR.roleBecame[pd.role]) notes.push({ text: STR.roleBecame[pd.role], plus: pd.role !== 'outcast', minus: pd.role === 'outcast' });
+  const lname = (id) => content.lore?.[id]?.name ?? id;
+  for (const id of extra.loreChange?.added ?? []) notes.push({ text: STR.loreGained(lname(id)), plus: true });
+  for (const id of extra.loreChange?.shared ?? []) notes.push({ text: STR.loreShared(lname(id)), plus: true });
+  for (const id of extra.loreChange?.lost ?? []) notes.push({ text: STR.loreLost(lname(id)), minus: true });
+  for (const l of extra.lost ?? []) notes.push({ text: STR.lostNote(STR.roles[l.role] ?? l.role, l.name), minus: true });
   for (const flag of Object.keys(life.flags)) {
+    if (flag === 'matriarch' && pd.role === 'leader') continue; // то же самое уже сказано про роль
     if (!flagsBefore.has(flag) && STR.flagNotes[flag]) notes.push({ text: STR.flagNotes[flag] });
   }
   return notes;
@@ -209,6 +219,7 @@ function finish(life) {
     summary,
     epitaph,
     fresh,
+    content,
     onNewLife: toTitle,
     cardImage,
     onSaveImage: async () => {

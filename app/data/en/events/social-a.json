@@ -1,0 +1,825 @@
+{
+  "soc_or_clan_calls": {
+    "text": "A strange family passes, and you hear familiar sounds mixed with unfamiliar ones. Researchers call families with a shared set of calls a clan. Northern residents have three clans, southern residents have one.",
+    "choices": [
+      {
+        "label": "Call back",
+        "outcome": {
+          "text": "Part of the sounds match, and the strange family answers. You memorise whose voices they are."
+        }
+      },
+      {
+        "label": "Stay close to your mother",
+        "outcome": {
+          "text": "You listen from behind your mother’s side. The strangers’ sounds stay in your memory all the same."
+        }
+      }
+    ]
+  },
+  "soc_or_transient_silence": {
+    "text": "A small group of killer whales glides ahead, and it is unusually quiet around them. They do not whistle or click: they are looking for seals and sea lions. Researchers note that such killer whales usually keep silent and do not mix with fish-eating families like yours.",
+    "choices": [
+      {
+        "label": "Lead the family aside and fall quiet",
+        "outcome": {
+          "text": "The strangers pass by. The family drifts apart in silence, and you learn how to behave around them."
+        }
+      },
+      {
+        "label": "Pay no attention",
+        "outcomes": [
+          {
+            "text": "They take no interest in you and move on. The family looks at you with mild reproach."
+          },
+          {
+            "text": "The strangers go and nothing happens. But you remember their silence."
+          }
+        ]
+      }
+    ]
+  },
+  "soc_or_captures": {
+    "text": "Boats and nets appear in the strait. In these years young killer whales are taken from families of the Pacific Northwest for marine parks: hundreds of whales were captured in Washington and British Columbia. The family keeps together, but the boats come back.",
+    "choices": [
+      {
+        "label": "Lead the family away from the strait",
+        "outcome": {
+          "text": "You leave for distant waters. There is less fish there, but the nets stay behind."
+        }
+      },
+      {
+        "label": "Stay close to the youngest",
+        "outcomes": [
+          {
+            "text": "You shield the youngest with your body. The family trembles with alarm but stays together."
+          },
+          {
+            "text": "The net closes too fast. You lose sight of relatives, and this day cannot be forgotten."
+          }
+        ]
+      }
+    ]
+  },
+  "soc_or_meet_grandmother": {
+    "text": "Beside your mother swims the oldest female of the family: you call her grandmother. In killer whale families of the Pacific Northwest old females go on living after reproduction ends, and the family often follows them.",
+    "choices": [
+      {
+        "label": "Keep beside your grandmother",
+        "outcome": {
+          "text": "She waits patiently for you at the turns. You get used to swimming in her wake."
+        }
+      },
+      {
+        "label": "Play with your age mates",
+        "outcome": {
+          "text": "Your grandmother watches without interfering, and still stays close."
+        }
+      }
+    ]
+  },
+  "soc_or_grandmother_route": {
+    "text": "The salmon run is poor, and your grandmother leaves the usual places. Researchers have seen that in such years old females lead the family ahead of the rest. You can follow her or stay in familiar waters.",
+    "choices": [
+      {
+        "label": "Follow your grandmother",
+        "outcomes": [
+          {
+            "text": "The way is long, but there is fish there. You memorise river mouth after river mouth."
+          },
+          {
+            "text": "The river turns out almost empty. But you memorise the route all the same."
+          }
+        ]
+      },
+      {
+        "label": "Stay in familiar waters",
+        "outcome": {
+          "text": "There is little fish. The family has gone without you, and it takes time to catch up."
+        }
+      }
+    ]
+  },
+  "soc_or_route_lost": {
+    "text": "With your grandmother gone, the family loses its memory of the far rivers. When the salmon run is poor again, no elder knows where to go. Her routes remain in your memory.",
+    "choices": [
+      {
+        "label": "Lead the family along her route",
+        "outcomes": [
+          {
+            "text": "You recall the river mouths in the right order. The family follows, and the route stays with you all."
+          },
+          {
+            "text": "You confuse the order of the rivers, and the family wanders in vain. The discontented grow in number."
+          }
+        ]
+      },
+      {
+        "label": "Not dare to lead the others",
+        "outcome": {
+          "text": "The family stays in the usual straits. Your grandmother’s route is forgotten."
+        }
+      }
+    ]
+  },
+  "soc_or_carry_calf": {
+    "text": "Your calf is born and almost at once stops breathing. Killer whales whose newborn dies sometimes carry its body on the nose. In 2018 researchers saw a female carry her dead calf for at least seventeen days.",
+    "choices": [
+      {
+        "label": "Carry the calf for as long as you can",
+        "outcome": {
+          "text": "You swim with it day after day, and the family stays close. Then the body sinks into the deep."
+        }
+      },
+      {
+        "label": "Let the calf go and return to the family",
+        "outcome": {
+          "text": "You release the body and swim to the family. You can hunt again, though it is not easy."
+        }
+      }
+    ]
+  },
+  "soc_or_daughter_loses_mother": {
+    "text": "Your mother is gone, and the family rearranges itself around you. For killer whale daughters the risk in the first year after losing a mother also rises, but less than for sons: sisters and aunts take up the care.",
+    "choices": [
+      {
+        "label": "Stay with your sisters and aunts",
+        "outcomes": [
+          {
+            "text": "You are not left without fish or a place beside them. Strength returns."
+          },
+          {
+            "text": "The grief lasts long, but the family is close."
+          }
+        ]
+      },
+      {
+        "label": "Feed apart from the family",
+        "outcome": {
+          "text": "You manage, but the family sees you less."
+        }
+      }
+    ]
+  },
+  "soc_or_elder_steps_back": {
+    "text": "You no longer bear calves, but the family follows you in bad years. Researchers have noticed that sons follow an old female more often than daughters do. Now your grown daughters lead with confidence, and you may give way to them.",
+    "choices": [
+      {
+        "label": "Give way to your daughter and swim beside her",
+        "outcome": {
+          "text": "You swim half a body behind. The family listens to the daughter, but glances at you."
+        }
+      },
+      {
+        "label": "Keep leading the family",
+        "outcomes": [
+          {
+            "text": "You lead as before. Decisions come harder, but you are still heard."
+          },
+          {
+            "text": "Your daughter endures it in silence. Part of the family wavers over whom to follow."
+          }
+        ]
+      }
+    ]
+  },
+  "soc_or_son_stays": {
+    "text": "You grow up, and your mother is still beside you. Resident killer whales have no dispersal from the family: sons stay with their mothers, and researchers treat a male vanishing from the family as a sign that he has died. You swim in her wake as she leads.",
+    "choices": [
+      {
+        "label": "Stay close to your mother",
+        "outcome": {
+          "text": "Your mother shares fish, and you shield the family. Your place grows firmer."
+        }
+      },
+      {
+        "label": "Go off to feed for several days",
+        "outcomes": [
+          {
+            "text": "You come back with good catch, and the family takes you in."
+          },
+          {
+            "text": "You return and the family has moved on. It takes a while to find it."
+          }
+        ]
+      }
+    ]
+  },
+  "soc_or_mother_voice": {
+    "text": "You repeat the sounds of your family, taught by your mother, without her. A dialect passes from mother to calf, and now you are one of those who keep it alive.",
+    "choices": [
+      {
+        "label": "Teach the younger ones the family’s sounds",
+        "outcome": {
+          "text": "The younger ones repeat your whistles. The family speaks with the same voice."
+        }
+      },
+      {
+        "label": "Keep the sounds to yourself in silence",
+        "outcome": {
+          "text": "The sounds remain only in your memory."
+        }
+      }
+    ]
+  },
+  "soc_or_herring_carousel": {
+    "text": "In winter the killer whales of Norway follow the herring. The family drives the school into a tight ball: females and youngsters circle it, showing their pale bellies and releasing bubbles, then strike the fish with their tails and pick up the stunned ones.",
+    "choices": [
+      {
+        "label": "Join the circle and learn from the elders",
+        "outcome": {
+          "text": "You copy the elders. Your first tail strikes miss, but you do catch herring."
+        }
+      },
+      {
+        "label": "Hunt on your own at the edge of the school",
+        "outcomes": [
+          {
+            "text": "The loose school scatters and you hardly get your fill. But the family sees your independence."
+          },
+          {
+            "text": "The fish slip away, and the elders meet you without words."
+          }
+        ]
+      }
+    ]
+  },
+  "soc_or_tuna_strait": {
+    "text": "In spring killer whales gather at the Strait of Gibraltar: they follow the Atlantic bluefin tuna, and the tuna follow their own path. The family knows the date and the place, but the young ones still have to learn them.",
+    "choices": [
+      {
+        "label": "Follow the family to the Strait",
+        "outcome": {
+          "text": "Hunting at the Strait is hard, but you learn where and when to go."
+        }
+      },
+      {
+        "label": "Linger on the usual grounds",
+        "outcome": {
+          "text": "The family leaves, and you catch up later with nothing to show for it."
+        }
+      }
+    ]
+  },
+  "soc_or_rudder_play": {
+    "text": "Since 2020, off the coast of Iberia, some killer whales have begun pushing the rudders of sailboats. Researchers think this new behaviour spreads through social learning among the young, and they argue about what exactly it means.",
+    "choices": [
+      {
+        "label": "Join those who are playing",
+        "outcomes": [
+          {
+            "text": "You push the rudder, and the boat shudders. Your fellows draw you into the circle."
+          },
+          {
+            "text": "The noise of propellers and metal grates on your hearing. You quickly lose interest."
+          }
+        ]
+      },
+      {
+        "label": "Keep your distance",
+        "outcome": {
+          "text": "You watch from afar. The family neither blames you nor calls you."
+        }
+      }
+    ]
+  },
+  "soc_sw_clan_carib": {
+    "text": "The family speaks in rhythms of clicks that scientists call codas. Off Dominica researchers found two clans with different codas. Families mostly associate within their own clan, and you are too young to grasp it, but you already memorise your codas.",
+    "choices": [
+      {
+        "label": "Repeat the codas with the family",
+        "outcome": {
+          "text": "You click in time with the elders. Soon your codas sound like everyone’s."
+        }
+      },
+      {
+        "label": "Listen to other families from afar",
+        "outcome": {
+          "text": "The other families’ codas sound different, and you feel they are not yours."
+        }
+      }
+    ]
+  },
+  "soc_sw_clan_pacific": {
+    "text": "The Pacific holds several sperm whale clans, and their ranges are huge: they overlap across thousands of kilometres. Families of different clans may swim in the same water, each speaking its own way. You can tell them apart by the rhythm of their codas.",
+    "choices": [
+      {
+        "label": "Listen and memorise your clan’s rhythm",
+        "outcome": {
+          "text": "Among many voices you pick out your own. The family answers you."
+        }
+      },
+      {
+        "label": "Approach the other families",
+        "outcome": {
+          "text": "They do not answer. Researchers have seen that families mostly associate within a clan. You return to your own."
+        }
+      }
+    ]
+  },
+  "soc_sw_babysit": {
+    "text": "Sperm whale calves do not dive as deep as adults. While some females feed at depth, others stay near the surface beside the calves. Researchers think this care for other females’ calves helped sperm whale females to live in large groups.",
+    "choices": [
+      {
+        "label": "Stay at the surface with the calves",
+        "outcome": {
+          "text": "You guard the calves until the feeders come back. The family remembers who stayed."
+        }
+      },
+      {
+        "label": "Dive deep to feed",
+        "outcomes": [
+          {
+            "text": "At depth you gorge on squid and return with a full belly. The other females look on in silence."
+          },
+          {
+            "text": "You return and others have already taken over the care. They will not soon forget."
+          }
+        ]
+      }
+    ]
+  },
+  "soc_sw_birth_help": {
+    "text": "Off Dominica a sperm whale birth has been observed: two normally separate families gather around the labouring female, and many whales surround the newborn. A few hours later the group disperses into ordinary foraging groups.",
+    "choices": [
+      {
+        "label": "Swim in and help the newborn stay near the surface",
+        "outcome": {
+          "text": "You nudge the calf upward among the other bodies. The family takes you closer."
+        }
+      },
+      {
+        "label": "Give space and stay aside",
+        "outcome": {
+          "text": "You watch from afar. The birth goes well without you."
+        }
+      }
+    ]
+  },
+  "soc_sw_male_leaves": {
+    "text": "Male sperm whales leave their natal family long before maturity: in childhood or adolescence, according to researchers’ estimates. You dive with your mother less and less, and you want to go farther and deeper than the family goes.",
+    "choices": [
+      {
+        "label": "Head for colder latitudes",
+        "outcome": {
+          "text": "You leave the warm waters. Males move to high latitudes as they mature, and you memorise that path."
+        }
+      },
+      {
+        "label": "Stay with your mother a little longer",
+        "outcome": {
+          "text": "Your mother tolerates you nearby until you grow. But the leaving will come all the same."
+        }
+      }
+    ]
+  },
+  "soc_sw_lost_mother": {
+    "text": "Your mother is gone, but you remain in the family. A sperm whale family consists of female relatives and their calves, and care for the young is shared: other females guard and even nurse other females’ calves.",
+    "choices": [
+      {
+        "label": "Stay beside her sisters",
+        "outcomes": [
+          {
+            "text": "They take you beside them and do not leave you alone in the deep. The grief remains, but the family holds."
+          },
+          {
+            "text": "You find no place among them for a long while, until you get used to it."
+          }
+        ]
+      },
+      {
+        "label": "Dive deep to feed",
+        "outcome": {
+          "text": "The depths distract you. But you return less often."
+        }
+      }
+    ]
+  },
+  "soc_sw_orca_defence": {
+    "text": "Killer whales close in on the family. Female sperm whales defend calves together: adults close ranks around the youngsters and do not leave them for a moment. Researchers call this cooperative defence.",
+    "choices": [
+      {
+        "label": "Stand shoulder to shoulder with the others",
+        "outcomes": [
+          {
+            "text": "The family holds its formation, and the killer whales withdraw. You are exhausted, but the family’s respect is yours."
+          },
+          {
+            "text": "You take a blow while shielding a calf. The wounds heal slowly."
+          }
+        ]
+      },
+      {
+        "label": "Dive deep and slip away",
+        "outcomes": [
+          {
+            "text": "You escape, but the family notices that you were not at their side."
+          },
+          {
+            "text": "You descend. The killer whales lose interest, and the family silently disperses."
+          }
+        ]
+      }
+    ]
+  },
+  "soc_sw_teach_codas": {
+    "text": "The newest calf in the family is only trying out clicks. It listens to the elders’ codas and tries to repeat them. The codas of a clan are not innate: they pass from the old to the young.",
+    "choices": [
+      {
+        "label": "Click beside the calf and correct it",
+        "outcome": {
+          "text": "The calf soon catches the rhythm. You feel you have contributed to the family."
+        }
+      },
+      {
+        "label": "Leave the calf to learn from the others",
+        "outcome": {
+          "text": "Others will teach it, though the rhythm may come out different."
+        }
+      }
+    ]
+  },
+  "soc_pw_male_choice": {
+    "text": "A pilot whale group consists of female relatives and their offspring. Males behave differently: some move often between groups, others stay in their natal group but do not mate with female relatives. You, too, must decide.",
+    "choices": [
+      {
+        "label": "Seek a mate in other groups",
+        "outcome": {
+          "text": "You move from group to group. New acquaintances cost effort, but you gain experience."
+        }
+      },
+      {
+        "label": "Stay in your natal group",
+        "outcome": {
+          "text": "You stay with your mother and kin and seek a mate outside the group. The family is glad."
+        }
+      }
+    ]
+  },
+  "soc_pw_visitors": {
+    "text": "Strange males approach the group. Mating inside the natal group is not usual here: males look for mates outside it. You can let the visitors in or lead the family away.",
+    "choices": [
+      {
+        "label": "Let the visitors approach",
+        "outcomes": [
+          {
+            "text": "The visitors stay several days. Later you have a calf."
+          },
+          {
+            "text": "The visitors leave, changing nothing."
+          }
+        ]
+      },
+      {
+        "label": "Lead the family away",
+        "outcome": {
+          "text": "The family leaves calmly. Nobody argues with you."
+        }
+      }
+    ]
+  },
+  "soc_pw_flank_female": {
+    "text": "The group decides when to dive. Researchers watching pilot whales by drone off Cape Breton noticed that diving decisions are often made by females on the flanks of the group. Whether the group has a leader at all is still unclear.",
+    "choices": [
+      {
+        "label": "Take a flank and set the moment to dive",
+        "outcomes": [
+          {
+            "text": "The group dives with you. You feel the trust of your kin."
+          },
+          {
+            "text": "The group hesitates, in no hurry to decide for you."
+          }
+        ]
+      },
+      {
+        "label": "Go with the group and stay inconspicuous",
+        "outcome": {
+          "text": "You keep in step with the rest. All is calm."
+        }
+      }
+    ]
+  },
+  "soc_pw_strand_nz": {
+    "text": "The group enters a gently sloping bay off New Zealand. The bottom here is shallow and sandy, and the echoes grow confused. Such places are called traps: whole groups have stranded on the beaches of New Zealand and Tasmania, with members of several different lineages among them.",
+    "choices": [
+      {
+        "label": "Turn toward deep water while there is time",
+        "outcomes": [
+          {
+            "text": "You swim back, and several of your kin follow. The sound of the bay stays with you."
+          },
+          {
+            "text": "The group does not follow. You go back for them, wasting strength."
+          }
+        ]
+      },
+      {
+        "label": "Go on with the others",
+        "outcomes": [
+          {
+            "text": "The bottom drops steeply and the group slips out of the bay. You remember the place."
+          },
+          {
+            "text": "The bottom rises ever higher. The waves carry you onto the sand and you stay together with the rest.",
+            "die": "Stranded in the shallows with the group"
+          }
+        ]
+      }
+    ]
+  },
+  "soc_pw_lost_mother": {
+    "text": "The mother with whom you swam your whole journey is gone. Pilot whale groups are built around female relatives, and now you keep beside her sisters and daughters.",
+    "choices": [
+      {
+        "label": "Stay in your natal group",
+        "outcome": {
+          "text": "Your kin take you in. The grief does not leave, but you are not alone."
+        }
+      },
+      {
+        "label": "Withdraw and keep to the edge",
+        "outcome": {
+          "text": "You swim at the edge of the group, and keeping together becomes harder."
+        }
+      }
+    ]
+  },
+  "soc_bl_first_route": {
+    "text": "In spring the herd heads for the same river mouths where belugas have been for many years. Researchers believe calves learn the way to summer grounds from their mothers. You keep at her side and memorise the turns.",
+    "choices": [
+      {
+        "label": "Swim at your mother’s side",
+        "outcome": {
+          "text": "You arrive in the bay with the others. The way stays in your memory."
+        }
+      },
+      {
+        "label": "Get distracted by the ice floes",
+        "outcome": {
+          "text": "You fall behind and catch up with the herd at night. The way sticks less well."
+        }
+      }
+    ]
+  },
+  "soc_bl_pass_route": {
+    "text": "The young follow the herd but do not know where to turn. Belugas have no leader, and the way to the summer grounds is passed on by adults who have already walked it.",
+    "choices": [
+      {
+        "label": "Swim ahead and do not hurry",
+        "outcome": {
+          "text": "The young follow you and learn the way. The herd arrives together."
+        }
+      },
+      {
+        "label": "Go along with everyone",
+        "outcome": {
+          "text": "You swim mingled with everyone. Some learn the way, some do not."
+        }
+      }
+    ]
+  },
+  "soc_bl_male_groups": {
+    "text": "In summer adult male belugas separate from the females: they go to deeper water, farther from shore and closer to the ice. The warm shallow river mouths are left to mothers with calves.",
+    "choices": [
+      {
+        "label": "Go to deep water with the males",
+        "outcome": {
+          "text": "You head to the ice edge. The males take you into their group."
+        }
+      },
+      {
+        "label": "Stay at the river mouth with the mothers",
+        "outcome": {
+          "text": "You stay near the shore. You will rejoin the herd in winter in any case."
+        }
+      }
+    ]
+  },
+  "soc_bl_stl_nursery": {
+    "text": "In summer on the St. Lawrence the beluga herds split: females with calves stay apart, adult males apart, and there are also mixed groups. The shallow stretches in summer are taken by the herd with the young.",
+    "choices": [
+      {
+        "label": "Join the herd with the young",
+        "outcomes": [
+          {
+            "text": "In warm shallow water you nurse your calf with the other mothers."
+          },
+          {
+            "text": "The summer passes peacefully, with no change."
+          }
+        ]
+      },
+      {
+        "label": "Keep to a mixed group",
+        "outcome": {
+          "text": "The mixed group is noisy, but you feed no worse."
+        }
+      }
+    ]
+  },
+  "soc_bl_cook_delta": {
+    "text": "In summer Cook Inlet belugas gather at the shallow Susitna River delta. Newborns are seen there in the second half of summer, and researchers consider it a calving place. The inlet’s population is small and grows slowly.",
+    "choices": [
+      {
+        "label": "Go to the delta to give birth",
+        "outcomes": [
+          {
+            "text": "You give birth in warm shallow water. The newborn keeps at your side."
+          },
+          {
+            "text": "No calf is born, but you remember the delta."
+          }
+        ]
+      },
+      {
+        "label": "Stay in the deeper inlet",
+        "outcome": {
+          "text": "You feed in deeper water. You never learn the delta."
+        }
+      }
+    ]
+  },
+  "soc_bl_old_female": {
+    "text": "You no longer bear calves, but you go on living. Belugas, like killer whales, narwhals and a few other toothed whales, live on after reproduction ends. Young females swim up to listen to you.",
+    "choices": [
+      {
+        "label": "Guide the young to familiar waters",
+        "outcomes": [
+          {
+            "text": "You show the way. The young follow, and the herd returns to the place on time."
+          },
+          {
+            "text": "You forget a turn, and the young look puzzled. The herd finds its way anyway."
+          }
+        ]
+      },
+      {
+        "label": "Rest at the edge of the herd",
+        "outcome": {
+          "text": "You swim at the edge of the herd, and the young do not disturb you."
+        }
+      }
+    ]
+  },
+  "soc_bl_lost_mother": {
+    "text": "The mother with whom you went to the summer grounds is gone. Belugas’ routes are not innate: they pass from the old, and now you must find the way by following others.",
+    "choices": [
+      {
+        "label": "Follow the herd and rely on the others",
+        "outcomes": [
+          {
+            "text": "The herd knows the way, and you go with it. A thin trace of memory draws you forward."
+          },
+          {
+            "text": "You fall behind and miss a turn. The route fades from memory."
+          }
+        ]
+      },
+      {
+        "label": "Look for the way yourself",
+        "outcome": {
+          "text": "You find a familiar river mouth by memory. The herd arrives later."
+        }
+      }
+    ]
+  },
+  "soc_nw_first_fjord": {
+    "text": "In spring the ice opens, and the herd heads from Baffin Bay to the deep fjords. The journey takes weeks, and you keep at your mother’s side. Other herds go to their own fjords and hardly mix with yours.",
+    "choices": [
+      {
+        "label": "Keep close to your mother",
+        "outcome": {
+          "text": "You enter the fjord with the rest. The way is memorised."
+        }
+      },
+      {
+        "label": "Swim with the other calves",
+        "outcome": {
+          "text": "The band of young ones dives noisily along the ice. You memorise the way less well but find friends."
+        }
+      }
+    ]
+  },
+  "soc_nw_pass_fjord": {
+    "text": "Young narwhals follow the herd and do not know where to turn at the ice edge. Narwhals have no leader: the way is handed down by those who have walked it before.",
+    "choices": [
+      {
+        "label": "Swim ahead and stay in view",
+        "outcome": {
+          "text": "The young follow you, and the herd reaches the fjord on time."
+        }
+      },
+      {
+        "label": "Go with everyone",
+        "outcome": {
+          "text": "You go in the general stream. Some learn the way, some do not."
+        }
+      }
+    ]
+  },
+  "soc_nw_summer_home": {
+    "text": "Narwhals return to the same summering ground every year. The Bylot Island population has little or no contact with the other summering populations of Canada and Greenland. A strange herd passes by, and you decide what to do.",
+    "choices": [
+      {
+        "label": "Stay at your own fjord",
+        "outcome": {
+          "text": "You do not follow the strangers. Your home fjord greets you with familiar water."
+        }
+      },
+      {
+        "label": "Approach the strange herd",
+        "outcomes": [
+          {
+            "text": "You listen to the strangers, but the herd does not take you in. You return home."
+          },
+          {
+            "text": "You stray too far from your herd. You get home with difficulty."
+          }
+        ]
+      }
+    ]
+  },
+  "soc_nw_young_males": {
+    "text": "In summer narwhals keep in groups by age. According to older observations from northern Baffin Island, young and maturing males gather apart from females with calves. Large males are often seen in groups of their own.",
+    "choices": [
+      {
+        "label": "Go with your age mates",
+        "outcome": {
+          "text": "You play with your age mates and compare tusks. The group accepts you."
+        }
+      },
+      {
+        "label": "Stay closer to your mother",
+        "outcome": {
+          "text": "You stay with your mother and the herd. The familiar water is calm."
+        }
+      }
+    ]
+  },
+  "soc_nw_nursery_calving": {
+    "text": "Narwhal groups with newborns are more often seen in shallow water near shore than in the deep. Shallow warm bays are safer for the young: killer whales enter them less often.",
+    "choices": [
+      {
+        "label": "Take the calf to the shallow bay",
+        "outcomes": [
+          {
+            "text": "Near the shore you feel at ease. The calf grows."
+          },
+          {
+            "text": "The ice closes early, and the herd has to get out."
+          }
+        ]
+      },
+      {
+        "label": "Stay in deep water",
+        "outcome": {
+          "text": "You feed in deep water and keep the calf near. It is harder for the calf."
+        }
+      }
+    ]
+  },
+  "soc_nw_old_female": {
+    "text": "You no longer bear calves. Narwhals are among the few toothed whales whose females live on after reproduction ends. Young females with calves keep nearby.",
+    "choices": [
+      {
+        "label": "Show the young your path through the ice",
+        "outcomes": [
+          {
+            "text": "You swim slowly. The young remember where leads open in the ice."
+          },
+          {
+            "text": "You forget a turn, and the young take another path. Everyone arrives safely."
+          }
+        ]
+      },
+      {
+        "label": "Rest in calm water",
+        "outcome": {
+          "text": "You doze by a floe while the young are busy."
+        }
+      }
+    ]
+  },
+  "soc_nw_lost_mother": {
+    "text": "The mother with whom you went to the summer fjord is gone. You remember the way only in part: it opens to you as the ice changes shape.",
+    "choices": [
+      {
+        "label": "Follow the herd along the familiar road",
+        "outcomes": [
+          {
+            "text": "The herd knows the way, and you go with it. The road slowly comes back."
+          },
+          {
+            "text": "The way is lost among the floes. You fall behind and forget a turn."
+          }
+        ]
+      },
+      {
+        "label": "Stay with the herd and look for no path of your own",
+        "outcome": {
+          "text": "You hide in the general stream and arrive without trouble."
+        }
+      }
+    ]
+  }
+}

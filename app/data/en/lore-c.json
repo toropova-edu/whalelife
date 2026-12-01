@@ -1,0 +1,42 @@
+{
+  "hump_song_new": {
+    "name": "the new song of the males",
+    "hint": "Humpback songs change, and new versions pass from one group of males to another, sometimes across thousands of kilometres."
+  },
+  "hump_lobtail": {
+    "name": "tail-slaps over a sand lance school",
+    "hint": "The feeding technique was first noticed in 1980 and then spread among humpbacks in the Gulf of Maine."
+  },
+  "hump_mother_route": {
+    "name": "your mother’s route to the winter waters",
+    "hint": "Humpbacks learn migration routes from their mothers and later return along them."
+  },
+  "gray_lagoon": {
+    "name": "the lagoon for calves",
+    "hint": "A warm lagoon where mothers teach calves to cope with strong currents before they head north."
+  },
+  "right_nursery_se": {
+    "name": "the warm waters for calves",
+    "hint": "Shallow warm waters off Georgia and northern Florida where North Atlantic right whale calves are born."
+  },
+  "sright_valdes": {
+    "name": "the bay for calves",
+    "hint": "Quiet bays off the Valdés Peninsula where females come to give birth."
+  },
+  "blue_z_song": {
+    "name": "the “Z” song of Antarctic blue whales",
+    "hint": "A three-part song recognised by its pattern on a spectrogram; it is thought to be sung by males."
+  },
+  "fin_20hz": {
+    "name": "the twenty-hertz pulses",
+    "hint": "A low repeated fin whale call that carries over vast distances."
+  },
+  "bowhead_song": {
+    "name": "the song of this winter",
+    "hint": "Bowhead whales sing complex, varied songs, and every season sounds new."
+  },
+  "boto_flood": {
+    "name": "the flooded forest",
+    "hint": "In flood, botos move into the flooded forest among the trees, where in the dry season there is no water."
+  }
+}

@@ -140,7 +140,16 @@
         ],
         "biome": "kelp_coast"
       }
-    ]
+    ],
+    "pod": {
+      "kind": "matriline",
+      "leader": {
+        "sex": [
+          "female"
+        ],
+        "minAge": 30
+      }
+    }
   },
   {
     "id": "blue_whale",
@@ -279,7 +288,16 @@
         ],
         "biome": "mediterranean"
       }
-    ]
+    ],
+    "pod": {
+      "kind": "unit",
+      "leader": {
+        "sex": [
+          "female"
+        ],
+        "minAge": 25
+      }
+    }
   },
   {
     "id": "bottlenose",
@@ -348,7 +366,11 @@
         ],
         "biome": "mediterranean"
       }
-    ]
+    ],
+    "pod": {
+      "kind": "fission",
+      "leader": null
+    }
   },
   {
     "id": "fin_whale",
@@ -765,7 +787,16 @@
         ],
         "biome": "antarctic"
       }
-    ]
+    ],
+    "pod": {
+      "kind": "matriline",
+      "leader": {
+        "sex": [
+          "female"
+        ],
+        "minAge": 25
+      }
+    }
   },
   {
     "id": "rissos",
@@ -832,7 +863,11 @@
         ],
         "biome": "kelp_coast"
       }
-    ]
+    ],
+    "pod": {
+      "kind": "band",
+      "leader": null
+    }
   },
   {
     "id": "common_dolphin",
@@ -900,7 +935,11 @@
         ],
         "biome": "kelp_coast"
       }
-    ]
+    ],
+    "pod": {
+      "kind": "fission",
+      "leader": null
+    }
   },
   {
     "id": "commersons",
@@ -948,7 +987,11 @@
         ],
         "biome": "antarctic"
       }
-    ]
+    ],
+    "pod": {
+      "kind": "fission",
+      "leader": null
+    }
   },
   {
     "id": "beluga",
@@ -1027,7 +1070,11 @@
         ],
         "biome": "salmon_coast"
       }
-    ]
+    ],
+    "pod": {
+      "kind": "herd",
+      "leader": null
+    }
   },
   {
     "id": "narwhal",
@@ -1086,7 +1133,11 @@
         ],
         "biome": "polar_ice"
       }
-    ]
+    ],
+    "pod": {
+      "kind": "herd",
+      "leader": null
+    }
   },
   {
     "id": "harbour_porpoise",

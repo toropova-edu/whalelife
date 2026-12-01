@@ -1,0 +1,32 @@
+{
+  "orca_clan_calls": {
+    "name": "the shared calls of the clan"
+  },
+  "orca_transient_silence": {
+    "name": "silence before the mammal hunters"
+  },
+  "orca_herring_carousel": {
+    "name": "the herring carousel"
+  },
+  "orca_tuna_strait": {
+    "name": "the tuna run to the Strait"
+  },
+  "sperm_clan_codas": {
+    "name": "the codas of the clan"
+  },
+  "sperm_cold_waters": {
+    "name": "the way of grown males to cold waters"
+  },
+  "pilot_shallow_trap": {
+    "name": "the shallow traps"
+  },
+  "beluga_traditional_route": {
+    "name": "the ancestral route to the summer grounds"
+  },
+  "beluga_calving_delta": {
+    "name": "the shallow delta for calving"
+  },
+  "narwhal_summer_fjord": {
+    "name": "the way to the summer fjords"
+  }
+}

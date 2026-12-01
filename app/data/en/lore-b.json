@@ -1,0 +1,41 @@
+{
+  "bn_signature_whistle": {
+    "name": "your signature whistle"
+  },
+  "bn_mud_ring": {
+    "name": "mud-ring fishing"
+  },
+  "bn_laguna_net": {
+    "name": "fishing with the fishers at Laguna"
+  },
+  "cd_baitball_hunt": {
+    "name": "herding sardines into a ball"
+  },
+  "dd_anchovy_herd": {
+    "name": "herding anchovy together"
+  },
+  "dd_canyon_night": {
+    "name": "the night run to the canyon"
+  },
+  "sp_rest_bay": {
+    "name": "the daytime resting bays"
+  },
+  "sp_night_hunt": {
+    "name": "night hunting on deep prey"
+  },
+  "rd_squid_slope": {
+    "name": "night squid hunting on the slope"
+  },
+  "fk_dispersed_hunt": {
+    "name": "hunting in a spread-out line"
+  },
+  "fk_island_range": {
+    "name": "the route between the islands"
+  },
+  "ht_home_bay": {
+    "name": "your home stretch of shore"
+  },
+  "ir_net_signal": {
+    "name": "the signal for the net fisher"
+  }
+}

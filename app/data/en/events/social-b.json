@@ -1,0 +1,1338 @@
+{
+  "soc_bn_pair_bond": {
+    "text": "The same male keeps showing up beside you. Researchers in Sarasota Bay have followed adult bottlenose males for decades: most live in long-term pairs, and singles are usually in a transitional stage of life.",
+    "choices": [
+      {
+        "label": "Settle the bond: stay together",
+        "outcome": {
+          "text": "You breathe in step and swim shoulder to shoulder. With each season you read each other better."
+        }
+      },
+      {
+        "label": "Stay on your own",
+        "outcome": {
+          "text": "You move between different groups. There is more freedom, but nobody to lean on."
+        }
+      }
+    ]
+  },
+  "soc_bn_ally_rival": {
+    "text": "Another pair of males turns up where you and {friend} range. Male bottlenose dolphins often form alliances and pursue females together, and rival alliances get in each other’s way. Now you must decide whether to hold your ground.",
+    "choices": [
+      {
+        "label": "Stay together and hold your ground",
+        "outcomes": [
+          {
+            "text": "You and {friend} hold shoulder to shoulder. The other pair backs off."
+          },
+          {
+            "text": "The clash is rough: both of you carry tooth scrapes. The bond holds all the same."
+          }
+        ]
+      },
+      {
+        "label": "Move to another part of the bay",
+        "outcome": {
+          "text": "You leave, and {friend} follows. There is no fight, but you will be remembered as the ones who gave way."
+        }
+      }
+    ]
+  },
+  "soc_bn_partner_gone": {
+    "text": "The one you swam beside for so many years is gone. Researchers in Sarasota think a male bottlenose’s life without a partner is usually temporary: those who lose a partner tend to look for a new one.",
+    "choices": [
+      {
+        "label": "Look for a new partner",
+        "outcomes": [
+          {
+            "text": "After a few seasons you find a male who is also alone. You grow used to each other."
+          },
+          {
+            "text": "All the pairs have long been settled. You swim along the edges of other alliances and are kept at a distance."
+          }
+        ]
+      },
+      {
+        "label": "Join the females and the young",
+        "outcome": {
+          "text": "The females tolerate you nearby. You are quieter now, but not entirely alone."
+        }
+      }
+    ]
+  },
+  "soc_bn_mother_whistle": {
+    "text": "Your mother calls you with a whistle you can pick out among a hundred others. Researchers in Sarasota recorded the signature whistles of mothers with and without calves: near a calf, mothers change the whistle, with a higher peak frequency and a wider range. It resembles how people talk to infants.",
+    "choices": [
+      {
+        "label": "Whistle back to her",
+        "outcome": {
+          "text": "Your first whistle comes out ragged, but your mother answers. In a few months you will have one of your own."
+        }
+      },
+      {
+        "label": "Listen to the other voices",
+        "outcome": {
+          "text": "Dozens of dolphins whistle around you. You learn to tell them apart and do not get lost."
+        }
+      }
+    ]
+  },
+  "soc_bn_mother_call_echo": {
+    "text": "You still whistle your own whistle: you made it as a calf, and it remains your name. But now she no longer answers. Swimming where you once swam together, you feel the urge to call out from habit.",
+    "choices": [
+      {
+        "label": "Call and wait",
+        "outcome": {
+          "text": "There is no answer, but an acquaintance replies. You swim over."
+        }
+      },
+      {
+        "label": "Leave in silence",
+        "outcomes": [
+          {
+            "text": "You swim on. Silence makes it easier not to think, and easier to weaken."
+          },
+          {
+            "text": "Grief and empty water take too much out of you. You stop feeding.",
+            "die": "Did not recover from the loss of their mother"
+          }
+        ]
+      }
+    ]
+  },
+  "soc_bn_mud_ring": {
+    "text": "In the shallows a dolphin swings quickly in a circle and strikes the mud with its tail: a murky wall rises around the fish. They leap above the surface, and the dolphins snap them up. Researchers have seen this in the Florida Keys and later along the Gulf coast; usually one dolphin raises the mud while the others wait nearby.",
+    "choices": [
+      {
+        "label": "Watch closely and copy it",
+        "outcomes": [
+          {
+            "text": "The first circles are clumsy, but soon it works: the mud rises in a wall and the fish leap."
+          },
+          {
+            "text": "The mud settles before you close the circle. No fish this time, but you remember the mistake."
+          }
+        ]
+      },
+      {
+        "label": "Keep feeding the usual way",
+        "outcome": {
+          "text": "You catch fish as ever. Reliable, but you learn nothing new."
+        }
+      }
+    ]
+  },
+  "soc_bn_mud_pass": {
+    "text": "A young bottlenose in the shallows tries to repeat your circle, but her mud drifts sideways. It is worth showing how to hold the tail and swimming beside them.",
+    "choices": [
+      {
+        "label": "Show without hurry",
+        "outcome": {
+          "text": "You swim alongside until the circles work. The youngster remembers the technique."
+        }
+      },
+      {
+        "label": "Go feed",
+        "outcome": {
+          "text": "The youngster is left alone. You are full, but the technique stays with you alone."
+        }
+      }
+    ]
+  },
+  "soc_bn_laguna_call": {
+    "text": "Fishers stand at the shore with their nets, waiting. The Laguna dolphins have long fished with them: some drive mullet toward the shore and signal to the fishers, while others stay apart and feed alone. Researchers noticed that the closest ties are between dolphins that fish in the same way.",
+    "choices": [
+      {
+        "label": "Join those who work with the fishers",
+        "outcomes": [
+          {
+            "text": "You drive fish alongside the others and dive on cue. The fishers grow used to you, and you to them."
+          },
+          {
+            "text": "You cannot catch the rhythm: you arrive at the wrong moment. The group does not object, but does not take you seriously."
+          }
+        ]
+      },
+      {
+        "label": "Feed apart, like the others",
+        "outcome": {
+          "text": "You catch fish by yourself. Those you know in this part of the lagoon keep to the same ways."
+        }
+      }
+    ]
+  },
+  "soc_bn_laguna_fisher_gone": {
+    "text": "There are fewer boats at the shore. Researchers note that the custom of fishing alongside dolphins at Laguna is weakening as younger fishers turn to other work. You come to your usual place, but nobody is waiting.",
+    "choices": [
+      {
+        "label": "Wait and call",
+        "outcomes": [
+          {
+            "text": "After some hours a fisher does come out. You work as before."
+          },
+          {
+            "text": "No one comes. The fish drift away and you are left hungry."
+          }
+        ]
+      },
+      {
+        "label": "Feed without the people",
+        "outcome": {
+          "text": "You catch fish in open water. It is harder, but you no longer depend on boats."
+        }
+      }
+    ]
+  },
+  "soc_bn_scotland_calf": {
+    "text": "Large males approach the group. Researchers have found signs of attacks on calves and on harbour porpoises among Scottish bottlenose dolphins, and think they may be linked to infanticide. Your calf is close, and other mothers with calves are near.",
+    "choices": [
+      {
+        "label": "Stay close with the other mothers",
+        "outcomes": [
+          {
+            "text": "The mothers close ranks around the calves. The males lose interest and leave."
+          },
+          {
+            "text": "A male breaks through to the calves. You drive him off but take a blow."
+          }
+        ]
+      },
+      {
+        "label": "Lead your calf away",
+        "outcome": {
+          "text": "You slip into a quiet cove. Your calf is safe, but the other mothers are left alone."
+        }
+      }
+    ]
+  },
+  "soc_bn_elder_whistle": {
+    "text": "A young dolphin whistles nearby and cannot find the group: many unfamiliar whistles fill the water. For bottlenose dolphins a whistle works like a name, and you know nearly everyone.",
+    "choices": [
+      {
+        "label": "Answer and lead the young one to the group",
+        "outcome": {
+          "text": "You answer and the young dolphin swims up. You return to the group together."
+        }
+      },
+      {
+        "label": "Let it search alone",
+        "outcome": {
+          "text": "You swim on. The young dolphin finds its own later, and you never learn how."
+        }
+      }
+    ]
+  },
+  "soc_cd_fusion_join": {
+    "text": "The school gathers into a huge mass, then splits into small groups. Common dolphins constantly reshuffle: off Portugal, researchers found that group size depends most on whether mothers with calves are present.",
+    "choices": [
+      {
+        "label": "Join the big group",
+        "outcome": {
+          "text": "In a crowd it is easier to spot a predator and find a school. Nobody knows you by name, but nobody sends you away."
+        }
+      },
+      {
+        "label": "Stay with a small familiar group",
+        "outcome": {
+          "text": "Among the familiar you feel more certain. One of them you meet more and more often."
+        }
+      }
+    ]
+  },
+  "soc_cd_nursery_party": {
+    "text": "Mothers with calves gather, and groups around them form and break up more often. Off Portugal such waters are treated as a nursery: calves are seen there most often. You can join them or stay with a feeding group.",
+    "choices": [
+      {
+        "label": "Join the mothers with calves",
+        "outcome": {
+          "text": "Many mothers are nearby and the calves play together. You take turns when someone leaves to feed."
+        }
+      },
+      {
+        "label": "Follow the feeding group",
+        "outcome": {
+          "text": "There is more fish, but without the mothers the group is smaller and quieter. You are fed, though a little apart."
+        }
+      }
+    ]
+  },
+  "soc_cd_baitball_learn": {
+    "text": "Gannets circle over a school of sardines while below, adults herd the fish into a tight ball and take turns passing through it. You are at the edge: either you step in, or you watch.",
+    "choices": [
+      {
+        "label": "Take a place in the circle",
+        "outcomes": [
+          {
+            "text": "You hold the edge of the ball while the others take fish, then swap. The ball does not break."
+          },
+          {
+            "text": "You break the formation and the fish scatter. The others are displeased, but the ball soon forms again."
+          }
+        ]
+      },
+      {
+        "label": "Watch from the side",
+        "outcome": {
+          "text": "You note how it works but never get near the food. Your stomach stays empty."
+        }
+      }
+    ]
+  },
+  "soc_cd_baitball_pass": {
+    "text": "Young dolphins charge into the school one by one and scatter the fish. You know how to hold the ball and can demonstrate while keeping to the side.",
+    "choices": [
+      {
+        "label": "Show how to hold the ball",
+        "outcome": {
+          "text": "You lead the circle and the young repeat it. The ball holds longer than usual."
+        }
+      },
+      {
+        "label": "Feed yourself",
+        "outcome": {
+          "text": "You eat your fill. The young carry on scattering the fish."
+        }
+      }
+    ]
+  },
+  "soc_cd_male_kin": {
+    "text": "You notice several males keeping together. Data on common dolphins from Australia suggest kinship matters in the make-up of male groups, so you may share more with them than it seems.",
+    "choices": [
+      {
+        "label": "Join them",
+        "outcome": {
+          "text": "They accept you without fuss. You travel with them in one group for several seasons."
+        }
+      },
+      {
+        "label": "Travel with different groups",
+        "outcome": {
+          "text": "You meet many dolphins without growing close to any."
+        }
+      }
+    ]
+  },
+  "soc_cd_female_move": {
+    "text": "The group you grew up in is thinning. Geneticists found that female common dolphins are more likely to move between schools than males, though among mammals the reverse is usual. A neighbouring big group draws you.",
+    "choices": [
+      {
+        "label": "Move to the new group",
+        "outcomes": [
+          {
+            "text": "They greet you grudgingly, but in a few weeks you are in the common formation."
+          },
+          {
+            "text": "The new group takes you in at once, and you soon make acquaintances."
+          }
+        ]
+      },
+      {
+        "label": "Stay with your own",
+        "outcome": {
+          "text": "You stay. There are few around you, but they are your own."
+        }
+      }
+    ]
+  },
+  "soc_cd_friend_echo": {
+    "text": "In a huge school it is easy to get lost, but you notice the gap where {friend} always swam. There are hundreds of dolphins around, and none of them fills that place.",
+    "choices": [
+      {
+        "label": "Look for other acquaintances in the school",
+        "outcome": {
+          "text": "You find a few you once crossed paths with. It is easier to travel with them."
+        }
+      },
+      {
+        "label": "Travel on the margin",
+        "outcome": {
+          "text": "You travel at the edge where it is quieter. The school does not shelter you from a predator there."
+        }
+      }
+    ]
+  },
+  "soc_dd_merge_day": {
+    "text": "By day in the bay dolphins travel in small groups looking for schooling fish, then suddenly merge into a big one. Researchers in Patagonia think big groups help to spot predators in time and to find mates.",
+    "choices": [
+      {
+        "label": "Merge with the big group",
+        "outcome": {
+          "text": "In the noise and crowd you are noticed by a predator, a killer whale or a sea lion. But you also notice the others in time."
+        }
+      },
+      {
+        "label": "Stay in the small group",
+        "outcome": {
+          "text": "A small group finds fish more easily. Familiar ones stay near, and you come to know them better."
+        }
+      }
+    ]
+  },
+  "soc_dd_anchovy_team": {
+    "text": "Anchovy fill the bay. Several groups converge, circle the school and press it into a tight ball near the surface. Researchers in Patagonia note that such joint hunts are now seen less often than before.",
+    "choices": [
+      {
+        "label": "Take a place in the circle",
+        "outcomes": [
+          {
+            "text": "The circle closes, the fish are in a ball. You feed in turn with everyone."
+          },
+          {
+            "text": "The ball falls apart too soon: someone went in alone. The fish escape."
+          }
+        ]
+      },
+      {
+        "label": "Pick fish at the edge",
+        "outcome": {
+          "text": "A few stray fish are left at the edge. It is not a feast, but you are in nobody’s way."
+        }
+      }
+    ]
+  },
+  "soc_dd_anchovy_teach": {
+    "text": "Young dolphins rush the school and it dives. You remember how fish are brought into a ball: let the others take their places and do not rush in first.",
+    "choices": [
+      {
+        "label": "Hold the young back and show the order",
+        "outcome": {
+          "text": "The circle comes out even and the ball holds. The young see how it is done."
+        }
+      },
+      {
+        "label": "Stay out of it",
+        "outcome": {
+          "text": "The young scatter the fish and go hungry. You go off to feed."
+        }
+      }
+    ]
+  },
+  "soc_dd_mating_group": {
+    "text": "In spring males gather around one female. Researchers at Kaikoura saw such groups: most often five dolphins, sometimes two, sometimes up to fifteen. The males compete not through alliances but through speed and persistence.",
+    "choices": [
+      {
+        "label": "Join the chase",
+        "outcome": {
+          "text": "You race alongside the others. Strength drains fast, but you are noticed."
+        }
+      },
+      {
+        "label": "Leave to feed",
+        "outcome": {
+          "text": "You feed while the others chase. Their group later breaks up, and you are still fresh."
+        }
+      }
+    ]
+  },
+  "soc_dd_female_chased": {
+    "text": "A group of males closes in on you, and it keeps growing. At Kaikoura mating groups number several dolphins, and the female in the middle quickly tires. Nursery groups of mothers and calves are nearby; by some observations they often consist of dolphins with a shared maternal ancestry.",
+    "choices": [
+      {
+        "label": "Move to the group of mothers",
+        "outcomes": [
+          {
+            "text": "The females close ranks and the males fall behind. You stay with them for several weeks."
+          },
+          {
+            "text": "They do not let you in: the group has its own worries. You must break away alone."
+          }
+        ]
+      },
+      {
+        "label": "Dive away to deeper water",
+        "outcome": {
+          "text": "In deeper water you shake off the pursuers quickly. You travel alone and tire."
+        }
+      }
+    ]
+  },
+  "soc_dd_canyon_learn": {
+    "text": "Toward evening the group leaves the shore for the canyon, and you still do not know where or why. By day dolphins rest near the shore and by night feed over the canyon, where prey rises.",
+    "choices": [
+      {
+        "label": "Follow the group",
+        "outcome": {
+          "text": "At night over the canyon you feed with everyone. You memorise the way."
+        }
+      },
+      {
+        "label": "Stay near the shore",
+        "outcome": {
+          "text": "You rest alone. In the morning the group returns fed, and you are not."
+        }
+      }
+    ]
+  },
+  "soc_dd_loose_ties": {
+    "text": "The group around you keeps changing: some leave, others arrive. Researchers consider dusky dolphins sociable but more loosely bonded than many other dolphins. You can call your acquaintances or leave it as it is.",
+    "choices": [
+      {
+        "label": "Call your acquaintances",
+        "outcome": {
+          "text": "Several dolphins answer and stay close."
+        }
+      },
+      {
+        "label": "Let things go as they go",
+        "outcome": {
+          "text": "The group changes of its own accord. You are at ease, but no one stays long."
+        }
+      }
+    ]
+  },
+  "soc_dd_mother_echo": {
+    "text": "In the big, fast, noisy group your mother always swam beside you. Now you often catch yourself looking to see if she is somewhere off to the side. The group is not so close that anyone notices your longing.",
+    "choices": [
+      {
+        "label": "Look for company in the group",
+        "outcome": {
+          "text": "You notice a young female also travelling alone and fall in beside her."
+        }
+      },
+      {
+        "label": "Throw yourself into hunting and leaping",
+        "outcome": {
+          "text": "Hunting and acrobatics distract you. You gain strength and experience, but no new companions."
+        }
+      }
+    ]
+  },
+  "soc_sp_return_bay": {
+    "text": "The night was spent in open ocean, and at dawn the group turns toward shore. By day spinner dolphins rest in shallow sheltered bays: they swim slowly in a single body, close together but not touching. You must decide whether to go with everyone.",
+    "choices": [
+      {
+        "label": "Go to the bay with the group",
+        "outcome": {
+          "text": "You swim in the common formation and the tiredness lifts. You memorise the bay."
+        }
+      },
+      {
+        "label": "Stay in open water",
+        "outcome": {
+          "text": "Without rest you tire. By evening the group returns refreshed, and you do not."
+        }
+      }
+    ]
+  },
+  "soc_sp_night_band": {
+    "text": "In the evening dolphins gather into a big school: prey rises from the depths. At night spinner dolphins hunt in groups of hundreds, and by day split into smaller ones. You can go with the big school or with a small group of acquaintances.",
+    "choices": [
+      {
+        "label": "Go with the big school",
+        "outcome": {
+          "text": "Prey rises, and you feed alongside hundreds of others. Experience grows."
+        }
+      },
+      {
+        "label": "Go with a small circle of acquaintances",
+        "outcome": {
+          "text": "You hunt in a smaller group. There is less fish, but you know your own better."
+        }
+      }
+    ]
+  },
+  "soc_sp_boats_bay": {
+    "text": "Boats and swimmers enter the bay where the group rests, one after another. Researchers think such disturbance takes time and energy from daytime rest after a hard night’s hunt. Some dolphins leave, others stay.",
+    "choices": [
+      {
+        "label": "Lead the group to another bay",
+        "outcomes": [
+          {
+            "text": "Several dolphins follow you. The new bay is quieter."
+          },
+          {
+            "text": "No one follows. You leave alone and rest badly."
+          }
+        ]
+      },
+      {
+        "label": "Stay with everyone in the bay",
+        "outcome": {
+          "text": "You do not get real rest. By night your strength is nearly gone."
+        }
+      }
+    ]
+  },
+  "soc_sp_nursery_bay": {
+    "text": "A coastal bay is not only a resting place but a place where dolphins tend their young and hide from predators. Calves sleep tucked against their mothers and by night follow the school out to sea. Other mothers are near you.",
+    "choices": [
+      {
+        "label": "Stay in the bay with the mothers",
+        "outcome": {
+          "text": "You doze together with the calves close. By evening everyone leaves for the ocean."
+        }
+      },
+      {
+        "label": "Leave early to feed",
+        "outcome": {
+          "text": "You feed early, but the other mothers watch you go."
+        }
+      }
+    ]
+  },
+  "soc_sp_pass_bay": {
+    "text": "The young do not see why the bay matters: they dive too early or lose their course. You could take them through the day by the rhythm of the group.",
+    "choices": [
+      {
+        "label": "Guide the young through the day",
+        "outcome": {
+          "text": "By evening the young understand the order. The group leaves for the ocean more evenly."
+        }
+      },
+      {
+        "label": "Let them find it themselves",
+        "outcome": {
+          "text": "You rest. The young flounder but find the way by evening."
+        }
+      }
+    ]
+  },
+  "soc_sp_friend_echo": {
+    "text": "At night you hunt in a school of hundreds, and when it splits into smaller groups at dawn you realise {friend} does not answer. Without a familiar voice you feel smaller in the school.",
+    "choices": [
+      {
+        "label": "Look for company in the bay",
+        "outcome": {
+          "text": "Among those resting you find ones you have met before and settle beside them."
+        }
+      },
+      {
+        "label": "Keep to the side",
+        "outcome": {
+          "text": "You rest a little apart. It is calmer but no warmer."
+        }
+      }
+    ]
+  },
+  "soc_sp_outcast_boat": {
+    "text": "You swim up to boats too often while the others turn away. The group rests together, but dolphins come to you reluctantly and the formation opens around you.",
+    "choices": [
+      {
+        "label": "Stop seeking out the boats",
+        "outcome": {
+          "text": "You turn away with everyone. The formation closes, though not at once."
+        }
+      },
+      {
+        "label": "Go your own way",
+        "outcome": {
+          "text": "The group does not drive you away, but does not wait for you either. You find yourself more and more at the edge."
+        }
+      }
+    ]
+  },
+  "soc_sp_mother_echo": {
+    "text": "In the bay you habitually look for your mother where she used to rest. There are many dolphins in the school, but that place is empty. At night in the open ocean it hardly shows; by day it does.",
+    "choices": [
+      {
+        "label": "Take her place among the familiar",
+        "outcome": {
+          "text": "Familiar dolphins swim up and you rest in a tight formation."
+        }
+      },
+      {
+        "label": "Rest apart",
+        "outcome": {
+          "text": "It is quiet to the side, but you doze worse."
+        }
+      }
+    ]
+  },
+  "soc_rd_male_cluster": {
+    "text": "Several pale males criss-crossed with scars swim nearby. Researchers who followed Risso’s dolphins off the Azores found adult males keep to stable groups, and some have regular partners for synchronised swimming.",
+    "choices": [
+      {
+        "label": "Fall in with them",
+        "outcomes": [
+          {
+            "text": "They tolerate you nearby, then accept you. You start swimming in step with one of them."
+          },
+          {
+            "text": "They are not glad of you: a pair of males pushes you off and fresh scars appear on your flank."
+          }
+        ]
+      },
+      {
+        "label": "Go on alone",
+        "outcome": {
+          "text": "You carry on without joining anyone. The group knows you, though not well."
+        }
+      }
+    ]
+  },
+  "soc_rd_female_unit": {
+    "text": "Females with calves keep together while rearing their young. Researchers off the Azores wrote that Risso’s females form stable units during calving and nursing.",
+    "choices": [
+      {
+        "label": "Stay with the mothers",
+        "outcome": {
+          "text": "The mothers take turns watching the calves. You earn trust."
+        }
+      },
+      {
+        "label": "Go feed alone",
+        "outcome": {
+          "text": "You feed without haste. The mothers stay, and some distance grows between you."
+        }
+      }
+    ]
+  },
+  "soc_rd_scars_rep": {
+    "text": "Your body is covered with white lines: old and new tooth scars. They remain for life and dolphins recognise each other by them. Another dolphin swims close and shoves you, testing who is senior here.",
+    "choices": [
+      {
+        "label": "Shove back",
+        "outcomes": [
+          {
+            "text": "You answer and it is over quickly. A new scar remains, and respect grows."
+          },
+          {
+            "text": "The rival is stronger. You back off, and the scars multiply."
+          }
+        ]
+      },
+      {
+        "label": "Give way",
+        "outcome": {
+          "text": "You give way. It is calm, but a reputation for yielding sticks."
+        }
+      }
+    ]
+  },
+  "soc_rd_squid_learn": {
+    "text": "At night squid rise over the shelf slope and adult Risso’s dolphins head there. Squid are the mainstay of their diet and the group long ago learned where they gather.",
+    "choices": [
+      {
+        "label": "Follow the group to the slope",
+        "outcome": {
+          "text": "Over the slope you catch a squid. You memorise the way to this place."
+        }
+      },
+      {
+        "label": "Search by yourself",
+        "outcome": {
+          "text": "You roam open water and find little. You gain experience, but lose strength."
+        }
+      }
+    ]
+  },
+  "soc_rd_friend_echo": {
+    "text": "Among the scars on your flank are some from play with {friend}. Now there is no one to play with: the young know nothing of your habits.",
+    "choices": [
+      {
+        "label": "Play with the young",
+        "outcome": {
+          "text": "The young are glad: they shove and you answer patiently. They grow used to you."
+        }
+      },
+      {
+        "label": "Keep apart",
+        "outcome": {
+          "text": "You swim at the edge. It is calm, and empty."
+        }
+      }
+    ]
+  },
+  "soc_cm_party_shift": {
+    "text": "In Bahía Engaño on the coast of Patagonia, researchers photographed dozens of Commerson’s dolphins and saw that group membership keeps changing. You are sometimes in a pair, sometimes in a party of five or six, sometimes in a big gathering.",
+    "choices": [
+      {
+        "label": "Stick with familiar ones",
+        "outcome": {
+          "text": "The group shifts, but you always end up beside the same dolphin."
+        }
+      },
+      {
+        "label": "Go where the most dolphins are",
+        "outcome": {
+          "text": "The gathering is noisy and lively. You learn much but do not grow close to anyone."
+        }
+      }
+    ]
+  },
+  "soc_cm_calf_close": {
+    "text": "Your calf stays close, almost touching your flank, and copies your turns. In Commerson’s dolphins the calf swims at the mother’s side in the first months, and nursing lasts about nine months. Someone calls you to feed, but your calf is not ready to follow.",
+    "choices": [
+      {
+        "label": "Stay with the calf",
+        "outcome": {
+          "text": "You swim beside it and the calf copies every move. It grows fast."
+        }
+      },
+      {
+        "label": "Go feed with the calf in tow",
+        "outcomes": [
+          {
+            "text": "The calf barely keeps up but manages. Fish go to both of you."
+          },
+          {
+            "text": "The calf falls behind and you must go back. No feeding came of it."
+          }
+        ]
+      }
+    ]
+  },
+  "soc_cm_big_gathering": {
+    "text": "Commerson’s dolphins usually travel in groups of two to ten, but sometimes gather in big aggregations; reviews mention groups of up to a hundred. You are in the middle of the commotion. You can make acquaintances here, or stay nearer the shore.",
+    "choices": [
+      {
+        "label": "Stay in the gathering",
+        "outcome": {
+          "text": "You are noticed. In the commotion you find an acquaintance and stay close."
+        }
+      },
+      {
+        "label": "Stay closer to shore",
+        "outcome": {
+          "text": "You feed in the surf and bother no one."
+        }
+      }
+    ]
+  },
+  "soc_cm_mother_echo": {
+    "text": "In the shallows by the rocks you catch yourself swimming as you swam beside your mother: close to her side, a little ahead. No one is there, and your turns come out too wide.",
+    "choices": [
+      {
+        "label": "Look for others in the surf",
+        "outcome": {
+          "text": "You find a few dolphins and join their play."
+        }
+      },
+      {
+        "label": "Stay by the rocks",
+        "outcomes": [
+          {
+            "text": "You feed alone as best you can. It comes hard."
+          },
+          {
+            "text": "Alone you cannot catch enough. Your strength drains away.",
+            "die": "Did not survive without their mother"
+          }
+        ]
+      }
+    ]
+  },
+  "soc_cm_friend_echo": {
+    "text": "By the rocks where you always met {friend}, it is empty today. Groups still gather and part, but no one takes that place.",
+    "choices": [
+      {
+        "label": "Look for new acquaintances",
+        "outcome": {
+          "text": "A few days later you meet a new dolphin and swim beside it."
+        }
+      },
+      {
+        "label": "Wait by the rocks",
+        "outcome": {
+          "text": "You wait. No one comes and you grow used to the silence."
+        }
+      }
+    ]
+  },
+  "soc_fk_share_elder": {
+    "text": "You break the surface with a big fish in your teeth, and the others gather at once. False killer whales often share prey, and the best portions usually go to the oldest. An old whale swims up and waits.",
+    "choices": [
+      {
+        "label": "Give the best piece to the old one",
+        "outcome": {
+          "text": "The elder takes the piece, the others get theirs too. You are remembered."
+        }
+      },
+      {
+        "label": "Eat it yourself",
+        "outcome": {
+          "text": "You eat your fill. The group watches and notes how you acted."
+        }
+      }
+    ]
+  },
+  "soc_fk_spread_hunt": {
+    "text": "The group hunts in a long stretched line: some ahead, some behind, and no one sees them all at once. False killer whales feed in spread-out subgroups and converge when someone has caught prey. You are not yet in the line.",
+    "choices": [
+      {
+        "label": "Take a place in the line and wait for the signal",
+        "outcome": {
+          "text": "You swim in the line and hear someone call. The whole group converges and each gets fish."
+        }
+      },
+      {
+        "label": "Hunt alone",
+        "outcome": {
+          "text": "You catch a big fish, but with no group to share it with. You lose time."
+        }
+      }
+    ]
+  },
+  "soc_fk_old_female_teach": {
+    "text": "You no longer bear calves, but you live in a group where the young need knowledge. By one hypothesis, older female false killer whales help the group share prey, defend it and teach the young. You can do it now.",
+    "choices": [
+      {
+        "label": "Lead the young on a hunt",
+        "outcome": {
+          "text": "The young follow you in the line and catch fish. The group sees you differently."
+        }
+      },
+      {
+        "label": "Save your strength",
+        "outcome": {
+          "text": "You swim in the middle of the group. The young cope as best they can."
+        }
+      }
+    ]
+  },
+  "soc_fk_hawaii_range": {
+    "text": "A small closed group of about 140 false killer whales lives around the main Hawaiian Islands, and researchers divide it into four social clusters. The group moves far between islands. You can go with them or stay near the nearest shore.",
+    "choices": [
+      {
+        "label": "Travel with the group between the islands",
+        "outcome": {
+          "text": "You cross channels, noticing where the others hunt. The route sticks in memory."
+        }
+      },
+      {
+        "label": "Stay near the nearest shore",
+        "outcome": {
+          "text": "You stay near the island and feed. The group leaves without you."
+        }
+      }
+    ]
+  },
+  "soc_fk_mother_echo": {
+    "text": "False killer whale family ties are strong: many remain in one group for years. But your mother is no longer in this group, and you feel as if what she left is no less than what she was.",
+    "choices": [
+      {
+        "label": "Stay with the group",
+        "outcome": {
+          "text": "The group takes you in as it took her. You share fish with those you have known since your youth."
+        }
+      },
+      {
+        "label": "Move farther from the group",
+        "outcome": {
+          "text": "You drift to the edge of the group. Alone you tire fast and try to return."
+        }
+      }
+    ]
+  },
+  "soc_fk_elder_gone": {
+    "text": "Your grandmother was the oldest in your group and always got the best piece. There is now no one to give the best pieces to, and you notice the group waiting to see who will take her place at the catch.",
+    "choices": [
+      {
+        "label": "Give the best piece to the next oldest",
+        "outcome": {
+          "text": "The custom holds. The group calmly accepts your choice."
+        }
+      },
+      {
+        "label": "Eat as an equal with everyone",
+        "outcome": {
+          "text": "The pieces are divided equally. It is calm, but order is slightly disturbed."
+        }
+      }
+    ]
+  },
+  "soc_ht_calf_close": {
+    "text": "In the first weeks your calf is practically glued to your flank. A Hector’s dolphin mother and calf stay together for one to two years. A group is passing and you could join, but your calf is still weak.",
+    "choices": [
+      {
+        "label": "Stay with the calf in the shallows",
+        "outcome": {
+          "text": "You feed near the shore with the calf beside you. You hardly part."
+        }
+      },
+      {
+        "label": "Join the group",
+        "outcomes": [
+          {
+            "text": "The calf struggles to keep up in the group, but you have found acquaintances."
+          },
+          {
+            "text": "The calf lags behind and you must go back for it."
+          }
+        ]
+      }
+    ]
+  },
+  "soc_ht_home_stretch": {
+    "text": "You come to know one stretch of shore, several tens of kilometres long, better and better. Researchers at Banks Peninsula saw that Hector’s dolphins return to their stretch summer after summer and rarely leave it.",
+    "choices": [
+      {
+        "label": "Learn every bay on the stretch",
+        "outcome": {
+          "text": "You learn where it is shallow, where the current runs, where the fish are best. The stretch becomes yours."
+        }
+      },
+      {
+        "label": "Go to the next bay to look",
+        "outcome": {
+          "text": "You come back with new acquaintances and a taste for farther runs."
+        }
+      }
+    ]
+  },
+  "soc_ht_pass_stretch": {
+    "text": "Your calf has grown but does not yet know the shore. You can lead it through the familiar bays so it learns where to go, or let it roam alone.",
+    "choices": [
+      {
+        "label": "Lead it through every bay",
+        "outcome": {
+          "text": "You show every bay. The calf memorises the stretch, the same stretch you know."
+        }
+      },
+      {
+        "label": "Let it go",
+        "outcome": {
+          "text": "The calf wanders alone and nearly gets lost. It will learn alone, but later."
+        }
+      }
+    ]
+  },
+  "soc_ht_weak_ties": {
+    "text": "Hector’s dolphin groups are small and loose: two to eight animals in a party that soon breaks up. Most encounters are chance ones, and acquaintances meet less often than one would like. Today a dolphin you have already seen is in your party.",
+    "choices": [
+      {
+        "label": "Stay beside it",
+        "outcome": {
+          "text": "You stay together longer than usual. You come to know each other’s voices."
+        }
+      },
+      {
+        "label": "Go your own way",
+        "outcome": {
+          "text": "You part ways. Soon there are other dolphins in the bay, but not ones you know."
+        }
+      }
+    ]
+  },
+  "soc_ht_mother_echo": {
+    "text": "You have come back to the bay where you grew up. The small parties are the same, but your mother is not among them. The shore stretch has not changed, and that gives little comfort.",
+    "choices": [
+      {
+        "label": "Stay on your home stretch",
+        "outcome": {
+          "text": "The familiar bay holds you. You feed where you once fed together."
+        }
+      },
+      {
+        "label": "Look for new company",
+        "outcome": {
+          "text": "In the next bay you meet a dolphin and swim beside it."
+        }
+      }
+    ]
+  },
+  "soc_ht_nursery_part": {
+    "text": "Females with calves in Akaroa tend to use parts of the harbour different from other groups. They seem to have their own areas, apart from the rest. It is quiet and safe, but there are few acquaintances here.",
+    "choices": [
+      {
+        "label": "Stay in the quiet part of the harbour",
+        "outcome": {
+          "text": "You and your calf feed in peace. No new acquaintances come."
+        }
+      },
+      {
+        "label": "Go back to the shared parties",
+        "outcome": {
+          "text": "The shared parties are noisy but full of new faces."
+        }
+      }
+    ]
+  },
+  "soc_ir_small_group": {
+    "text": "In the river Irrawaddy dolphins keep to groups of three to six, and sometimes mix with their neighbours. In the muddy water you hear more than you see, and you know the others by their sounds. Today an unfamiliar group is near.",
+    "choices": [
+      {
+        "label": "Approach the other group",
+        "outcomes": [
+          {
+            "text": "They greet you calmly. You travel together for a few days and part as friends."
+          },
+          {
+            "text": "The group keeps tightly closed and does not accept you. You go back to your own."
+          }
+        ]
+      },
+      {
+        "label": "Keep to your own group",
+        "outcome": {
+          "text": "You stay with your own. In muddy water that is the surest way."
+        }
+      }
+    ]
+  },
+  "soc_ir_net_signal": {
+    "text": "A fisher stands in a boat with a round net and knocks on the side. Here dolphins have long fished with people: they drive a school to the boat and signal the fisher with a tail slap when to cast. A more experienced dolphin is already waiting.",
+    "choices": [
+      {
+        "label": "Work beside the experienced dolphin",
+        "outcomes": [
+          {
+            "text": "You drive the fish together, then slap the tail. The fisher casts the net, and you get fish too."
+          },
+          {
+            "text": "You slap the tail at the wrong moment and the net comes up empty. The fisher returns anyway tomorrow."
+          }
+        ]
+      },
+      {
+        "label": "Hunt on your own",
+        "outcome": {
+          "text": "You catch fish away from the boats. It is calmer, but there is less to eat."
+        }
+      }
+    ]
+  },
+  "soc_ir_pass_signal": {
+    "text": "A young dolphin at the boat slaps its tail too early: the fisher casts but the fish have not yet gathered. You can show how to wait.",
+    "choices": [
+      {
+        "label": "Show when to slap the tail",
+        "outcome": {
+          "text": "You stay close and slap the tail only when the fish have gathered. The young dolphin copies you."
+        }
+      },
+      {
+        "label": "Leave the young one alone",
+        "outcome": {
+          "text": "The young dolphin struggles until it learns alone. You have no time."
+        }
+      }
+    ]
+  },
+  "soc_ir_fisher_echo": {
+    "text": "You come to the boat at the usual hour, but the river is full of lights and wires underwater: electric fishers take everything and there is hardly any fish. It is one of the river’s threats, and the fisher you worked with is nowhere to be seen.",
+    "choices": [
+      {
+        "label": "Wait at the usual place",
+        "outcomes": [
+          {
+            "text": "The fisher does come after all. You work as before."
+          },
+          {
+            "text": "No one comes. You go a day without food."
+          }
+        ]
+      },
+      {
+        "label": "Move upriver",
+        "outcome": {
+          "text": "Upriver the water is cleaner and quieter. You look for a new fishing place."
+        }
+      }
+    ]
+  },
+  "soc_ir_calf_voice": {
+    "text": "Your calf stays near, and you cannot see it in the muddy water: you only hear its voice. You teach it to answer your call and stay within earshot.",
+    "choices": [
+      {
+        "label": "Call often and briefly",
+        "outcome": {
+          "text": "The calf quickly learns to answer and does not get lost."
+        }
+      },
+      {
+        "label": "Swim silently with the calf at your side",
+        "outcome": {
+          "text": "You keep your calf close, but you must constantly correct your course. You both tire."
+        }
+      }
+    ]
+  },
+  "soc_ir_mother_echo": {
+    "text": "In the muddy water you always found your mother by her voice. Now you give her call, but only the echo from the bank answers. The river stays as murky as before.",
+    "choices": [
+      {
+        "label": "Go upriver to others",
+        "outcome": {
+          "text": "You find a small group and stay near."
+        }
+      },
+      {
+        "label": "Stay in the pool where you grew up",
+        "outcome": {
+          "text": "You stay in familiar water. It is peace, and emptiness."
+        }
+      }
+    ]
+  },
+  "soc_rd_age_classes": {
+    "text": "Risso’s dolphins sort themselves in the group by age and sex: adult males with males, females with females. You are no longer a calf, and it is time to decide whom to follow.",
+    "choices": [
+      {
+        "label": "Stay with your peers",
+        "outcome": {
+          "text": "The young are noisy and play. Here you are accepted without a test."
+        }
+      },
+      {
+        "label": "Follow adults of your own sex",
+        "outcomes": [
+          {
+            "text": "The adults tolerate you nearby. You watch their methods and their hunting."
+          },
+          {
+            "text": "The adults drive you off, and you return to the young."
+          }
+        ]
+      }
+    ]
+  },
+  "soc_rd_sync_partner": {
+    "text": "You and {friend} now swim in step: surfacing together, diving together. Male Risso’s dolphins can have regular partners for synchronised swimming. But another male tries to squeeze between you.",
+    "choices": [
+      {
+        "label": "Close the gap with your partner",
+        "outcome": {
+          "text": "You hold the line and the intruder leaves. The bond tightens."
+        }
+      },
+      {
+        "label": "Let the third in",
+        "outcome": {
+          "text": "The three of you swim less evenly, but the group notices your tolerance."
+        }
+      }
+    ]
+  },
+  "soc_rd_elder_slope": {
+    "text": "Young dolphins follow you toward the slope without knowing where the squid gather at night. You remember every bend of the slope and can lead them yourself.",
+    "choices": [
+      {
+        "label": "Lead the young to the best spots",
+        "outcome": {
+          "text": "The young feed and memorise the way. The group looks at you with respect."
+        }
+      },
+      {
+        "label": "Go your own way",
+        "outcome": {
+          "text": "The young scatter. You save your strength."
+        }
+      }
+    ]
+  },
+  "soc_rd_mother_echo": {
+    "text": "You travel along the slope as you did with your mother, and suddenly recognise a scar on another dolphin’s flank: your mother had the same white lines. It is not her, but you swim closer.",
+    "choices": [
+      {
+        "label": "Stay near",
+        "outcome": {
+          "text": "The dolphin tolerates you. You swim together until the group turns."
+        }
+      },
+      {
+        "label": "Move away",
+        "outcome": {
+          "text": "You swim on. Nothing will repeat."
+        }
+      }
+    ]
+  },
+  "soc_cm_calf_sync": {
+    "text": "Your mother swims and you copy each of her turns. In Commerson’s dolphins the calf, by observation, begins to swim in step with its mother right after birth. A wave pushes you, and she stays close.",
+    "choices": [
+      {
+        "label": "Stay at her side",
+        "outcome": {
+          "text": "In the surf you stay by her and do not fall behind."
+        }
+      },
+      {
+        "label": "Drift a little farther",
+        "outcome": {
+          "text": "A wave carries you aside and your mother brings you back."
+        }
+      }
+    ]
+  },
+  "soc_cm_weaned": {
+    "text": "By the end of your first year your mother feeds you less and less: nursing in Commerson’s dolphins lasts about nine months. You must decide where to go: after her or to the others your age in the surf.",
+    "choices": [
+      {
+        "label": "Stay near your mother",
+        "outcome": {
+          "text": "Your mother no longer feeds you but tolerates you nearby. You gain experience."
+        }
+      },
+      {
+        "label": "Go to your age-mates",
+        "outcome": {
+          "text": "The surf is noisy and merry. You make a friend."
+        }
+      }
+    ]
+  },
+  "soc_cm_loner_return": {
+    "text": "You have long travelled apart. Groups gather and part by the rocks, and nobody expects you in them. But today one small group passes close and does not turn away.",
+    "choices": [
+      {
+        "label": "Join them",
+        "outcome": {
+          "text": "They accept you, though without much trust yet. It is only a start."
+        }
+      },
+      {
+        "label": "Stay apart",
+        "outcome": {
+          "text": "You watch them go. The solitude does not let go."
+        }
+      }
+    ]
+  },
+  "soc_fk_cluster": {
+    "text": "Your group belongs to one of four clusters into which researchers divide the Hawaiian false killer whales. This circle is not linked to other Hawaiian populations. You meet a group from a different cluster and must decide how to act.",
+    "choices": [
+      {
+        "label": "Keep with your own",
+        "outcome": {
+          "text": "Your group closes up and the strangers pass by."
+        }
+      },
+      {
+        "label": "Swim over to the other group",
+        "outcomes": [
+          {
+            "text": "The strangers tolerate you. You learn of new feeding grounds."
+          },
+          {
+            "text": "Your own look askance at your act."
+          }
+        ]
+      }
+    ]
+  },
+  "soc_fk_long_tie": {
+    "text": "False killer whales live in long-term groups and travel for months beside the same companions. The same dolphin is always near you; you share fish and keep to the same end of the line.",
+    "choices": [
+      {
+        "label": "Settle into travelling together",
+        "outcome": {
+          "text": "You swim side by side more and more. This dolphin becomes your constant companion."
+        }
+      },
+      {
+        "label": "Travel with whoever is near",
+        "outcome": {
+          "text": "You meet many but attach to few."
+        }
+      }
+    ]
+  },
+  "soc_cd_mother_echo": {
+    "text": "There are hundreds of dolphins in the school, and your mother is no longer among them. When the school used to split, you always followed her; now when it splits you must decide for yourself which half to join.",
+    "choices": [
+      {
+        "label": "Join the larger half",
+        "outcome": {
+          "text": "It is calmer in the crowd. You get used to a new role."
+        }
+      },
+      {
+        "label": "Follow someone familiar",
+        "outcome": {
+          "text": "You pick a familiar dolphin and it takes you into its group."
+        }
+      }
+    ]
+  }
+}

@@ -394,3 +394,17 @@ button.species-card:active { transform: translateY(1px); }
 
 /* Пока грузятся данные */
 .boot { margin: auto; padding: 8px 20px; font-family: var(--font-display); font-size: 22px; color: var(--cream); text-align: center; text-shadow: 0 1px 8px rgba(31, 43, 71, .6); }
+
+/* Стая и память о близких */
+.family-box { display: flex; flex-direction: column; gap: 6px; }
+.family--gone .family__label { color: var(--ink-soft); }
+.family__chip--gone { background: var(--cream-deep); border-color: var(--ink-soft); color: var(--ink-soft); }
+.family__chip--role-leader { background: var(--coral-light); border-color: var(--coral-dark); }
+.family__chip--role-outcast { background: var(--cream-deep); border-style: dashed; }
+
+/* Строки близких и стаи на телефоне: компактнее, чтобы выборы оставались на экране */
+@media (max-width: 640px), (max-height: 480px) and (orientation: landscape) {
+  .family-box { gap: 4px; }
+  .family { font-size: 15px; gap: 4px 6px; }
+  .family__chip { padding: 0 10px; }
+}

@@ -6,6 +6,7 @@
 //   born / died / lived / offspring: { min, max }, ratio: { min, max } (прожито / предполагаемый срок)
 //   meters: { strength: { min, max } ... }, flags: { require, forbid }
 //   hadRoles / lostRoles: ['friend', 'mate', 'calf'...] — были ли такие близкие и потеряны ли
+//   podRole: [роли в стае], podStanding: { min, max }, lore: { min } (число знаний), legacy: { min } (передано дальше)
 //   erasSpanned: { min }: сколько эпох охватила жизнь
 //   collection: { min } (видов в коллекции), causes: { min } (разных причин конца), lives: { min } (жизней всего)
 
@@ -37,6 +38,10 @@ export function match(s, c = {}, ctx = {}) {
   const fam = s.family ?? [];
   if ((c.hadRoles ?? []).some((r) => !fam.some((f) => f.role === r))) return false;
   if ((c.lostRoles ?? []).some((r) => !fam.some((f) => f.role === r && !f.alive))) return false;
+  if (c.podRole && !c.podRole.includes(s.podRole)) return false;
+  if (c.podStanding && !inRange(s.podStanding ?? 0, c.podStanding)) return false;
+  if (c.lore && !inRange((s.lore ?? []).length, c.lore)) return false;
+  if (c.legacy && !inRange((s.legacy ?? []).length, c.legacy)) return false;
   if (c.erasSpanned) {
     const eras = ctx.eras ?? [];
     const a = s.birthYear, b = s.birthYear + s.years;

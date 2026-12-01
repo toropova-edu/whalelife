@@ -58,11 +58,22 @@
     "data/events/male-c.json",
     "data/events/facts-a.json",
     "data/events/facts-b.json",
-    "data/events/facts-c.json"
+    "data/events/facts-c.json",
+    "data/events/social-core.json",
+    "data/events/social-orca.json",
+    "data/events/social-a.json",
+    "data/events/social-b.json",
+    "data/events/social-c.json"
   ],
   "speciesExtra": [
     "data/species-extra-a.json",
     "data/species-extra-b.json",
     "data/species-extra-c.json"
+  ],
+  "lore": [
+    "data/lore.json",
+    "data/lore-a.json",
+    "data/lore-b.json",
+    "data/lore-c.json"
   ]
 }

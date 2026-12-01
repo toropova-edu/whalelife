@@ -24,12 +24,12 @@ export async function loadContent(lang = 'ru') {
   const speciesList = [...baseSpecies, ...extraSpecies.flat()];
   const tr = lang === 'ru' ? null : await loadTranslations(lang, manifest);
   const opt = (path, fallback) => (path ? getJson(path) : Promise.resolve(fallback));
-  const [meters, patches, namesData, ocean, epitaphs, achievements] = await Promise.all([
-    getJson(manifest.meters), getJson(manifest.patches), opt(manifest.names, null), opt(manifest.ocean, null), opt(manifest.epitaphs, []), opt(manifest.achievements, []),
+  const [meters, patches, namesData, ocean, epitaphs, achievements, loreList] = await Promise.all([
+    getJson(manifest.meters), getJson(manifest.patches), opt(manifest.names, null), opt(manifest.ocean, null), opt(manifest.epitaphs, []), opt(manifest.achievements, []), Promise.all([].concat(manifest.lore ?? []).map(getJson)).then((l) => l.flat()),
   ]);
   let names = namesData;
   if (tr) {
-    applyTranslations({ speciesList, eras, epitaphs, achievements, ocean }, tr);
+    applyTranslations({ speciesList, eras, epitaphs, achievements, ocean, loreList }, tr);
     if (tr.names) names = { ...names, ...tr.names };
   }
 
@@ -54,19 +54,23 @@ export async function loadContent(lang = 'ru') {
   applyPatches(events, patches);
   deriveMeterEffects(events, meters);
   validate(species, events, eras);
-  return { species, events, eras, names, ocean, epitaphs, achievements };
+  const lore = Object.fromEntries(loreList.map((l) => [l.id, l]));
+  return { species, events, eras, names, ocean, epitaphs, achievements, lore };
 }
 
 // ---- Переводы: data/<язык>/*.json накладываются на русские данные, id остаются теми же ----
 async function loadTranslations(lang, manifest) {
   const get = (name) => getJsonOptional(`data/${lang}/${name}.json`);
-  const [species, eras, epitaphs, achievements, ocean, names] = await Promise.all(['species', 'eras', 'epitaphs', 'achievements', 'ocean', 'names'].map(get));
+  const [species, eras, epitaphs, achievements, ocean, names, lore0] = await Promise.all(['species', 'eras', 'epitaphs', 'achievements', 'ocean', 'names', 'lore'].map(get));
+  const loreExtra = await Promise.all([].concat(manifest.lore ?? []).slice(1).map((f) => get(f.split('/').pop().replace('.json', ''))));
+  const lore = Object.assign({}, lore0, ...loreExtra);
   // переводы дополнительных видов лежат рядом: data/<язык>/species-extra-*.json
   const extras = await Promise.all((manifest.speciesExtra ?? []).map((f) => get(f.split('/').pop().replace('.json', ''))));
-  return { species: Object.assign({}, species, ...extras), eras, epitaphs, achievements, ocean, names };
+  return { species: Object.assign({}, species, ...extras), eras, epitaphs, achievements, ocean, names, lore };
 }
 
-export function applyTranslations({ speciesList, eras, epitaphs, achievements, ocean }, tr) {
+export function applyTranslations({ speciesList, eras, epitaphs, achievements, ocean, loreList = [] }, tr) {
+  for (const l of loreList) Object.assign(l, tr.lore?.[l.id] ?? {});
   for (const s of speciesList) {
     const t = tr.species?.[s.id];
     if (!t) continue;

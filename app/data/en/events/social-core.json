@@ -1,0 +1,187 @@
+{
+  "fam_loss_mother": {
+    "text": "Your mother’s voice, {mother}’s, had been sounding less and less. Today you swim up to her and she does not answer. Her body still holds near the surface, and the water around is strangely quiet.",
+    "choices": [
+      {
+        "label": "Stay beside her another day",
+        "outcome": {
+          "text": "You circle beside her, unwilling to leave. By evening kin arrive and stay with you. It does not console, but it does not leave you alone."
+        }
+      },
+      {
+        "label": "Go on with the others",
+        "outcome": {
+          "text": "You leave with the others. You will not look back, but you will remember each of her calls."
+        }
+      }
+    ]
+  },
+  "fam_loss_friend": {
+    "text": "{friend}, your friend, never answered this season. You call, you swim through the familiar places, and you find only empty water.",
+    "choices": [
+      {
+        "label": "Keep searching",
+        "outcome": {
+          "text": "You search for weeks. There are no traces. You return feeling the world has become one smaller."
+        }
+      },
+      {
+        "label": "Accept it and go your own way",
+        "outcome": {
+          "text": "You do not search. The echo in the familiar bay now sounds different, and it takes you a long time to get used to it."
+        }
+      }
+    ]
+  },
+  "fam_loss_mate": {
+    "text": "No one waits for you at the agreed bank any more: {mate} does not appear this season, nor the next. You listen to the water: there is no answer.",
+    "choices": [
+      {
+        "label": "Stay on the bank and wait",
+        "outcome": {
+          "text": "You wait until time reminds you there is nothing left to wait for."
+        }
+      },
+      {
+        "label": "Go to your kin",
+        "outcome": {
+          "text": "It is easier among your own. You do not speak of the loss, but you are understood."
+        }
+      }
+    ]
+  },
+  "fam_loss_rival": {
+    "text": "Your old rival, {rival}, no longer turns up at the familiar bank. You notice you miss the quarrel that never ended.",
+    "choices": [
+      {
+        "label": "Take that place on the bank",
+        "outcome": {
+          "text": "The bank is yours now, but the victory feels empty."
+        }
+      },
+      {
+        "label": "Leave the bank empty",
+        "outcome": {
+          "text": "You leave another’s place alone. It is remembered longer that way."
+        }
+      }
+    ]
+  },
+  "fam_loss_sibling": {
+    "text": "{sibling} is no longer nearby. You grew up in the same water, and one voice is missing from your family now.",
+    "choices": [
+      {
+        "label": "Call and wait for an answer",
+        "outcome": {
+          "text": "There is no answer. But you hear the others respond."
+        }
+      },
+      {
+        "label": "Do not call",
+        "outcome": {
+          "text": "You stay silent. Silence is also a conversation."
+        }
+      }
+    ]
+  },
+  "fam_loss_grandmother": {
+    "text": "{grandmother}, your grandmother, passed at the end of winter. She was older than anyone you knew and remembered much you never had time to ask about.",
+    "choices": [
+      {
+        "label": "Recall what she taught",
+        "outcome": {
+          "text": "You go over her routes and voices in your memory. Part of it stayed with you."
+        }
+      },
+      {
+        "label": "Leave the memory as it is",
+        "outcome": {
+          "text": "You do not hurry. The memory of her will come when it is needed."
+        }
+      }
+    ]
+  },
+  "fam_loss_teacher": {
+    "text": "Your mentor {teacher} no longer answers. You were shown where to look for food and how to avoid danger. Now you will have to decide for yourself.",
+    "choices": [
+      {
+        "label": "Recall his lessons",
+        "outcome": {
+          "text": "You repeat what you were taught. It goes better than you thought."
+        }
+      },
+      {
+        "label": "Go your own way",
+        "outcome": {
+          "text": "You choose your own path. Your mentor would not have minded."
+        }
+      }
+    ]
+  },
+  "pod_share_catch": {
+    "text": "You come upon a dense shoal: there is enough for you and for many more. You can call the others or fill yourself up first.",
+    "choices": [
+      {
+        "label": "Call the others",
+        "outcomes": [
+          {
+            "text": "The group gathers and everyone gets a share. You are remembered for it."
+          },
+          {
+            "text": "While you were calling, the shoal moved off. But the group heard the call."
+          }
+        ]
+      },
+      {
+        "label": "Fill yourself up first",
+        "outcome": {
+          "text": "You eat your fill. The group notices that you did not call."
+        }
+      }
+    ]
+  },
+  "pod_watch_calves": {
+    "text": "Other mothers go off to feed and leave their young with you: you stay to watch over them. It is neither reward nor order: this is how it is done in groups where members know each other.",
+    "choices": [
+      {
+        "label": "Stay and watch over them",
+        "outcomes": [
+          {
+            "text": "The young play calmly nearby. The mothers return well fed and grateful."
+          },
+          {
+            "text": "A predator passes close, and you have to lead the young away. All are safe, but you are exhausted."
+          }
+        ]
+      },
+      {
+        "label": "Go off to feed with everyone",
+        "outcome": {
+          "text": "You feed. The young are left to others."
+        }
+      }
+    ]
+  },
+  "pod_stand_up": {
+    "text": "Danger passes near: the noise of a ship, a predator or nets. The group is on guard. You can step forward and lead the others away, or stay in the middle, where it is safer.",
+    "choices": [
+      {
+        "label": "Step forward and lead the group away",
+        "outcomes": [
+          {
+            "text": "The group follows you out of danger. You feel you are in your place."
+          },
+          {
+            "text": "You take a blow instead of the others. The group remembers."
+          }
+        ]
+      },
+      {
+        "label": "Stay in the middle",
+        "outcome": {
+          "text": "You are unhurt. Someone else led the group out."
+        }
+      }
+    ]
+  }
+}

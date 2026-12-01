@@ -24,6 +24,8 @@ const names = manifest.names ? read(manifest.names) : null;
 const ocean = manifest.ocean ? read(manifest.ocean) : null;
 const epitaphs = manifest.epitaphs ? read(manifest.epitaphs) : [];
 const achievements = manifest.achievements ? read(manifest.achievements) : [];
+const loreList = [].concat(manifest.lore ?? []).flatMap(read);
+const lore = Object.fromEntries(loreList.map((l) => [l.id, l]));
 engine.setTextHelpers({ names: names?.names, roleWords: names?.roleWords });
 const events = {};
 for (const f of manifest.events) for (const ev of read(f)) {
@@ -33,7 +35,7 @@ for (const f of manifest.events) for (const ev of read(f)) {
 applyPatches(events, patches);
 deriveMeterEffects(events, meters);
 validate(species, events, eras);
-const content = { species, events, eras, names, ocean, epitaphs, achievements };
+const content = { species, events, eras, names, ocean, epitaphs, achievements, lore };
 
 // ---- статическая проверка ----
 const problems = [];
@@ -58,11 +60,20 @@ for (const ev of Object.values(events)) {
     for (const f of ch.when?.flags?.require ?? []) if (!setFlags.has(f)) problems.push(`${ev.id}: флаг выбора ${f} не ставится`);
     for (const o of ch.outcomes ?? [ch.outcome]) {
       if (!o?.text) problems.push(`${ev.id}: исход без текста`);
-      for (const k of Object.keys(o?.effects ?? {})) if (!['setFlags', 'clearFlags', 'stats', 'advance', 'schedule', 'die', 'bond'].includes(k)) problems.push(`${ev.id}: неизвестный эффект ${k}`);
+      for (const k of Object.keys(o?.effects ?? {})) if (!['setFlags', 'clearFlags', 'stats', 'advance', 'schedule', 'die', 'bond', 'pod', 'lore'].includes(k)) problems.push(`${ev.id}: неизвестный эффект ${k}`);
       for (const s of o?.effects?.schedule ?? []) if (!events[s.event]) problems.push(`${ev.id}: schedule -> ${s.event}`);
       if (o?.effects?.die && !o.effects.die.label) problems.push(`${ev.id}: смерть без label`);
     }
   }
+}
+for (const ev of Object.values(events)) {
+  const ids = [...(ev.when?.lore?.require ?? []), ...(ev.when?.lore?.forbid ?? [])];
+  for (const ch of ev.choices ?? []) {
+    ids.push(...(ch.when?.lore?.require ?? []), ...(ch.when?.lore?.forbid ?? []));
+    for (const o of ch.outcomes ?? [ch.outcome]) ids.push(...(o?.effects?.lore?.add ?? []), ...(o?.effects?.lore?.lose ?? []), ...(o?.effects?.lore?.share ?? []));
+  }
+  for (const id of ids) if (!lore[id]) problems.push(`${ev.id}: неизвестное знание ${id}`);
+  if (ev.when?.pod && ev.when?.species && !ev.when.species.every((id) => species[id]?.pod)) problems.push(`${ev.id}: условие pod у вида без стаи`);
 }
 for (const s of speciesList) {
   if (!s.regions?.length) problems.push(`${s.id}: нет регионов`);
